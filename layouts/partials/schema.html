@@ -1,0 +1,113 @@
+{{- /* Structured Data: WebSite (Home), BlogPosting/WebPage + Breadcrumbs + FAQPage */ -}}
+{{- $author := .Site.Params.Author -}}
+{{- with .Params.authors -}}
+  {{- with index hugo.Data.authors (index . 0 | lower) -}}
+    {{- $author = . -}}
+  {{- end -}}
+{{- end -}}
+{{- $sameAs := slice -}}
+{{- range (or $author.social $author.links) -}}
+  {{- range $platform, $url := . -}}
+    {{- if and (not (strings.HasPrefix $url "mailto:")) (not (strings.HasPrefix $url "/")) -}}
+      {{- $sameAs = $sameAs | append $url -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $authorImage := "" -}}
+{{- with $author.image -}}
+  {{- with resources.Get . -}}
+    {{- $authorImage = .Permalink -}}
+  {{- else -}}
+    {{- $authorImage = . | absURL -}}
+  {{- end -}}
+{{- end -}}
+{{- $logo := $authorImage -}}
+{{- $defaultSocial := "" -}}
+{{- with resources.Get (.Site.Params.defaultSocialImage | default "img/og-default.jpg") -}}
+  {{- $defaultSocial = .Permalink -}}
+{{- end -}}
+{{- $publisher := dict "@type" "Organization" "name" .Site.Title "url" site.Home.Permalink -}}
+{{- with $logo -}}
+  {{- $publisher = merge $publisher (dict "logo" (dict "@type" "ImageObject" "url" .)) -}}
+{{- end -}}
+
+{{- if .IsHome -}}
+{{- $website := dict
+  "@context" "https://schema.org"
+  "@type" "WebSite"
+  "@id" (printf "%s#website" site.Home.Permalink)
+  "name" .Site.Title
+  "description" (or .Description .Site.Params.description)
+  "url" site.Home.Permalink
+  "inLanguage" (or .Site.Language.Locale .Site.Language.Lang)
+  "publisher" $publisher
+-}}
+{{- $graph := slice -}}
+{{- $graph = $graph | append $website -}}
+<script type="application/ld+json">{{ $graph | jsonify | safeJS }}</script>
+{{- else -}}
+{{- $iso8601 := "2006-01-02T15:04:05-07:00" -}}
+{{- $imageURL := "" -}}
+{{- with .Resources.GetMatch "*featured*" -}}{{- $imageURL = .Permalink -}}{{- end -}}
+{{- if not $imageURL -}}{{- with .Resources.GetMatch "*feature*" -}}{{- $imageURL = .Permalink -}}{{- end -}}{{- end -}}
+{{- if not $imageURL -}}{{- with .Params.featureimage -}}{{- $imageURL = . | absURL -}}{{- end -}}{{- end -}}
+{{- if not $imageURL -}}{{- $imageURL = $defaultSocial -}}{{- end -}}
+{{- $type := "WebPage" -}}
+{{- $isPost := and (eq .Kind "page") (eq .Section "posts") -}}
+{{- if $isPost -}}{{- $type = "BlogPosting" -}}{{- end -}}
+{{- $authorObj := dict "@type" "Person" "name" $author.name "url" ("about/" | absURL) -}}
+{{- with $authorImage -}}
+  {{- $authorObj = merge $authorObj (dict "image" (dict "@type" "ImageObject" "url" .)) -}}
+{{- end -}}
+{{- with $sameAs -}}
+  {{- $authorObj = merge $authorObj (dict "sameAs" .) -}}
+{{- end -}}
+{{- $article := dict
+  "@context" "https://schema.org"
+  "@type" $type
+  "@id" (printf "%s#article" .Permalink)
+  "name" .Title
+  "headline" .Title
+  "inLanguage" (or .Site.Language.Locale .Site.Language.Lang)
+  "url" .Permalink
+  "mainEntityOfPage" (dict "@type" "WebPage" "@id" .Permalink)
+  "author" $authorObj
+  "publisher" $publisher
+  "isPartOf" (dict "@type" "WebSite" "@id" (printf "%s#website" site.Home.Permalink) "name" .Site.Title "url" site.Home.Permalink)
+-}}
+{{- with .Description -}}{{- $article = merge $article (dict "description" .) -}}{{- end -}}
+{{- with .PublishDate -}}{{- $article = merge $article (dict "datePublished" (.Format $iso8601)) -}}{{- end -}}
+{{- with .Lastmod -}}{{- $article = merge $article (dict "dateModified" (.Format $iso8601)) -}}{{- end -}}
+{{- if $isPost -}}
+  {{- with (site.GetPage .Section) -}}{{- $article = merge $article (dict "articleSection" .Title) -}}{{- end -}}
+  {{- if $imageURL -}}{{- $article = merge $article (dict "image" (slice (dict "@type" "ImageObject" "url" $imageURL))) -}}{{- end -}}
+  {{- $keywords := .Keywords -}}
+  {{- if not $keywords -}}{{- $keywords = .Params.tags -}}{{- end -}}
+  {{- with $keywords -}}{{- $article = merge $article (dict "keywords" .) -}}{{- end -}}
+  {{- $article = merge $article (dict "wordCount" (.WordCount | int)) -}}
+{{- end -}}
+{{- $graph := slice -}}
+{{- $graph = $graph | append $article -}}
+
+{{- if and .IsPage (not .IsHome) -}}
+  {{- $position := 0 -}}
+  {{- $items := slice -}}
+  {{- range .Ancestors.Reverse -}}
+    {{- $position = add $position 1 -}}
+    {{- $items = $items | append (dict "@type" "ListItem" "position" $position "name" .Title "item" .Permalink) -}}
+  {{- end -}}
+  {{- $position = add $position 1 -}}
+  {{- $items = $items | append (dict "@type" "ListItem" "position" $position "name" .Title "item" .Permalink) -}}
+  {{- $graph = $graph | append (dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $items) -}}
+{{- end -}}
+
+{{- with .Params.faq -}}
+  {{- $questions := slice -}}
+  {{- range . -}}
+    {{- $q := dict "@type" "Question" "name" .q "acceptedAnswer" (dict "@type" "Answer" "text" (.a | markdownify | plainify)) -}}
+    {{- $questions = $questions | append $q -}}
+  {{- end -}}
+  {{- $graph = $graph | append (dict "@context" "https://schema.org" "@type" "FAQPage" "mainEntity" $questions) -}}
+{{- end -}}
+<script type="application/ld+json">{{ $graph | jsonify | safeJS }}</script>
+{{- end -}}

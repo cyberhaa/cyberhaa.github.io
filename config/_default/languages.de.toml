@@ -1,0 +1,21 @@
+locale = "de-DE"
+label = "Deutsch"
+weight = 1
+title = "Unser Zuhause Haus"
+
+[params]
+  displayName = "Deutsch"
+  isoCode = "de-DE"
+  rtl = false
+  dateFormat = "2. January 2006"
+  description = "Praxiserprobte Smart-Home-Tutorials für Home Assistant, Unraid, Zigbee, 3D-Druck und lokale Backups – Schritt für Schritt erklärt, ohne Cloud-Zwang."
+
+[params.author]
+  name = "Patricia Dzolic"
+  image = "img/avatar.png"
+  headline = "Smart Home ohne Cloud – für Familien im Bestandshaus"
+  bio = "Ich mache unser Bestandshaus Schritt für Schritt zum lokalen Smart Home – mit Home Assistant, Unraid, 3D-Druck und Mähroboter-Tuning. Alles praxiserprobt, ohne Cloud-Zwang."
+  links = [
+    { email = "mailto:info@unserzuhausehaus.de" },
+    { rss = "/index.xml" },
+  ]

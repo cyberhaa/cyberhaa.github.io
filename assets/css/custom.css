@@ -1,0 +1,30 @@
+/* Lange deutsche Komposita in Überschriften nicht aus dem Viewport laufen lassen */
+h1,
+h2,
+h3,
+h4 {
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+
+@media (max-width: 640px) {
+  h1.text-4xl {
+    font-size: 1.75rem;
+    line-height: 1.15;
+  }
+}
+
+/* FAQ-Akkordeon: etwas mehr Abstand und klare Trennung */
+details.faq-item > summary {
+  list-style-position: outside;
+  margin-left: 0.25rem;
+}
+
+details.faq-item[open] > summary {
+  margin-bottom: 0.5rem;
+}
+
+/* Impressums-/Datenschutz-Kontaktgrafik nicht im Dark Mode invertieren */
+img[alt="Kontaktdaten"] {
+  filter: none !important;
+}

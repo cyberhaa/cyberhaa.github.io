@@ -1,17 +1,25 @@
 {{ define "main" }}
   {{ $pages := .Pages.ByDate.Reverse }}
+  {{ $isCats := eq .Data.Plural "categories" }}
   <header class="page-head">
-    <p class="eyebrow">
-      <span class="eyebrow__mark" aria-hidden="true"></span>
-      {{ if eq .Data.Plural "categories" }}Kategorie{{ else }}Schlagwort{{ end }}
-    </p>
-    <h1 class="page-head__title">{{ .Title }}</h1>
-    <p class="page-head__intro">{{ len $pages }} {{ cond (eq (len $pages) 1) "Artikel" "Artikel" }} zu diesem Thema.</p>
+    {{ if $isCats }}
+      <div class="term-head">
+        <span class="cat-card__icon" aria-hidden="true">{{ partial "category-icon.html" (path.Base .RelPermalink) }}</span>
+        <div class="term-head__text">
+          <p class="eyebrow"><span class="eyebrow__mark" aria-hidden="true"></span>Kategorie &middot; {{ len $pages }} Artikel</p>
+          <h1 class="page-head__title">{{ .Title }}</h1>
+        </div>
+      </div>
+    {{ else }}
+      <p class="eyebrow"><span class="eyebrow__mark" aria-hidden="true"></span>Schlagwort &middot; {{ len $pages }} Artikel</p>
+      <h1 class="page-head__title">{{ .Title }}</h1>
+    {{ end }}
+    {{ with .Content }}
+      <div class="page-head__intro">{{ . }}</div>
+    {{ else }}
+      <p class="page-head__intro">{{ len $pages }} Artikel zu diesem Thema.</p>
+    {{ end }}
   </header>
-
-  {{ with .Content }}
-    <div class="page-head__intro">{{ . }}</div>
-  {{ end }}
 
   <div class="post-grid post-grid--list">
     {{ range $pages }}

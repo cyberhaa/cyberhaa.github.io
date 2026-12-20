@@ -1,22 +1,48 @@
 {{ define "main" }}
+  {{ $isCats := eq .Data.Plural "categories" }}
   <header class="page-head">
-    <p class="eyebrow"><span class="eyebrow__mark" aria-hidden="true"></span>Übersicht</p>
+    <p class="eyebrow"><span class="eyebrow__mark" aria-hidden="true"></span>{{ if $isCats }}Themen{{ else }}Übersicht{{ end }}</p>
     <h1 class="page-head__title">{{ .Title }}</h1>
-    <p class="page-head__intro">
-      {{ if eq .Data.Plural "categories" }}
-        Alle Artikel nach Themengebiet sortiert.
-      {{ else }}
-        Alle Schlagwörter von A bis Z – von Home Assistant bis Zigbee2MQTT.
-      {{ end }}
-    </p>
+    {{ with .Content }}
+      <div class="page-head__intro">{{ . }}</div>
+    {{ else }}
+      <p class="page-head__intro">
+        {{ if $isCats }}Alle Artikel nach Themengebiet sortiert.{{ else }}Alle Schlagwörter von A bis Z.{{ end }}
+      </p>
+    {{ end }}
   </header>
 
-  <div class="term-list">
-    {{ range .Data.Terms.Alphabetical }}
-      <a class="term-item" href="{{ .Page.RelPermalink }}">
-        <span class="term-item__name">{{ .Page.LinkTitle }}</span>
-        <span class="term-item__count">{{ .Count }}</span>
-      </a>
-    {{ end }}
-  </div>
+  {{ if $isCats }}
+    <div class="cat-grid">
+      {{ range .Data.Terms.Alphabetical }}
+        {{ $term := . }}
+        <article class="cat-card">
+          <a class="cat-card__head" href="{{ $term.Page.RelPermalink }}">
+            <span class="cat-card__icon" aria-hidden="true">{{ partial "category-icon.html" (path.Base $term.Page.RelPermalink) }}</span>
+            <span class="cat-card__count">{{ $term.Count }} Artikel</span>
+            <h2 class="cat-card__title">{{ $term.Page.LinkTitle }}</h2>
+            {{ with $term.Page.Description }}<p class="cat-card__desc">{{ . }}</p>{{ end }}
+            <span class="cat-card__more">Alle Artikel ansehen <span class="cat-card__more-arrow" aria-hidden="true">&rarr;</span></span>
+          </a>
+          <div class="cat-card__latest">
+            <p class="cat-card__latest-label">Neueste Artikel</p>
+            <ul>
+              {{ range first 3 $term.Pages.ByDate.Reverse }}
+                <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+              {{ end }}
+            </ul>
+          </div>
+        </article>
+      {{ end }}
+    </div>
+  {{ else }}
+    <div class="term-list">
+      {{ range .Data.Terms.Alphabetical }}
+        <a class="term-item" href="{{ .Page.RelPermalink }}">
+          <span class="term-item__name">{{ .Page.LinkTitle }}</span>
+          <span class="term-item__count">{{ .Count }}</span>
+        </a>
+      {{ end }}
+    </div>
+  {{ end }}
 {{ end }}

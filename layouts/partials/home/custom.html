@@ -113,11 +113,13 @@
       "server-und-netzwerk" "Unraid, Docker, Backups, Netzwerk und lokale Dienste"
       "3d-druck" "Elegoo Neptune 4, OrcaSlicer, Upgrades und Ersatzteile"
     }}
-    {{ range $slug, $taxonomy := .Site.Taxonomies.categories }}
+    {{ range .Site.Taxonomies.categories }}
+      {{ $slug := path.Base .Page.RelPermalink }}
       {{ $desc := index $descriptions $slug | default "" }}
-      <a class="topic-card" href="{{ $taxonomy.Page.RelPermalink }}">
-        <span class="topic-card__count">{{ len $taxonomy.Pages }} {{ cond (eq (len $taxonomy.Pages) 1) "Artikel" "Artikel" }}</span>
-        <span class="topic-card__title">{{ $taxonomy.Page.LinkTitle }}</span>
+      <a class="topic-card" href="{{ .Page.RelPermalink }}">
+        <span class="topic-card__icon" aria-hidden="true">{{ partial "category-icon.html" $slug }}</span>
+        <span class="topic-card__count">{{ len .Pages }} Artikel</span>
+        <span class="topic-card__title">{{ .Page.LinkTitle }}</span>
         <span class="topic-card__desc">{{ $desc }}</span>
         <span class="topic-card__arrow" aria-hidden="true">&rarr;</span>
       </a>

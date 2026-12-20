@@ -3,7 +3,7 @@ title: 'Busch-Jäger PowerNet am Leben halten: Mit knxd und Home Assistant ins S
 seoTitle: Busch-Jäger PowerNet in Home Assistant
 slug: busch-jaeger-powernet-knxd-home-assistant
 date: '2026-04-24'
-lastmod: '2026-05-22'
+lastmod: '2026-12-20'
 description: Busch-Jäger PowerNet EIB ist abgekündigt und Ersatzteile sind rar. So bindest du deine Bestandsanlage mit knxd und Home Assistant weiter ein.
 summary: Busch-Jäger PowerNet EIB ist abgekündigt und Ersatzteile sind rar. So bindest du deine Bestandsanlage mit knxd und Home Assistant weiter ein.
 categories:
@@ -155,6 +155,8 @@ Wenn dann irgendwann ein PowerNet-Aktor stirbt und auf eBay keiner mehr aufzutre
 - **Dimmer:** [Shelly Dimmer 2 *](https://link.amazon/B08LuLkE4) (2er-Pack) oder Zigbee-Dimmer (z.B. über einen [Zigbee-Stick](/posts/top-5-zigbee-sticks-fuer-home-assistant/))
 - **Rollladenaktoren:** Shelly 2PM oder Zigbee-Rollladenaktoren
 - **Heizungssteuerung:** Zigbee-Thermostate (z.B. [Aqara W600 *](https://link.amazon/B0dLU4mHH))
+
+Wie du Shelly 1 Gen4 und Dimmer 2 hinter alten Lichtschaltern einbaust, steht in [Shelly 1 Gen4 & Dimmer 2 einbauen](/posts/shelly-1-gen4-dimmer-2-einbauen/).
 
 Home Assistant ist dabei der zentrale Punkt, der sowohl die alten PowerNet-Geräte als auch die neuen Zigbee/WLAN-Geräte unter einem Dach vereint. Für die Bewohner ändert sich nichts – die Automatisierungen laufen einfach weiter, egal ob das Signal über Powerline oder Zigbee kommt.
 

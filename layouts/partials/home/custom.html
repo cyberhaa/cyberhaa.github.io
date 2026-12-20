@@ -96,7 +96,9 @@
     <a class="section-head__link" href="{{ "posts/" | relLangURL }}">Alle {{ $count }} Artikel &rarr;</a>
   </header>
   <div class="post-grid">
-    {{ range first 6 (after 1 $posts) }}
+    {{ $heroPath := "" }}
+    {{ with $hero }}{{ $heroPath = .RelPermalink }}{{ end }}
+    {{ range first 6 (where $posts "RelPermalink" "ne" $heroPath) }}
       {{ partial "article-link/card.html" . }}
     {{ end }}
   </div>

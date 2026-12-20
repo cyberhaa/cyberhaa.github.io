@@ -3,7 +3,7 @@ title: 'Balkonkraftwerk mit OpenDTU in Home Assistant: Live-Produktion ohne Clou
 seoTitle: 'Balkonkraftwerk: OpenDTU in Home Assistant'
 slug: balkonkraftwerk-opendtu-home-assistant
 date: '2026-05-10'
-lastmod: '2026-12-19'
+lastmod: '2026-12-20'
 description: 'Balkonkraftwerk mit OpenDTU und Home Assistant überwachen: Live-Produktion per MQTT, Energy Dashboard und Solar-Automatisierung – ohne Hoymiles Cloud.'
 summary: 'Balkonkraftwerk mit OpenDTU und Home Assistant überwachen: Live-Produktion per MQTT, Energy Dashboard und Solar-Automatisierung – ohne Hoymiles Cloud.'
 categories:
@@ -105,7 +105,7 @@ Du findest dann unter Geräte einen neuen Eintrag "OpenDTU" mit Sensoren wie:
 
 Jetzt kommt der schöne Teil. Geh in Home Assistant auf **Einstellungen → Dashboards → Energie**.
 
-Unter "Solarproduktion" fügst du den Sensor für den Gesamtertrag hinzu (der Sensor, der in kWh zählt). Home Assistant rechnet daraus automatisch die tägliche, wöchentliche und monatliche Produktion.
+Unter "Solarproduktion" fügst du den Sensor für den Gesamtertrag hinzu (der Sensor, der in kWh zählt). Home Assistant rechnet daraus automatisch die tägliche, wöchentliche und monatliche Produktion. Wie du Netzbezug, Einspeisung und Kosten richtig zuordnest, zeige ich Schritt für Schritt im Artikel [Home Assistant Energiedashboard einrichten](/posts/home-assistant-energiedashboard-einrichten/).
 
 In Kombination mit meinem [Smart Meter Lesekopf](/posts/smartmeter-hichi-in-homeassistant/) sehe ich jetzt auf einen Blick:
 - Wie viel der Balkon gerade produziert

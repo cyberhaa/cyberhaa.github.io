@@ -3,7 +3,7 @@ title: 'Strom sparen mit Home Assistant: Standby-Killer und smarte Verbrauchskon
 seoTitle: Strom sparen mit Home Assistant
 slug: strom-sparen-home-assistant
 date: '2026-04-05'
-lastmod: '2026-12-19'
+lastmod: '2026-12-20'
 description: Mit Home Assistant Stromfresser finden, Standby-Verbrauch senken und den Solar-Eigenverbrauch maximieren – konkrete Automatisierungen für dein Zuhause.
 summary: Mit Home Assistant Stromfresser finden, Standby-Verbrauch senken und den Solar-Eigenverbrauch maximieren – konkrete Automatisierungen für dein Zuhause.
 categories:
@@ -93,6 +93,8 @@ Das Home Assistant Energy Dashboard zeigt dir auf einen Blick:
 - Kosten in Euro (Strompreis hinterlegbar)
 - Welches Gerät wie viel verbraucht (wenn du Steckdosen mit Messung hast)
 - Solar-Produktion vs. Verbrauch
+
+Wie du Solarproduktion, Netzbezug und Einspeisung sauber einträgst, zeige ich im Artikel zum [Energiedashboard](/posts/home-assistant-energiedashboard-einrichten/).
 
 Allein die Visualisierung ändert schon das Verhalten. Wenn du siehst, dass der Trockner 3€ pro Durchgang kostet, hängst du die Wäsche öfter auf die Leine.
 

@@ -3,7 +3,7 @@ title: 'Stromzähler smart machen: Live-Verbrauch & Solar-Einspeisung in Home As
 seoTitle: Stromzähler smart machen mit Home Assistant
 slug: smartmeter-hichi-in-homeassistant
 date: '2025-08-11'
-lastmod: '2026-05-22'
+lastmod: '2026-12-20'
 description: Stromzähler per IR-Lesekopf auslesen und Live-Verbrauch sowie Solar-Einspeisung im Home-Assistant-Energy-Dashboard anzeigen – inklusive USB-Passthrough.
 summary: Stromzähler per IR-Lesekopf auslesen und Live-Verbrauch sowie Solar-Einspeisung im Home-Assistant-Energy-Dashboard anzeigen – inklusive USB-Passthrough.
 categories:
@@ -61,6 +61,8 @@ Das war's! Home Assistant legt nun automatisch die Sensoren an. Die wichtigsten 
 * **Zählerstand Bezug (meist 1.8.0):** Das ist der Strom, den ihr aus dem Netz kauft.
 * **Zählerstand Einspeisung (meist 2.8.0):** Das ist der Solarstrom, den ihr ins Netz fließen lasst.
 * **Aktuelle Leistung (W):** Euer absoluter Live-Verbrauch im Haus (wird bei Überschuss durch Solar negativ!).
+
+Wie du die drei Sensoren im Energy Dashboard richtig zuordnest und Kosten hinterlegst, steht in meiner Anleitung zum [Home Assistant Energiedashboard](/posts/home-assistant-energiedashboard-einrichten/).
 
 ## Fazit
 Für rund 20 Euro und ein bisschen Taschenlampen-Geblinke im Keller hat man sein Energie-Management komplett im Griff. Mit diesen Sensoren im Home Assistant Energy Dashboard sehe ich jetzt auf den Cent genau, wann sich das Waschen lohnt und wie viel meiner Solar-Energie wirklich im Haus bleibt.

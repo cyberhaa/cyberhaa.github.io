@@ -17,7 +17,7 @@ featureimagecaption: Mein OpenDTU-Gateway im Einsatz
 showTableOfContents: true
 faq:
 - q: Welches OpenDTU-Board passt zu meinem Hoymiles-Wechselrichter?
-  a: Für die HM-Serie (HM-300, HM-600, HM-800) brauchst du ein NRF24L01+-Modul, für die HMS-Serie (z. B. HMS-800W-2T) das CMT2300A-Modul. Fertige Boards mit Löten und Gehäuse ersparen dir Bastelei.
+  a: Für die HM-Serie (HM-300, HM-600, HM-800) brauchst du ein NRF24L01+-Modul, für die HMS-Serie (z. B. HMS-800W-2T) das CMT2300A-Modul. Das [OpenDTU Fusion *](https://link.amazon/B07YXHnc1) deckt mit beiden Modulen HM-, HMS- und HMT-Wechselrichter in einem Board ab – so musst du nichts selbst löten.
 - q: Funktioniert OpenDTU ohne Internet?
   a: Ja. OpenDTU spricht per Funk direkt mit dem Wechselrichter und schickt die Daten per MQTT an Home Assistant. Weder Cloud noch Internetverbindung sind nötig.
 - q: Wie binde ich das Balkonkraftwerk ins Energy Dashboard ein?
@@ -44,6 +44,7 @@ Der Vorteil gegenüber der Hoymiles-App:
 ## Hardware: Was du brauchst
 
 - [OpenDTU-Board (ESP32 + NRF24L01+) *](https://amzn.to/4f9TYu2) – es gibt fertige Boards, auf denen alles schon verlötet ist
+- [OpenDTU Fusion *](https://link.amazon/B07YXHnc1) – Board mit ESP32-S3, NRF24L01+ und CMT2300A für HM-, HMS- und HMT-Wechselrichter
 - Alternativ: Einen ESP32 + ein NRF24L01+ Funkmodul (für HM-Serie) oder CMT2300A (für HMS-Serie) selbst zusammenstecken
 - USB-Netzteil zur Stromversorgung
 

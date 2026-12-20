@@ -23,7 +23,7 @@ Hier sind 5 Automatisierungen, die bei mir seit Tag 1 laufen und die du in 5 Min
 Die Klassiker-Automatisierung. Ein [Bewegungssensor *](https://amzn.to/4nMnKHi) im Flur, und das Licht geht automatisch an wenn jemand vorbeiläuft. Nach 3 Minuten ohne Bewegung wieder aus.
 
 **Was du brauchst:**
-- Einen Zigbee-Bewegungssensor (z.B. Aqara P1)
+- Einen Zigbee-Bewegungssensor wie den [Aqara Bewegungsmelder mit Lichtsensor *](https://link.amazon/B0b0pkJSV) (5 Jahre Akkulaufzeit)
 - Eine smarte Lampe oder einen Shelly hinter dem Lichtschalter
 
 **So baust du es:**

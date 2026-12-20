@@ -93,6 +93,10 @@ opendtu_board:
   name: "ESP32 mit NRF24L01+ Funkmodul für OpenDTU (Fertig-Board)"
   url: https://amzn.to/4f9TYu2
 
+opendtu_fusion:
+  name: "OpenDTU Fusion kompatibel mit Hoymiles Wechselrichtern für HM/HMS/HMT Serie – USB-C, ESP32-S3, NRF24L01+, CMT2300A, interne Antennen"
+  url: https://link.amazon/B07YXHnc1
+
 # --- UniFi Netzwerk ---
 
 unifi_dream_router:
@@ -136,6 +140,10 @@ asa_filament:
 aqara_motion:
   name: "Aqara Bewegungssensor P1, Zigbee 3.0, für Home Assistant"
   url: https://amzn.to/4nMnKHi
+
+aqara_motion_lichtsensor:
+  name: "Aqara Zigbee 3.0 Bewegungsmelder mit Lichtsensor, 5 Jahre Akkulaufzeit"
+  url: https://link.amazon/B0b0pkJSV
 
 aqara_door:
   name: "Aqara Tür- und Fenstersensor, Zigbee 3.0, für Home Assistant"

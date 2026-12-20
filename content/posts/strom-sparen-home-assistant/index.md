@@ -24,6 +24,7 @@ faq:
   a: Einen Smart-Meter-Lesekopf für den Gesamtverbrauch und ein bis zwei smarte Steckdosen mit Leistungsmessung, zum Beispiel Shelly Plug S. Mehr ist für die ersten Ersparnisse nicht nötig.
 - q: Funktioniert das auch mit dynamischem Stromtarif?
   a: Ja. Mit Tibber und Home Assistant verschiebst du Spülmaschine, E-Auto-Ladung oder Warmwasserboiler in günstige Stunden. Der Smart Meter liefert die nötigen Preisdaten.
+cardImage: true
 ---
 Strom kostet in Deutschland mittlerweile über 30 Cent pro Kilowattstunde. Da lohnt es sich, genauer hinzuschauen. Und genau das kann Home Assistant richtig gut: Messen, visualisieren und automatisch abschalten, was gerade nicht gebraucht wird.
 

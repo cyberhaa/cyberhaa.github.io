@@ -12,8 +12,8 @@ tags:
 - Home Assistant
 - Zigbee
 showTableOfContents: true
+cardImage: true
 ---
-
 Home Assistant ist installiert, die ersten Geräte sind eingebunden – und jetzt? Viele bleiben beim manuellen Schalten über die App hängen. Dabei sind Automatisierungen der eigentliche Grund, warum sich ein Smart Home lohnt: Das Haus denkt mit, ohne dass du ständig zum Handy greifen musst.
 
 Hier sind 5 Automatisierungen, die bei mir seit Tag 1 laufen und die du in 5 Minuten nachbauen kannst. Alles über den visuellen Editor – kein YAML nötig.

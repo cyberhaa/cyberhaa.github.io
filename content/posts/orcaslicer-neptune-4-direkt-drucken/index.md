@@ -13,6 +13,7 @@ tags:
 - Neptune 4
 - Klipper
 showTableOfContents: true
+cardImage: true
 ---
 Ich habe viel zu lange mit Cura gedruckt. Der Workflow war jedes Mal der gleiche Krampf: Modell slicen, G-Code auf die SD-Karte speichern (oder über das Fluidd-Webinterface hochladen), zum Drucker laufen, Druck starten. Bei jedem einzelnen Druck.
 

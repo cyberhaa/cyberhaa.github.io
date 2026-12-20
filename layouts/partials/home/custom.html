@@ -1,0 +1,126 @@
+{{ $posts := (where .Site.RegularPages "Section" "posts").ByDate.Reverse }}
+{{ $count := len $posts }}
+
+{{/* Hero: neuester Artikel mit echtem Foto */}}
+{{ $hero := "" }}
+{{ range $posts }}
+  {{ if and (not $hero) (not .Params.cardImage) }}{{ $hero = . }}{{ end }}
+{{ end }}
+{{ if not $hero }}{{ $hero = index $posts 0 }}{{ end }}
+
+{{ $heroImg := "" }}
+{{ with $hero }}
+  {{ with .Resources.GetMatch "*feature*" }}
+    {{ $r := . }}
+    {{ if ne .MediaType.SubType "svg" }}
+      {{ with try (.Resize "900x") }}{{ with .Value }}{{ $r = . }}{{ end }}{{ end }}
+    {{ end }}
+    {{ $heroImg = $r.RelPermalink }}
+  {{ end }}
+{{ end }}
+
+<section class="home-hero">
+  <div class="home-hero__text">
+    <p class="eyebrow"><span class="eyebrow__mark" aria-hidden="true"></span>Smart Home ohne Cloud</p>
+    <h1 class="home-hero__title">Unser Haus, <em>lokal</em> vernetzt.</h1>
+    <p class="home-hero__lead">
+      Ich zeige Schritt für Schritt, wie wir unser Haus mit Home Assistant, Unraid, Zigbee und 3D-Drucker smarter machen – praxiserprobt, alltagstauglich und ohne Cloud-Zwang.
+    </p>
+    <div class="home-hero__actions">
+      <a class="btn btn--primary" href="{{ "posts/" | relLangURL }}">Alle Artikel ansehen</a>
+      <a class="btn btn--ghost" href="{{ "about/" | relLangURL }}">Über mich</a>
+    </div>
+    <dl class="home-stats">
+      <div class="home-stats__item">
+        <dt>Artikel</dt>
+        <dd>{{ $count }}</dd>
+      </div>
+      <div class="home-stats__item">
+        <dt>Themen</dt>
+        <dd>{{ len .Site.Taxonomies.categories }}</dd>
+      </div>
+      <div class="home-stats__item">
+        <dt>Cloud-Zwang</dt>
+        <dd>0</dd>
+      </div>
+    </dl>
+  </div>
+
+  {{ with $hero }}
+    <div class="home-hero__visual">
+      <a class="hero-card" href="{{ .RelPermalink }}">
+        {{ with $heroImg }}
+          <div class="hero-card__media">
+            <img src="{{ . }}" alt="{{ $hero.Params.alt | default $hero.Title }}" loading="eager" fetchpriority="high" decoding="async">
+          </div>
+        {{ end }}
+        <div class="hero-card__caption">
+          <div class="hero-card__meta">
+            {{ with index ($hero.GetTerms "categories") 0 }}<span class="post-card__cat">{{ .LinkTitle }}</span>{{ end }}
+            <span>{{ $hero.ReadingTime }} Min. Lesezeit</span>
+          </div>
+          <strong class="hero-card__title">{{ $hero.Title }}</strong>
+        </div>
+      </a>
+      <span class="hero-card__tape" aria-hidden="true"></span>
+    </div>
+  {{ end }}
+</section>
+
+{{ with .Params.startHere }}
+  <section class="home-section">
+    <header class="section-head">
+      <h2 class="section-head__title">Starte hier</h2>
+      <p class="section-head__note">Die fünf Artikel, mit denen ich selbst angefangen habe</p>
+    </header>
+    <div class="start-list">
+      {{ range $i, $slug := . }}
+        {{ with site.GetPage (printf "/posts/%s" $slug) }}
+          <a class="start-item" href="{{ .RelPermalink }}">
+            <span class="start-item__num">{{ printf "%02d" (add $i 1) }}</span>
+            <span class="start-item__text">
+              <span class="start-item__cat">{{ with index (.GetTerms "categories") 0 }}{{ .LinkTitle }}{{ end }}</span>
+              <span class="start-item__title">{{ .Title }}</span>
+            </span>
+            <span class="start-item__arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        {{ end }}
+      {{ end }}
+    </div>
+  </section>
+{{ end }}
+
+<section class="home-section">
+  <header class="section-head">
+    <h2 class="section-head__title">Neueste Artikel</h2>
+    <a class="section-head__link" href="{{ "posts/" | relLangURL }}">Alle {{ $count }} Artikel &rarr;</a>
+  </header>
+  <div class="post-grid">
+    {{ range first 6 (after 1 $posts) }}
+      {{ partial "article-link/card.html" . }}
+    {{ end }}
+  </div>
+</section>
+
+<section class="home-section">
+  <header class="section-head">
+    <h2 class="section-head__title">Themen</h2>
+    <a class="section-head__link" href="{{ "categories/" | relLangURL }}">Alle Kategorien &rarr;</a>
+  </header>
+  <div class="topic-grid">
+    {{ $descriptions := dict
+      "smart-home" "Home Assistant, Zigbee, ESPHome, Sensoren und Automatisierungen"
+      "server-und-netzwerk" "Unraid, Docker, Backups, Netzwerk und lokale Dienste"
+      "3d-druck" "Elegoo Neptune 4, OrcaSlicer, Upgrades und Ersatzteile"
+    }}
+    {{ range $slug, $taxonomy := .Site.Taxonomies.categories }}
+      {{ $desc := index $descriptions $slug | default "" }}
+      <a class="topic-card" href="{{ $taxonomy.Page.RelPermalink }}">
+        <span class="topic-card__count">{{ len $taxonomy.Pages }} {{ cond (eq (len $taxonomy.Pages) 1) "Artikel" "Artikel" }}</span>
+        <span class="topic-card__title">{{ $taxonomy.Page.LinkTitle }}</span>
+        <span class="topic-card__desc">{{ $desc }}</span>
+        <span class="topic-card__arrow" aria-hidden="true">&rarr;</span>
+      </a>
+    {{ end }}
+  </div>
+</section>

@@ -13,8 +13,8 @@ tags:
 - Home Assistant
 - Zigbee2MQTT
 showTableOfContents: true
+cardImage: true
 ---
-
 Wer Zigbee-Geräte in Home Assistant einbinden will, steht vor einer grundlegenden Entscheidung: **Zigbee2MQTT (Z2M)** oder **ZHA (Zigbee Home Automation)**? Beide machen im Grunde das Gleiche – Zigbee-Geräte mit Home Assistant verbinden. Aber der Weg dahin und die Möglichkeiten unterscheiden sich deutlich.
 
 Ich habe mit ZHA angefangen, bin nach ein paar Monaten zu Zigbee2MQTT gewechselt und bin seitdem dabei geblieben. Hier ist mein ehrlicher Vergleich.

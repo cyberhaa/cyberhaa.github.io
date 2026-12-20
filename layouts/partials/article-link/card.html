@@ -1,0 +1,43 @@
+{{- $page := . -}}
+{{- $featured := "" -}}
+{{- $featuredURL := "" -}}
+{{- with partial "functions/feature-image.html" . -}}
+  {{- $featured = $page.Resources.Get . -}}
+  {{- if not $featured }}{{ $featured = resources.Get . }}{{ end -}}
+{{- end -}}
+{{- if not $featured -}}
+  {{- $images := .Resources.ByType "image" -}}
+  {{- range slice "*feature*" "*cover*" "*thumbnail*" -}}
+    {{- if not $featured }}{{ $featured = $images.GetMatch . }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- with $featured -}}
+  {{- $img := . -}}
+  {{- if ne .MediaType.SubType "svg" -}}
+    {{- with try (.Resize "720x") -}}
+      {{- with .Value }}{{ $img = . }}{{ end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $featuredURL = $img.RelPermalink -}}
+{{- end -}}
+{{- $alt := $page.Params.alt | default $page.Title -}}
+{{- $cat := "" -}}
+{{- with index ($page.GetTerms "categories") 0 -}}{{ $cat = .LinkTitle }}{{ end -}}
+
+<article class="post-card">
+  <a class="post-card__link" href="{{ $page.RelPermalink }}">
+    {{ with $featuredURL }}
+      <div class="post-card__media">
+        <img src="{{ . }}" alt="{{ $alt }}" loading="lazy" decoding="async">
+      </div>
+    {{ end }}
+    <div class="post-card__body">
+      <div class="post-card__meta">
+        {{ with $cat }}<span class="post-card__cat">{{ . }}</span>{{ end }}
+        <time datetime="{{ $page.Date.Format "2006-01-02" }}">{{ $page.Date | time.Format "2. January 2006" }}</time>
+      </div>
+      <h2 class="post-card__title">{{ $page.Title }}</h2>
+      <p class="post-card__summary">{{ $page.Description | default ($page.Summary | plainify) }}</p>
+    </div>
+  </a>
+</article>

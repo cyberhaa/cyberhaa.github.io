@@ -23,6 +23,7 @@ faq:
   a: Als VM bekommst du Home Assistant OS mit Supervisor, Add-on-Store und One-Click-Backups. Als Container fehlen dir diese Komfortfunktionen.
 - q: Kann ich Immich und AgentDVR auf demselben Server betreiben?
   a: Ja, solange genügend RAM vorhanden ist. Plane für Immich mit Machine Learning 2–4 GB ein und für AgentDVR etwa 500 MB.
+cardImage: true
 ---
 Einer der größten Vorteile von [Unraid gegenüber einer Synology](/posts/unraid-vs-synology-warum-kein-fertiges-nas/) ist die Docker-Unterstützung. Über die Community Applications installierst du Container mit einem Klick – kein docker-compose, kein Terminal. Einfach Template auswählen, Pfade eintragen, starten.
 

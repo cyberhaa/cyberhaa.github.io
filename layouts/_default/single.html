@@ -1,0 +1,172 @@
+{{ define "main" }}
+  {{ .Scratch.Set "scope" "single" }}
+  {{ $isPost := eq .Section "posts" }}
+  {{ $showReadingProgress := site.Params.article.showReadingProgress | default false }}
+  {{ if isset .Params "showreadingprogress" }}
+    {{ $showReadingProgress = .Params.showReadingProgress }}
+  {{ end }}
+  {{ if and $showReadingProgress $isPost }}
+    {{ partial "reading-progress.html" . }}
+  {{ end }}
+
+  {{ $showDate := .Params.showDate | default true }}
+  {{ $showUpdated := .Params.showDateUpdated | default true }}
+  {{ $showAuthor := .Params.showAuthor | default true }}
+  {{ $showToc := .Params.showTableOfContents | default true }}
+  {{ $showRelated := .Params.showRelatedContent | default true }}
+  {{ $showPagination := .Params.showPagination | default true }}
+  {{ $showHero := .Params.showHero | default true }}
+
+  {{ $cat := "" }}
+  {{ with index (.GetTerms "categories") 0 }}{{ $cat = . }}{{ end }}
+  {{ $author := .Site.Params.Author }}
+  {{ $avatar := "" }}
+  {{ with $author.image }}
+    {{ with resources.Get . }}
+      {{ if ne .MediaType.SubType "svg" }}
+        {{ with try (.Fill "96x96 Center q90") }}{{ with .Value }}{{ $avatar = .RelPermalink }}{{ end }}{{ end }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+  {{ $hasToc := and $showToc (in .TableOfContents "<ul") }}
+
+  <article class="post{{ if not $isPost }} post--page{{ end }}">
+    <header class="post__header">
+      {{ if $isPost }}
+        <div class="post__eyebrow">
+          {{ with $cat }}<a class="post__cat" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}
+          <span class="post__meta">
+            {{ if $showDate }}
+              <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format "2. January 2006" }}</time>
+              <span class="sep" aria-hidden="true">&middot;</span>
+            {{ end }}
+            {{ .ReadingTime }} Min. Lesezeit
+            {{ if and $showUpdated (ne (.Date.Format "2006-01-02") (.Lastmod.Format "2006-01-02")) }}
+              <span class="sep" aria-hidden="true">&middot;</span>
+              <span>Aktualisiert am {{ .Lastmod | time.Format "2. January 2006" }}</span>
+            {{ end }}
+          </span>
+        </div>
+      {{ end }}
+
+      <h1 class="post__title">{{ .Title }}</h1>
+      {{ with .Description }}<p class="post__lead">{{ . }}</p>{{ end }}
+
+      {{ if and $isPost $showAuthor }}
+        <div class="post__byline">
+          <span>Von <strong>{{ $author.name }}</strong></span>
+        </div>
+      {{ end }}
+    </header>
+
+    {{ if and $showHero (not .Params.cardImage) }}
+      {{ with .Resources.GetMatch "*feature*" }}
+        {{ $img := . }}
+        {{ if ne .MediaType.SubType "svg" }}
+          {{ with try (.Resize "1400x") }}{{ with .Value }}{{ $img = . }}{{ end }}{{ end }}
+        {{ end }}
+        <figure class="post__figure">
+          <img
+            src="{{ $img.RelPermalink }}"
+            alt="{{ $.Params.alt | default $.Title }}"
+            width="{{ $img.Width }}"
+            height="{{ $img.Height }}"
+            loading="eager"
+            fetchpriority="high"
+            decoding="async">
+          {{ with $.Params.featureimagecaption }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}
+        </figure>
+      {{ end }}
+    {{ end }}
+
+    <div class="post__layout{{ if $hasToc }} has-toc{{ end }}">
+      {{ if $hasToc }}
+        <aside class="post__toc" aria-label="Inhaltsverzeichnis">
+          <details class="toc-box">
+            <summary>Inhalt</summary>
+            {{ .TableOfContents }}
+          </details>
+        </aside>
+      {{ end }}
+      <div class="post__body article-content">
+        {{ .Content }}
+      </div>
+    </div>
+
+    <footer class="post__footer">
+      {{ if and $isPost $showAuthor }}
+        <section class="author-box" aria-label="Über die Autorin">
+          {{ with $avatar }}<img class="author-box__avatar" src="{{ . }}" alt="{{ $author.name }}" width="72" height="72" loading="lazy">{{ end }}
+          <div class="author-box__text">
+            <p class="author-box__name">{{ $author.name }}</p>
+            {{ with $author.bio }}<p class="author-box__bio">{{ . }}</p>{{ end }}
+            <p class="author-box__links">
+              {{ range $author.links }}
+                {{ if .email }}<a href="{{ .email }}">Schreib mir eine Mail</a>{{ end }}
+              {{ end }}
+              <a href="{{ "about/" | relLangURL }}">Mehr über mich</a>
+            </p>
+          </div>
+        </section>
+      {{ end }}
+
+      {{ if and $isPost $showRelated }}
+        {{ $limit := site.Params.article.relatedContentLimit | default 3 }}
+        {{ $cats := .Params.categories | default slice }}
+        {{ $tags := .Params.tags | default slice }}
+        {{ $scored := slice }}
+        {{ range where site.RegularPages "Section" "posts" }}
+          {{ if ne .RelPermalink $.RelPermalink }}
+            {{ $score := add (mul 3 (len (intersect $cats (.Params.categories | default slice)))) (mul 2 (len (intersect $tags (.Params.tags | default slice)))) }}
+            {{ if gt $score 0 }}
+              {{ $scored = $scored | append (dict "page" . "score" $score) }}
+            {{ end }}
+          {{ end }}
+        {{ end }}
+        {{ $scored = sort $scored "score" "desc" }}
+        {{ $related := slice }}
+        {{ range first $limit $scored }}{{ $related = $related | append .page }}{{ end }}
+        {{ with $related }}
+          <section class="related" aria-label="Passende Artikel">
+            <h2 class="related__title">Passt dazu</h2>
+            <div class="post-grid post-grid--related">
+              {{ range . }}
+                {{ partial "article-link/card.html" . }}
+              {{ end }}
+            </div>
+          </section>
+        {{ end }}
+      {{ end }}
+
+      {{ if and $isPost $showPagination }}
+        {{ $prev := .PrevInSection }}
+        {{ $next := .NextInSection }}
+        {{ if or $prev $next }}
+          <nav class="post-nav" aria-label="Weitere Artikel">
+            {{ with $prev }}
+              <a class="post-nav__item post-nav__item--prev" href="{{ .RelPermalink }}">
+                <span class="post-nav__label">&larr; Vorheriger Artikel</span>
+                <span class="post-nav__title">{{ .Title }}</span>
+              </a>
+            {{ else }}<span></span>{{ end }}
+            {{ with $next }}
+              <a class="post-nav__item post-nav__item--next" href="{{ .RelPermalink }}">
+                <span class="post-nav__label">Nächster Artikel &rarr;</span>
+                <span class="post-nav__title">{{ .Title }}</span>
+              </a>
+            {{ end }}
+          </nav>
+        {{ end }}
+      {{ end }}
+    </footer>
+  </article>
+
+  {{ if $hasToc }}
+    <script>
+      (function () {
+        var toc = document.querySelector(".toc-box");
+        if (toc && window.matchMedia("(min-width: 1081px)").matches) toc.open = true;
+      })();
+    </script>
+  {{ end }}
+{{ end }}

@@ -1,6 +1,6 @@
 ---
 title: "Über mich"
-description: "Patricia Dzolic von Unser Zuhause Haus: Smart Home ohne Cloud im Bestandshaus – mit Home Assistant, Unraid, Zigbee, 3D-Druck und lokalem Backup."
+description: "Patricia Dzolic von Unser Zuhause Haus: Smart Home ohne Cloud im Haus – mit Home Assistant, Unraid, Zigbee, 3D-Druck und lokalem Backup."
 summary: "Wer hinter Unser Zuhause Haus steckt, wie unser Smart Home aufgebaut ist und warum ich mein Wissen hier teile."
 showAuthor: false
 showDate: false

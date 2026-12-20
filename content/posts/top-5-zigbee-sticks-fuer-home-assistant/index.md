@@ -24,6 +24,7 @@ faq:
   a: Der P nutzt den CC2652P, der E den EFR32MG21. Für Zigbee2MQTT nimmst du die P-Version; der E lässt sich später gut als Router oder für Thread nutzen.
 - q: Kann ich mehrere Zigbee-Netze parallel betreiben?
   a: Ja, Home Assistant verwaltet auch mehrere Koordinatoren. Achte darauf, dass die Netze unterschiedliche Zigbee-Kanäle nutzen, damit sie sich nicht gegenseitig stören.
+cardImage: true
 ---
 Wer sein Smart Home ernst nimmt, wirft die ganzen proprietären Hubs von Philips Hue, IKEA oder Aqara früher oder später genervt raus. Das Ziel ist klar: **Ein einziger Zigbee-Stick am Home-Assistant-Server**, der alle Geräte zentral und lokal steuert. Das spart nicht nur Strom und Steckdosen, sondern reduziert auch die Verzögerung beim Schalten extrem.
 

@@ -1,11 +1,11 @@
 {{- $items := .Page.Params.faq -}}
 {{- with $items -}}
-<div class="faq-list my-4">
-  {{- range . }}
-  <details class="faq-item my-3 rounded-lg border border-neutral-200 dark:border-neutral-700 p-4">
-    <summary class="font-semibold cursor-pointer">{{ .q }}</summary>
-    <div class="mt-2">{{ .a | markdownify }}</div>
-  </details>
-  {{- end }}
-</div>
+  <div class="faq-list">
+    {{- range . }}
+      <details class="faq-item">
+        <summary>{{ .q }}</summary>
+        <div class="faq-item__a">{{ .a | markdownify }}</div>
+      </details>
+    {{- end }}
+  </div>
 {{- end -}}

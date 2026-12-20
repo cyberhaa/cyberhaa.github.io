@@ -12,8 +12,8 @@ tags:
 - Unraid
 - Mini-PC
 showTableOfContents: true
+cardImage: true
 ---
-
 Wenn man "NAS kaufen" googelt, landet man unweigerlich bei Synology. Die DiskStations sind überall empfohlen, sehen schick aus und versprechen einfache Einrichtung. Ich hab trotzdem keins gekauft – und stattdessen Unraid auf einen [Mini-PC](/posts/mini-pc-vs-pi-unraid-switch/) gepackt. Hier ist warum.
 
 ## Was Synology gut kann

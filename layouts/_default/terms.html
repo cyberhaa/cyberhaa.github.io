@@ -1,0 +1,22 @@
+{{ define "main" }}
+  <header class="page-head">
+    <p class="eyebrow"><span class="eyebrow__mark" aria-hidden="true"></span>Übersicht</p>
+    <h1 class="page-head__title">{{ .Title }}</h1>
+    <p class="page-head__intro">
+      {{ if eq .Data.Plural "categories" }}
+        Alle Artikel nach Themengebiet sortiert.
+      {{ else }}
+        Alle Schlagwörter von A bis Z – von Home Assistant bis Zigbee2MQTT.
+      {{ end }}
+    </p>
+  </header>
+
+  <div class="term-list">
+    {{ range .Data.Terms.Alphabetical }}
+      <a class="term-item" href="{{ .Page.RelPermalink }}">
+        <span class="term-item__name">{{ .Page.LinkTitle }}</span>
+        <span class="term-item__count">{{ .Count }}</span>
+      </a>
+    {{ end }}
+  </div>
+{{ end }}

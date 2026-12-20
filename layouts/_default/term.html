@@ -1,0 +1,21 @@
+{{ define "main" }}
+  {{ $pages := .Pages.ByDate.Reverse }}
+  <header class="page-head">
+    <p class="eyebrow">
+      <span class="eyebrow__mark" aria-hidden="true"></span>
+      {{ if eq .Data.Plural "categories" }}Kategorie{{ else }}Schlagwort{{ end }}
+    </p>
+    <h1 class="page-head__title">{{ .Title }}</h1>
+    <p class="page-head__intro">{{ len $pages }} {{ cond (eq (len $pages) 1) "Artikel" "Artikel" }} zu diesem Thema.</p>
+  </header>
+
+  {{ with .Content }}
+    <div class="page-head__intro">{{ . }}</div>
+  {{ end }}
+
+  <div class="post-grid post-grid--list">
+    {{ range $pages }}
+      {{ partial "article-link/card.html" . }}
+    {{ end }}
+  </div>
+{{ end }}

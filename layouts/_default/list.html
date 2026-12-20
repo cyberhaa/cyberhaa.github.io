@@ -1,0 +1,26 @@
+{{ define "main" }}
+  <header class="page-head">
+    <p class="eyebrow"><span class="eyebrow__mark" aria-hidden="true"></span>Alle Artikel</p>
+    <h1 class="page-head__title">{{ .Title }}</h1>
+    {{ with .Content }}<div class="page-head__intro">{{ . }}</div>{{ end }}
+  </header>
+
+  {{ $paginator := .Paginate .Pages.ByDate.Reverse }}
+  <div class="post-grid post-grid--list">
+    {{ range $paginator.Pages }}
+      {{ partial "article-link/card.html" . }}
+    {{ end }}
+  </div>
+
+  {{ if gt $paginator.TotalPages 1 }}
+    <nav class="pager" aria-label="Seiten">
+      {{ if $paginator.HasPrev }}
+        <a class="pager__step" href="{{ $paginator.Prev.URL }}" rel="prev">&larr; Zurück</a>
+      {{ else }}<span></span>{{ end }}
+      <span class="pager__count">Seite {{ $paginator.PageNumber }} von {{ $paginator.TotalPages }}</span>
+      {{ if $paginator.HasNext }}
+        <a class="pager__step" href="{{ $paginator.Next.URL }}" rel="next">Weiter &rarr;</a>
+      {{ else }}<span></span>{{ end }}
+    </nav>
+  {{ end }}
+{{ end }}

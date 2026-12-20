@@ -13,8 +13,8 @@ tags:
 - ESP32
 - Home Assistant
 showTableOfContents: true
+cardImage: true
 ---
-
 Zigbee-Sensoren sind praktisch – aber manchmal will man was Spezielles, das es fertig nicht gibt. Oder man will einfach nicht 25€ für einen Temperatursensor ausgeben, wenn ein ESP32 mit Sensor-Modul für unter 10€ das Gleiche kann.
 
 Mit **ESPHome** baust du dir in 15 Minuten eigene Sensoren, die direkt in Home Assistant auftauchen. Kein Programmieren nötig – alles läuft über eine YAML-Config. Und das Beste: Die Dinger laufen über WLAN, du brauchst keinen Zigbee-Stick dafür.

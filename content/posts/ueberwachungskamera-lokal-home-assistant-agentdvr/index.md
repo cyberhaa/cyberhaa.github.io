@@ -13,8 +13,8 @@ tags:
 - Unraid
 - Sicherheit
 showTableOfContents: true
+cardImage: true
 ---
-
 Die meisten Überwachungskameras wollen dich in ein Cloud-Abo drücken. Ring, Arlo, Nest – alle speichern deine Videos auf fremden Servern und verlangen monatlich Geld dafür. Und wenn der Hersteller den Dienst einstellt? Dann hast du eine teure Kamera ohne Aufzeichnung.
 
 Bei mir läuft das anders: Meine Kameras streamen direkt in **AgentDVR** auf meinem [Unraid-Server](/posts/mini-pc-vs-pi-unraid-switch/). Lokale Aufzeichnung, Bewegungserkennung, Push-Benachrichtigungen über Home Assistant – alles ohne Cloud, alles unter meiner Kontrolle.

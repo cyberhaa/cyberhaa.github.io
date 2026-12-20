@@ -13,8 +13,8 @@ tags:
 - Neptune 4
 - Klipper
 showTableOfContents: true
+cardImage: true
 ---
-
 Wenn man einen 3D-Drucker kauft, dauert es ungefähr eine Woche bis man anfängt, Upgrades zu recherchieren. Das Internet ist voll mit "Must-Have Mods" – aber ehrlich gesagt ist die Hälfte davon Geldverschwendung. Zumindest bei modernen Druckern wie dem Elegoo Neptune 4, der ab Werk schon ziemlich gut ist.
 
 Hier sind die Upgrades die bei mir einen echten Unterschied gemacht haben – und ein paar, die ich mir hätte sparen können.

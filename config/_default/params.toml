@@ -1,6 +1,6 @@
 # -- Theme Options (Blowfish v3) --
 
-colorScheme = "autumn"
+colorScheme = "werkstatt"
 defaultAppearance = "light"
 autoSwitchAppearance = true
 
@@ -31,8 +31,8 @@ fingerprintAlgorithm = "sha512"
   metaDescriptionOrder = ["description", "summary", "site"]
 
 [header]
-  layout = "fixed-fill-blur"
-  mobileMenuStyle = "dropdown"
+  # Eigenes Header-Partial unter layouts/partials/header/custom.html
+  layout = "custom"
 
 [footer]
   showMenu = true
@@ -42,13 +42,8 @@ fingerprintAlgorithm = "sha512"
   showScrollToTop = true
 
 [homepage]
-  layout = "profile"
-  showRecent = true
-  showRecentItems = 9
-  showMoreLink = true
-  showMoreLinkDest = "/posts/"
-  cardView = true
-  cardViewScreenWidth = false
+  # Eigene Startseite unter layouts/partials/home/custom.html
+  layout = "custom"
 
 [article]
   showDate = true
@@ -60,9 +55,7 @@ fingerprintAlgorithm = "sha512"
   showAuthorBottom = false
   showHero = true
   heroStyle = "big"
-  layoutBackgroundBlur = true
-  layoutBackgroundHeaderSpace = true
-  showBreadcrumbs = true
+  showBreadcrumbs = false
   showDraftLabel = true
   showEdit = false
   showHeadingAnchors = true
@@ -72,22 +65,17 @@ fingerprintAlgorithm = "sha512"
   showReadingProgress = true
   showTableOfContents = true
   showRelatedContent = true
-  relatedContentLimit = 4
+  relatedContentLimit = 3
   showTaxonomies = true
   showAuthorsBadges = false
   showWordCount = false
-  sharingLinks = ["pinterest", "facebook", "email", "telegram", "reddit"]
+  sharingLinks = []
   showZenMode = false
 
 [list]
-  showHero = true
-  heroStyle = "background"
-  layoutBackgroundBlur = true
-  layoutBackgroundHeaderSpace = false
-  showBreadcrumbs = true
+  showHero = false
+  showBreadcrumbs = false
   showSummary = true
-  showViews = false
-  showLikes = false
   showTableOfContents = false
   showCards = true
   orderByWeight = false
@@ -95,7 +83,7 @@ fingerprintAlgorithm = "sha512"
   cardView = true
   cardViewScreenWidth = false
   constrainItemsWidth = false
-  featureImageHover = true
+  featureImageHover = false
 
 [sitemap]
   # Dünne Tag-/Kategorie-Seiten nicht in die Sitemap aufnehmen
@@ -104,13 +92,13 @@ fingerprintAlgorithm = "sha512"
 [taxonomy]
   showTermCount = true
   showHero = false
-  showBreadcrumbs = true
+  showBreadcrumbs = false
   showTableOfContents = false
   cardView = true
 
 [term]
   showHero = false
-  showBreadcrumbs = true
+  showBreadcrumbs = false
   showTableOfContents = false
   groupByYear = false
   cardView = true

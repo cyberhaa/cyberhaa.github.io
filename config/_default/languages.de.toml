@@ -13,8 +13,8 @@ title = "Unser Zuhause Haus"
 [params.author]
   name = "Patricia Dzolic"
   image = "img/avatar.png"
-  headline = "Smart Home ohne Cloud – für Familien im Bestandshaus"
-  bio = "Ich mache unser Bestandshaus Schritt für Schritt zum lokalen Smart Home – mit Home Assistant, Unraid, 3D-Druck und Mähroboter-Tuning. Alles praxiserprobt, ohne Cloud-Zwang."
+  headline = "Smart Home ohne Cloud – für dein Haus"
+  bio = "Ich mache unser Haus Schritt für Schritt zum lokalen Smart Home – mit Home Assistant, Unraid, 3D-Druck und Mähroboter-Tuning. Alles praxiserprobt, ohne Cloud-Zwang."
   links = [
     { email = "mailto:info@unserzuhausehaus.de" },
     { rss = "/index.xml" },

@@ -1,0 +1,36 @@
+/* Werkstatt – warmes Papier, Tinte, Moosgrün und Bernstein */
+:root {
+  --color-neutral: 247, 244, 238;
+  --color-neutral-50: 253, 251, 247;
+  --color-neutral-100: 247, 244, 238;
+  --color-neutral-200: 237, 231, 220;
+  --color-neutral-300: 220, 211, 196;
+  --color-neutral-400: 184, 172, 153;
+  --color-neutral-500: 140, 128, 109;
+  --color-neutral-600: 107, 97, 82;
+  --color-neutral-700: 75, 67, 56;
+  --color-neutral-800: 43, 37, 30;
+  --color-neutral-900: 26, 22, 17;
+
+  --color-primary-50: 242, 247, 243;
+  --color-primary-100: 227, 239, 230;
+  --color-primary-200: 198, 222, 205;
+  --color-primary-300: 156, 197, 169;
+  --color-primary-400: 111, 165, 129;
+  --color-primary-500: 74, 134, 96;
+  --color-primary-600: 47, 98, 71;
+  --color-primary-700: 37, 78, 57;
+  --color-primary-800: 29, 60, 45;
+  --color-primary-900: 20, 42, 32;
+
+  --color-secondary-50: 253, 248, 240;
+  --color-secondary-100: 249, 238, 221;
+  --color-secondary-200: 241, 217, 184;
+  --color-secondary-300: 228, 188, 136;
+  --color-secondary-400: 212, 154, 85;
+  --color-secondary-500: 184, 122, 51;
+  --color-secondary-600: 150, 96, 31;
+  --color-secondary-700: 116, 74, 23;
+  --color-secondary-800: 82, 52, 16;
+  --color-secondary-900: 48, 30, 9;
+}

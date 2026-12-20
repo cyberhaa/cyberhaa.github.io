@@ -24,6 +24,7 @@ faq:
   a: Ja, das beheizte Bett reicht dafür aus. Für Outdoor-Projekte würde ich statt PLA zu PETG oder ASA greifen – mehr dazu in meinem Filament-Vergleich.
 - q: Brauche ich Klipper-Erfahrung für den Neptune 4?
   a: Nein. Klipper ist ab Werk installiert und über den Touchscreen bedienbar. Mit der Konfiguration im Webinterface beschäftigst du dich erst, wenn du den Drucker tunen willst.
+cardImage: true
 ---
 Du hast dir einen [Elegoo Neptune 4 *](https://amzn.to/4uA3fjG) bestellt und der Karton steht vor dir. Und jetzt? YouTube-Videos zum Thema sind entweder 45 Minuten lang oder setzen voraus, dass du schon weißt was "Z-Offset" und "Flow Rate" bedeuten.
 

@@ -31,7 +31,7 @@ Der Klassiker. Der originale Griff am Wassertank der EQ6 Serie 700 ist eine Soll
 Der Ersteller schreibt ehrlich dazu: "It works, but the model fits not perfectly." – und genau so ist es. Der Griff sitzt, hält, funktioniert. Aber er ist nicht 100% formschlüssig wie das Original. Für den Alltag völlig ausreichend.
 
 **Druckeinstellungen:**
-- **Material:** PETG (hitzebeständiger als PLA – der Tank wird mit warmem Wasser befüllt)
+- **Material:** [PETG *](https://amzn.to/4dH0CW8) (hitzebeständiger als PLA – der Tank wird mit warmem Wasser befüllt)
 - **Layer:** 0.2mm
 - **Infill:** 80-100% (muss Zugkräfte aushalten)
 - **Supports:** Je nach Orientierung nötig – am besten flach drucken

@@ -39,7 +39,7 @@ Mein [Mini-PC *](https://amzn.to/3ZKYmH2) hat für ähnliches Geld einen Ryzen 7
 
 Synology nutzt klassisches RAID. Das heißt: Alle Festplatten sollten gleich groß sein. Wenn du mit 2x 4TB anfängst und später auf 8TB erweitern willst, musst du beide Platten tauschen.
 
-Unraid ist da komplett anders: Du kannst Festplatten beliebiger Größe mischen. Eine 2TB, eine 4TB und eine 8TB? Kein Problem. Einfach reinstecken und der Pool wird größer. Genau das brauche ich – ich kaufe Festplatten wenn sie im Angebot sind, egal welche Größe.
+Unraid ist da komplett anders: Du kannst Festplatten beliebiger Größe mischen. Eine 2TB, eine 4TB und eine 8TB? Kein Problem. Einfach reinstecken und der Pool wird größer. Genau das brauche ich – ich kaufe [Festplatten *](https://amzn.to/3PL4CNh) wenn sie im Angebot sind, egal welche Größe.
 
 ### 3. VMs und Docker ohne Limits
 

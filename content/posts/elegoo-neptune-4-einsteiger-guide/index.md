@@ -102,7 +102,7 @@ Die Standard-Profile von OrcaSlicer für den Neptune 4 funktionieren sofort gut.
 
 **Erster Layer haftet nicht:**
 - Z-Offset zu hoch → näher ans Bett (0.05mm Schritte)
-- Bett nicht sauber → mit Isopropanol abwischen
+- Bett nicht sauber → mit [Isopropanol *](https://link.amazon/B09cUgiEr) abwischen
 - Bett-Temperatur zu niedrig → 60°C für PLA
 
 **Filament kommt nicht aus der Düse:**

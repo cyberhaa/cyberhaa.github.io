@@ -151,10 +151,10 @@ Das Schöne an dieser Lösung: Du musst nicht alles auf einmal umbauen. Home Ass
 
 Wenn dann irgendwann ein PowerNet-Aktor stirbt und auf eBay keiner mehr aufzutreiben ist, ersetzt du genau diesen einen Aktor durch was Modernes:
 
-- **Lichtschalter:** Shelly 1 hinter den bestehenden Schalter klemmen (WLAN, lokal steuerbar)
-- **Dimmer:** Shelly Dimmer 2 oder Zigbee-Dimmer (z.B. über einen [Zigbee-Stick](/posts/top-5-zigbee-sticks-fuer-home-assistant/))
+- **Lichtschalter:** [Shelly 1 Gen4 *](https://link.amazon/B0i4NDDtl) (2er-Pack) hinter den bestehenden Schalter klemmen (WLAN, lokal steuerbar)
+- **Dimmer:** [Shelly Dimmer 2 *](https://link.amazon/B08LuLkE4) (2er-Pack) oder Zigbee-Dimmer (z.B. über einen [Zigbee-Stick](/posts/top-5-zigbee-sticks-fuer-home-assistant/))
 - **Rollladenaktoren:** Shelly 2PM oder Zigbee-Rollladenaktoren
-- **Heizungssteuerung:** Zigbee-Thermostate (z.B. Aqara E1)
+- **Heizungssteuerung:** Zigbee-Thermostate (z.B. [Aqara W600 *](https://link.amazon/B0dLU4mHH))
 
 Home Assistant ist dabei der zentrale Punkt, der sowohl die alten PowerNet-Geräte als auch die neuen Zigbee/WLAN-Geräte unter einem Dach vereint. Für die Bewohner ändert sich nichts – die Automatisierungen laufen einfach weiter, egal ob das Signal über Powerline oder Zigbee kommt.
 

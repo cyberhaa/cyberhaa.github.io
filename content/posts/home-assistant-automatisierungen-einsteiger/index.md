@@ -36,7 +36,7 @@ Die Klassiker-Automatisierung. Ein [Bewegungssensor *](https://amzn.to/4nMnKHi) 
 
 ## 2. Heizung runter wenn das Fenster offen ist
 
-Jeder kennt es: Man lüftet und vergisst, die Heizung runterzudrehen. Mit einem [Tür-/Fenstersensor *](https://amzn.to/3Ptt6uC) für 10€ ist das Problem gelöst.
+Jeder kennt es: Man lüftet und vergisst, die Heizung runterzudrehen. Mit einem [Tür-/Fenstersensor *](https://amzn.to/3Ptt6uC) für 10€ ist das Problem gelöst. Dazu brauchst du ein smartes Heizkörperthermostat – zum Beispiel das [Aqara W600 *](https://link.amazon/B0dLU4mHH).
 
 **So baust du es:**
 1. **Auslöser:** Fenstersensor → "offen" für 2 Minuten

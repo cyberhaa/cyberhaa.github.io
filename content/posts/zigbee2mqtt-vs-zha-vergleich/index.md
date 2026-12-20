@@ -70,7 +70,7 @@ Zigbee2MQTT läuft als separater Dienst (Docker-Container oder HA Add-on) und ko
 ## Wann ZHA die richtige Wahl ist
 
 - Du fängst gerade erst an und willst es einfach haben
-- Du nutzt den offiziellen SkyConnect-Stick
+- Du nutzt den offiziellen [SkyConnect *](https://amzn.to/4rub4WP)
 - Du hast nur "Standard-Geräte" (Philips Hue, IKEA, Aqara Basics)
 - Du willst keinen MQTT-Broker betreiben
 
@@ -90,7 +90,7 @@ Deshalb mein Rat: Entscheide dich am Anfang und bleib dabei. Wenn du unsicher bi
 
 ## Mein Setup
 
-Ich nutze Zigbee2MQTT als Docker-Container auf [Unraid](/posts/mini-pc-vs-pi-unraid-switch/), mit Mosquitto als MQTT-Broker. Der [Sonoff ZBDongle-P](/posts/top-5-zigbee-sticks-fuer-home-assistant/) ist per [USB Passthrough](/posts/install-ha-vm/) an die Home Assistant VM durchgereicht.
+Ich nutze Zigbee2MQTT als Docker-Container auf [Unraid](/posts/mini-pc-vs-pi-unraid-switch/), mit Mosquitto als MQTT-Broker. Der [Sonoff ZBDongle-P *](https://amzn.to/40opU4Z) ist per [USB Passthrough](/posts/install-ha-vm/) an die Home Assistant VM durchgereicht.
 
 Das Netzwerk läuft seit über einem Jahr ohne einen einzigen Ausfall. Über 40 Geräte, null Probleme. Das war mit dem ConBee II und ZHA damals anders – da gab es regelmäßig Verbindungsabbrüche.
 

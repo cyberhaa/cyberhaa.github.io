@@ -29,6 +29,8 @@ Ein 3D-Drucker ohne Kamera ist wie ein Server ohne Netzwerk: Man weiß nie genau
 
 Als mein Elegoo Neptune 4 Plus endlich lief, wollte ich natürlich sofort eine einfache, günstige No-Name USB-Webcam anschließen, um den Druckfortschritt bequem vom Schreibtisch (oder später übers Smart Home) zu überwachen. 
 
+Wer keine No-Name-Kamera verbauen möchte, kann zur [Logitech C270 HD Webcam *](https://link.amazon/B0geN18wS) greifen – sie nutzt ebenfalls den UVC-Standard und lässt sich mit demselben Setup ansprechen. 
+
 Kamera in den USB-Port gesteckt, das Fluidd/Mainsail-Webinterface geöffnet und... **das Bild bleibt schwarz.** Wenn dir das auch so geht, liegt es meistens daran, dass der Standard-Dienst für die Kamera (`webcamd`) auf dem Neptune 4 nicht weiß, wo das Programm liegt, oder schlichtweg den falschen USB-Port abfragt. Nach einigem Suchen per SSH habe ich das Problem gelöst. Hier ist die Schritt-für-Schritt-Anleitung, wie du jede günstige Kamera zum Laufen bringt.
 
 ## 1. Den Standort des Streamers finden

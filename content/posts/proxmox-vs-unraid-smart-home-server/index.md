@@ -41,7 +41,7 @@ Unraid kostet zwar Geld (es gibt je nach Version verschiedene Lizenzen), aber na
 Hier sind die Gründe, die für mich den Ausschlag gegeben haben:
 
 ### 1. Bootet vom USB-Stick
-Unraid installiert man nicht auf der internen Festplatte. Es bootet von einem handelsüblichen USB-Stick und lädt sich komplett in den Arbeitsspeicher (RAM). 
+Unraid installiert man nicht auf der internen Festplatte. Es bootet von einem handelsüblichen [USB-Stick *](https://link.amazon/B017X5UBW) (z. B. SanDisk Ultra 32 GB im 2er-Pack) und lädt sich komplett in den Arbeitsspeicher (RAM). 
 Der riesige Vorteil: Meine schnelle 1TB NVMe SSD im Mini-PC ist komplett frei für meine virtuellen Maschinen und Docker-Container. Das System blockiert keinen wertvollen Speicherplatz.
 
 ### 2. Festplatten mischen, wie man will

@@ -20,7 +20,7 @@ Hier sind 5 Automatisierungen, die bei mir seit Tag 1 laufen und die du in 5 Min
 
 ## 1. Licht an bei Bewegung (und aus nach 3 Minuten)
 
-Die Klassiker-Automatisierung. Ein [Bewegungssensor *](https://amzn.to/4nMnKHi) im Flur, und das Licht geht automatisch an wenn jemand vorbeiläuft. Nach 3 Minuten ohne Bewegung wieder aus.
+Die Klassiker-Automatisierung. Ein [Bewegungssensor *](https://amzn.to/4nMnKHi) im Flur, und das Licht geht automatisch an wenn jemand vorbeiläuft. Nach 3 Minuten ohne Bewegung wieder aus. Wie du alte Lichtschalter mit Shelly smart machst, steht im [Shelly-Einbauguide](/posts/shelly-1-gen4-dimmer-2-einbauen/).
 
 **Was du brauchst:**
 - Einen Zigbee-Bewegungssensor wie den [Aqara Bewegungsmelder mit Lichtsensor *](https://link.amazon/B0b0pkJSV) (5 Jahre Akkulaufzeit)
@@ -96,4 +96,4 @@ So kannst du z.B. die Bewegungsmelder-Automatisierung abschalten wenn Besuch da 
 
 Das Schöne an diesen Automatisierungen: Sie sind simpel, aber man merkt den Unterschied sofort im Alltag. Das Haus fühlt sich "intelligent" an, ohne dass man ständig am Handy hängt. Und das Beste: Alles läuft lokal auf deinem [Home Assistant Server](/posts/install-ha-vm/) – keine Cloud, keine Verzögerung.
 
-*Für die Hardware-Grundlage (Zigbee-Sensoren, Sticks) schau dir meinen [Zigbee-Stick Vergleich](/posts/top-5-zigbee-sticks-fuer-home-assistant/) an.*
+*Für die Hardware-Grundlage (Zigbee-Sensoren, Sticks) schau dir meinen [Zigbee-Stick Vergleich](/posts/top-5-zigbee-sticks-fuer-home-assistant/) an. Welche Integration danach besser passt, erkläre ich im [Vergleich von Zigbee2MQTT und ZHA](/posts/zigbee2mqtt-vs-zha-vergleich/).*

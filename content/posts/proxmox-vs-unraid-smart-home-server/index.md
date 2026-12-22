@@ -19,7 +19,7 @@ showTableOfContents: true
 
 Mein neuer [Ryzen Mini-PC *](https://amzn.to/3ZKYmH2) stand endlich auf dem Schreibtisch. Die Raspberry Pis waren abgebaut, die Hardware war bereit. Fehlte nur noch eine "Kleinigkeit": Welches Betriebssystem installiere ich da eigentlich drauf?
 
-Ich wollte ein NAS (Netzwerkspeicher) für meine Daten und gleichzeitig eine sichere, isolierte Umgebung für Home Assistant, Pi-hole und meine anderen Smart-Home-Dienste. 
+Ich wollte ein NAS (Netzwerkspeicher) für meine Daten und gleichzeitig eine sichere, isolierte Umgebung für Home Assistant, Pi-hole und meine anderen Smart-Home-Dienste. Zum Vergleich mit einem fertigen NAS lies den Artikel [Unraid vs. Synology](/posts/unraid-vs-synology-warum-kein-fertiges-nas/).
 
 Wer in Foren oder auf YouTube nach dem besten "Home Server OS" sucht, landet unweigerlich bei den großen Drei: **Proxmox, TrueNAS und Unraid**. Hier ist die ehrliche Zusammenfassung, warum ich mich am Ende ganz bewusst gegen die kostenlosen Platzhirsche und für Unraid entschieden habe.
 

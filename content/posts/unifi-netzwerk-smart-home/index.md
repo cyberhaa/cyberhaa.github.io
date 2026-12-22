@@ -1,11 +1,11 @@
 ---
 title: 'UniFi Netzwerk fürs Smart Home: Mein Setup mit Dream Router und U6+'
-seoTitle: UniFi Netzwerk fürs Smart Home einrichten
+seoTitle: 'UniFi VLANs fürs Smart Home: IoT-Netz einrichten'
 slug: unifi-netzwerk-smart-home
 date: '2026-05-24'
 lastmod: '2026-05-28'
-description: 'UniFi Netzwerk fürs Smart Home: VLANs, IoT-Trennung und lückenloses WLAN mit Dream Router und U6+ Access Points – mein Setup und die Kosten im Überblick.'
-summary: 'UniFi Netzwerk fürs Smart Home: VLANs, IoT-Trennung und lückenloses WLAN mit Dream Router und U6+ Access Points – mein Setup und die Kosten im Überblick.'
+description: 'UniFi im Smart Home: IoT-Geräte per VLAN vom Heimnetz trennen, mit Dream Router, U6+ und Flex Mini. Mein Setup, die Einstellungen und die Kosten.'
+summary: 'UniFi im Smart Home: IoT-Geräte per VLAN vom Heimnetz trennen, mit Dream Router, U6+ und Flex Mini. Mein Setup, die Einstellungen und die Kosten.'
 categories:
 - Server und Netzwerk
 tags:

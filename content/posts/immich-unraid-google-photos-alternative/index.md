@@ -1,11 +1,11 @@
 ---
 title: 'Immich auf Unraid: Die selbst gehostete Google Photos Alternative'
-seoTitle: 'Immich auf Unraid: Google Photos ersetzen'
+seoTitle: 'Immich auf Unraid installieren: Google Photos ersetzen'
 slug: immich-unraid-google-photos-alternative
 date: '2026-01-18'
 lastmod: '2026-12-19'
-description: 'Immich als Google-Photos-Ersatz auf Unraid: automatischer Handy-Upload, lokale Gesichtserkennung und volle Kontrolle über deine Fotos – inklusive Backup.'
-summary: 'Immich als Google-Photos-Ersatz auf Unraid: automatischer Handy-Upload, lokale Gesichtserkennung und volle Kontrolle über deine Fotos – inklusive Backup.'
+description: 'Immich auf Unraid installieren: Schritt für Schritt mit Handy-Upload, Gesichtserkennung und Backup. Die selbst gehostete Alternative zu Google Photos.'
+summary: 'Immich auf Unraid installieren: Schritt für Schritt mit Handy-Upload, Gesichtserkennung und Backup. Die selbst gehostete Alternative zu Google Photos.'
 categories:
 - Server und Netzwerk
 tags:
@@ -29,7 +29,7 @@ faq:
 ---
 Google Photos ist bequem. Zu bequem. Man merkt gar nicht, wie 100.000 Familienfotos auf fremden Servern landen, bis Google irgendwann den kostenlosen Speicher streicht oder die Preise erhöht. Oder bis man sich fragt: Will ich wirklich, dass ein Konzern die Gesichter meiner Kinder durch seine KI jagt?
 
-Ich wollte raus aus der Abhängigkeit, aber ohne auf den Komfort zu verzichten. Die Lösung heißt **Immich** – eine Open-Source Google Photos Alternative, die auf deinem eigenen Server läuft. Bei mir als Docker-Container auf [Unraid](/posts/mini-pc-vs-pi-unraid-switch/).
+Ich wollte raus aus der Abhängigkeit, aber ohne auf den Komfort zu verzichten. Die Lösung heißt **Immich** – eine Open-Source Google Photos Alternative, die auf deinem eigenen Server läuft. Bei mir als Docker-Container auf [Unraid](/posts/mini-pc-vs-pi-unraid-switch/). Warum ich überhaupt auf Unraid statt ein fertiges NAS setze, erkläre ich im [Unraid-vs-Synology-Vergleich](/posts/unraid-vs-synology-warum-kein-fertiges-nas/).
 
 ## Was kann Immich?
 

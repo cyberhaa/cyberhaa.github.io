@@ -29,7 +29,7 @@ faq:
 ---
 Seit der Gesetzesänderung darf ein Balkonkraftwerk in Deutschland bis zu 800 Watt ins Hausnetz einspeisen. Einstecken, anmelden, fertig. Aber dann? Die Hoymiles-App zeigt zwar irgendwas an, aber die Daten laufen über chinesische Cloud-Server, die Aktualisierung dauert ewig, und in Home Assistant siehst du erstmal gar nichts.
 
-Bei mir hängt das [Balkonkraftwerk *](https://amzn.to/4dwTvRk) am Balkongeländer mit einem [Hoymiles Wechselrichter *](https://amzn.to/4f4mL33). Um die Live-Produktion lokal und ohne Cloud in Home Assistant zu bekommen, nutze ich **OpenDTU** – eine Open-Source-Firmware auf einem ESP32, die direkt per Funk mit dem Wechselrichter spricht.
+Bei mir hängt das [Balkonkraftwerk *](https://amzn.to/4dwTvRk) am Balkongeländer mit einem [Hoymiles Wechselrichter *](https://amzn.to/4f4mL33). Um die Live-Produktion lokal und ohne Cloud in Home Assistant zu bekommen, nutze ich **OpenDTU** – eine Open-Source-Firmware auf einem ESP32, die direkt per Funk mit dem Wechselrichter spricht. Wie viel im Dezember tatsächlich ankommt, zeigt der Artikel [Balkonkraftwerk im Winter](/posts/balkonkraftwerk-im-winter/).
 
 ## Was ist OpenDTU?
 

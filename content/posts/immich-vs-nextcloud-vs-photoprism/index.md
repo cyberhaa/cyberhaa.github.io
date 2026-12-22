@@ -16,7 +16,7 @@ cardImage: true
 ---
 Wer seine Fotos von Google Photos befreien will, steht vor der Qual der Wahl. Es gibt mittlerweile drei ernstzunehmende Open-Source-Alternativen: **Immich**, **Nextcloud Photos** und **PhotoPrism**. Alle drei laufen auf dem eigenen Server, alle drei versprechen das Google-Photos-Erlebnis ohne Cloud.
 
-Ich habe alle drei auf meinem [Unraid-Server](/posts/mini-pc-vs-pi-unraid-switch/) getestet und bin am Ende bei Immich gelandet. Hier ist warum – und für wen die anderen besser passen.
+Ich habe alle drei auf meinem [Unraid-Server](/posts/mini-pc-vs-pi-unraid-switch/) getestet und bin am Ende bei Immich gelandet. Hier ist warum – und für wen die anderen besser passen. Welche anderen Container ich auf Unraid nutze, steht in den [Top 10 Docker-Apps](/posts/unraid-docker-top-10-apps/).
 
 ## Immich: Der Google-Photos-Klon
 

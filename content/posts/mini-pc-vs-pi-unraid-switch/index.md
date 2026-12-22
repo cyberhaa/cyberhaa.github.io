@@ -22,7 +22,7 @@ Fast jedes Smart Home beginnt gleich: Man kauft sich einen Raspberry Pi. So war 
 
 Das Ende vom Lied? Ich hatte irgendwann zwei Raspberry Pis im Netzwerkschrank hängen. Überall Netzteile, herumfliegende USB-Sticks und die ständige Angst, dass wieder eine SD-Karte den Geist aufgibt (deshalb auch mein [Tutorial zum Live-Backup](/posts/raspberry-pi-live-backup-piclone/)). 
 
-Als ich dann ein richtiges NAS (Netzwerkspeicher) aufbauen wollte, stand ich vor der Wahl: Kaufe ich jetzt den dritten Pi und bastele mir was mit externen Festplatten zusammen? **Nein.** Es war Zeit für ein richtiges Upgrade.
+Als ich dann ein richtiges NAS (Netzwerkspeicher) aufbauen wollte, stand ich vor der Wahl: Kaufe ich jetzt den dritten Pi und bastele mir was mit externen Festplatten zusammen? **Nein.** Es war Zeit für ein richtiges Upgrade. Warum ich kein fertiges NAS kaufe, steht im [Unraid-vs-Synology-Artikel](/posts/unraid-vs-synology-warum-kein-fertiges-nas/).
 
 ## Das Problem mit den vielen Pis
 Versteht mich nicht falsch, der Raspberry Pi ist genial. Aber er hat Grenzen:
@@ -46,7 +46,7 @@ Ich wollte nicht einfach Linux installieren und alles per Hand zusammenbasteln. 
 Unraid bootet von einem USB-Stick und läuft komplett im Arbeitsspeicher. Das Geniale daran: 
 * **Docker-Container:** Pi-hole, Zigbee2MQTT, Node-RED, ein Plex-Media-Server... alles läuft als sauber getrennter Container. Wenn ich eine App zerschieße, lösche ich den Container und starte ihn neu. Das restliche System läuft einfach weiter.
 * **Virtuelle Maschinen (VMs):** Mein Home Assistant läuft jetzt als waschechte VM (Home Assistant OS). Ich kann mit einem Klick einen "Snapshot" (Backup) der ganzen Maschine machen, bevor ich ein großes Update einspiele. Geht was schief? Ein Klick und der alte Zustand ist wieder da.
-* **Erweiterbarkeit:** Wenn die 1TB SSD irgendwann voll ist, stecke ich einfach eine weitere Festplatte per USB oder intern an, und Unraid fügt sie meinem Speicherpool hinzu.
+* **Erweiterbarkeit:** Wenn die 1TB SSD irgendwann voll ist, stecke ich einfach eine weitere Festplatte per USB oder intern an, und Unraid fügt sie meinem Speicherpool hinzu. Mein Container-Setup siehst du in den [Top 10 Docker-Apps auf Unraid](/posts/unraid-docker-top-10-apps/).
 
 ## Was ist mit dem Stromverbrauch?
 Das war meine größte Sorge. Zwei Raspberry Pis verbrauchen zusammen vielleicht 8-10 Watt im Leerlauf. Ein Mini-PC mit einem 8-Kern Ryzen? 

@@ -31,7 +31,7 @@ Für jemanden der einfach nur Dateien im Netzwerk speichern will und sich nicht 
 
 ### 1. Die Hardware-Falle
 
-Eine [Synology DS224+ *](https://amzn.to/4dOsBmW) kostet ~350€. Dafür bekommst du einen Intel Celeron J4125 mit 2GB RAM. Das ist... wenig. Für ein reines NAS reicht es, aber sobald du Docker-Container oder VMs laufen lassen willst (Home Assistant, AdGuard, Immich), geht dem Ding die Puste aus.
+Eine [Synology DS224+ *](https://amzn.to/4dOsBmW) kostet ~350€. Dafür bekommst du einen Intel Celeron J4125 mit 2GB RAM. Das ist... wenig. Für ein reines NAS reicht es, aber sobald du Docker-Container oder VMs laufen lassen willst (Home Assistant, AdGuard, Immich), geht dem Ding die Puste aus. Welche Container bei mir laufen, steht in den [Top 10 Docker-Apps auf Unraid](/posts/unraid-docker-top-10-apps/).
 
 Mein [Mini-PC *](https://amzn.to/3ZKYmH2) hat für ähnliches Geld einen Ryzen 7 mit 32GB RAM und 1TB NVMe SSD. Das ist die 10-fache Leistung. Und ich kann jederzeit RAM nachrüsten oder eine zweite SSD einbauen.
 
@@ -90,7 +90,7 @@ Ich will hier nicht dogmatisch sein. Synology ist die richtige Wahl wenn:
 
 ## Fazit
 
-Für ein reines NAS ist Synology top. Aber sobald du einen Smart-Home-Server, Foto-Verwaltung, Werbeblocker und Media-Server auf der gleichen Kiste laufen lassen willst, ist ein Mini-PC mit Unraid die deutlich bessere Wahl. Mehr Leistung, mehr Flexibilität, gleicher Preis.
+Für ein reines NAS ist Synology top. Aber sobald du einen Smart-Home-Server, Foto-Verwaltung, Werbeblocker und Media-Server auf der gleichen Kiste laufen lassen willst, ist ein Mini-PC mit Unraid die deutlich bessere Wahl. Mehr Leistung, mehr Flexibilität, gleicher Preis. Welche Foto-Lösung sich lohnt, vergleiche ich im [Immich-Nextcloud-PhotoPrism-Vergleich](/posts/immich-vs-nextcloud-vs-photoprism/).
 
 Und ehrlich: Die Einrichtung von Unraid ist auch kein Hexenwerk. Wenn du Home Assistant zum Laufen gebracht hast, schaffst du auch Unraid.
 

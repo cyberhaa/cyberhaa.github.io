@@ -45,7 +45,7 @@ Steck die Steckdosen an alles, was 24/7 läuft: TV, Soundbar, Spielkonsole, PC-M
 
 ## Schritt 2: Standby-Killer mit smarten Steckdosen
 
-Die einfachste Maßnahme: Geräte die nicht gebraucht werden, komplett vom Strom trennen. Mit einem [Shelly Plug S *](https://amzn.to/4utK5fm) geht das automatisch.
+Die einfachste Maßnahme: Geräte die nicht gebraucht werden, komplett vom Strom trennen. Mit einem [Shelly Plug S *](https://amzn.to/4utK5fm) geht das automatisch. Den Einbau eines Shelly beschreibe ich im [Shelly-Einbauguide](/posts/shelly-1-gen4-dimmer-2-einbauen/).
 
 **Automatisierung: TV-Ecke aus wenn niemand schaut**
 
@@ -67,7 +67,7 @@ automation:
 
 ## Schritt 3: Geräte nur bei Solar-Überschuss laufen lassen
 
-Wer ein [Balkonkraftwerk](/posts/balkonkraftwerk-opendtu-home-assistant/) hat, will den produzierten Strom möglichst selbst verbrauchen statt ihn für 8 Cent einzuspeisen. Home Assistant kann Verbraucher gezielt dann einschalten, wenn Überschuss da ist.
+Wer ein [Balkonkraftwerk](/posts/balkonkraftwerk-opendtu-home-assistant/) hat, will den produzierten Strom möglichst selbst verbrauchen statt ihn für 8 Cent einzuspeisen. Home Assistant kann Verbraucher gezielt dann einschalten, wenn Überschuss da ist. Wie sich das im Winter auswirkt, steht im Artikel [Balkonkraftwerk im Winter](/posts/balkonkraftwerk-im-winter/).
 
 **Beispiel: Handy-Ladung nur bei Sonne**
 

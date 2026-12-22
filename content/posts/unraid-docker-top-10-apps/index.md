@@ -120,7 +120,7 @@ Damit erreiche ich meine Dienste von unterwegs über HTTPS mit eigener Subdomain
 
 **Was es tut:** Aktualisiert Docker-Container automatisch.
 
-Einmal am Tag prüft Watchtower ob es neue Images gibt und aktualisiert die Container automatisch. Kein manuelles Klicken mehr. Für kritische Container (Home Assistant, Immich) habe ich das deaktiviert – da update ich lieber manuell nach einem Backup.
+Einmal am Tag prüft Watchtower ob es neue Images gibt und aktualisiert die Container automatisch. Kein manuelles Klicken mehr. Für kritische Container (Home Assistant, Immich) habe ich das deaktiviert – da update ich lieber manuell nach einem [verschlüsselten Backup](/posts/unraid-backup-rclone-hetzner-verschluesselt/).
 
 **RAM:** ~20MB | **Unverzichtbar:** Nein, aber spart Zeit
 

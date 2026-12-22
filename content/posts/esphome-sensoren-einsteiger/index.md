@@ -111,7 +111,7 @@ Den Rest (esphome, esp32, wifi, api, ota) übernimmst du aus Projekt 1. In Home 
 
 ## Projekt 3: Bodenfeuchtigkeit für Pflanzen
 
-Der [kapazitive Bodenfeuchtesensor *](https://amzn.to/431MrGi) misst wie feucht die Erde deiner Zimmerpflanze ist. Keine Korrosion (im Gegensatz zu den billigen resistiven Sensoren), hält ewig.
+Der [kapazitive Bodenfeuchtesensor *](https://amzn.to/431MrGi) misst wie feucht die Erde deiner Zimmerpflanze ist. Keine Korrosion (im Gegensatz zu den billigen resistiven Sensoren), hält ewig. Wie daraus ein fertiges Projekt wird, zeige ich in der [Gieß-Erinnerung mit ESP32](/posts/pflanzensensor-esp32-esphome-giessen-erinnerung/).
 
 ### Verkabelung
 

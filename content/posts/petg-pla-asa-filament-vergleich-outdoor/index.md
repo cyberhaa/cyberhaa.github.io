@@ -82,7 +82,7 @@ Hier ist mein ehrlicher Vergleich nach über einem Jahr Praxiserfahrung mit alle
 
 ## Fazit
 
-Für 90 % aller Outdoor-Projekte ist **PETG die richtige Wahl**. ASA lohnt sich nur, wenn du weißt dass das Teil jahrelang in der prallen Mittagssonne hängt und dabei Belastung aushalten muss. Und PLA hat draußen einfach nichts verloren – egal was manche YouTube-Videos behaupten.
+Für 90 % aller Outdoor-Projekte ist **PETG die richtige Wahl**. ASA lohnt sich nur, wenn du weißt dass das Teil jahrelang in der prallen Mittagssonne hängt und dabei Belastung aushalten muss. Und PLA hat draußen einfach nichts verloren – egal was manche YouTube-Videos behaupten. Ein Praxisbeispiel für gedruckte Ersatzteile ist der [Siemens-EQ6-Artikel](/posts/siemens-eq6-3d-druck-ersatzteile/).
 
 *Wenn du wissen willst, was man mit PETG alles drucken kann: Meine [Landroid Traktor-Räder](/posts/worx-landroid-tuning-3d-druck-home-assistant/) laufen seit über einem Jahr problemlos im Garten.*
 

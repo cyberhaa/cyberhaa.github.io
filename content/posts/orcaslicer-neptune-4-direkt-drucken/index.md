@@ -15,7 +15,7 @@ tags:
 showTableOfContents: true
 cardImage: true
 ---
-Ich habe viel zu lange mit Cura gedruckt. Der Workflow war jedes Mal der gleiche Krampf: Modell slicen, G-Code auf die SD-Karte speichern (oder über das Fluidd-Webinterface hochladen), zum Drucker laufen, Druck starten. Bei jedem einzelnen Druck.
+Ich habe viel zu lange mit Cura gedruckt. Der Workflow war jedes Mal der gleiche Krampf: Modell slicen, G-Code auf die SD-Karte speichern (oder über das Fluidd-Webinterface hochladen), zum Drucker laufen, Druck starten. Bei jedem einzelnen Druck. Was sich damit alles drucken lässt, zeigt der [Artikel zu Ersatzteilen für den Siemens EQ6](/posts/siemens-eq6-3d-druck-ersatzteile/).
 
 Dann bin ich auf **OrcaSlicer** umgestiegen und hab festgestellt: Das Ding kann den Druck direkt über WLAN an den Neptune 4 schicken und starten. Ein Klick im Slicer – und der Drucker legt los. Keine SD-Karte, kein manueller Upload, kein Aufstehen vom Schreibtisch.
 

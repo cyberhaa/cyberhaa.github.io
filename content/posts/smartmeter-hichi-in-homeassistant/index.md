@@ -1,11 +1,11 @@
 ---
 title: 'Stromzähler smart machen: Live-Verbrauch & Solar-Einspeisung in Home Assistant'
-seoTitle: Stromzähler smart machen mit Home Assistant
+seoTitle: 'Stromzähler auslesen mit IR-Lesekopf in Home Assistant'
 slug: smartmeter-hichi-in-homeassistant
 date: '2025-08-11'
 lastmod: '2026-12-20'
-description: Stromzähler per IR-Lesekopf auslesen und Live-Verbrauch sowie Solar-Einspeisung im Home-Assistant-Energy-Dashboard anzeigen – inklusive USB-Passthrough.
-summary: Stromzähler per IR-Lesekopf auslesen und Live-Verbrauch sowie Solar-Einspeisung im Home-Assistant-Energy-Dashboard anzeigen – inklusive USB-Passthrough.
+description: 'Stromzähler mit dem Hichi-IR-Lesekopf auslesen: PIN freischalten, USB-Passthrough in Unraid und Live-Verbrauch samt Einspeisung im Energiedashboard.'
+summary: 'Stromzähler mit dem Hichi-IR-Lesekopf auslesen: PIN freischalten, USB-Passthrough in Unraid und Live-Verbrauch samt Einspeisung im Energiedashboard.'
 categories:
 - Smart Home
 tags:
@@ -17,7 +17,7 @@ featureimagecaption: Energie Übersicht in Home Assistant
 showTableOfContents: true
 ---
 
-Wer eine Solaranlage auf dem Dach (oder ein Balkonkraftwerk am Geländer) hat, kennt das Problem: Die App des Wechselrichters zeigt zwar an, was *produziert* wird. Aber wie viel Strom zieht das Haus gerade wirklich? Und wie viel von meinem kostbaren Solarstrom verschenke ich gerade an den Netzbetreiber?
+Wer eine Solaranlage auf dem Dach (oder ein Balkonkraftwerk am Geländer) hat, kennt das Problem: Die App des Wechselrichters zeigt zwar an, was *produziert* wird. Aber wie viel Strom zieht das Haus gerade wirklich? Und wie viel von meinem kostbaren Solarstrom verschenke ich gerade an den Netzbetreiber? Reale Winterwerte zum Vergleich findest du im Artikel [Balkonkraftwerk im Winter](/posts/balkonkraftwerk-im-winter/).
 
 Um das herauszufinden, müssen wir direkt an die Quelle: Unseren Hauptstromzähler im Keller. 
 

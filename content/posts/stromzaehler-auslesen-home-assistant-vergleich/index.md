@@ -70,6 +70,8 @@ Alte Zähler mit Drehscheibe haben keine Schnittstelle. Ein Reflexionssensor zä
 
 ## Welche Lösung passt zu dir?
 
+![Entscheidungshilfe: Welche Lösung zu welchem Stromzähler passt](entscheidungshilfe.svg)
+
 - Digitaler Zähler und Server in der Nähe: der USB-Lesekopf. Günstig und stabil.
 - Digitaler Zähler, aber weit weg vom Server: der Lesekopf mit `ser2net` oder mit WLAN (Tasmota, ESPHome).
 - Ohne Bastelei und ohne Kabel: der IOmeter, wenn dein Zähler kompatibel ist.

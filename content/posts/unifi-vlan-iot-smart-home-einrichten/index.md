@@ -32,6 +32,8 @@ Die Lösung ist ein eigenes Netz für diese Geräte. In diesem Artikel richte ic
 
 ## Was ein VLAN hier leistet
 
+![VLAN-Schema: Standard-, IoT- und Gastnetz hinter einem UniFi-Gateway](vlan-schema.svg)
+
 Ein VLAN teilt dein physisches Netz in getrennte logische Netze auf. Geräte in unterschiedlichen VLANs sehen sich nicht, solange der Router es nicht ausdrücklich erlaubt. Ich nutze drei Netze:
 
 | VLAN | Zweck | Beispiele |

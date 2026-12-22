@@ -30,7 +30,7 @@ faq:
 
 Das Energiedashboard ist für mich einer der besten Gründe, warum Home Assistant auf dem eigenen Server läuft. Man sieht auf einen Blick, was der Balkon produziert, was das Haus verbraucht und wie viel Strom tatsächlich ins Netz geht. Dafür braucht es keinen Cloud-Dienst und keine App eines Energieversorgers.
 
-Allerdings lief es bei mir beim ersten Einrichten nicht sofort rund: Die Einspeisung fehlte, ein Sensor lieferte nur Watt statt Kilowattstunden, und ich war kurz davor, den falschen Zähler einzutragen. Hier ist die saubere Einrichtung – von den Sensoren bis zur Kostenanzeige.
+Allerdings lief es bei mir beim ersten Einrichten nicht sofort rund: Die Einspeisung fehlte, ein Sensor lieferte nur Watt statt Kilowattstunden, und ich war kurz davor, den falschen Zähler einzutragen. Hier ist die saubere Einrichtung, von den Sensoren bis zur Kostenanzeige.
 
 ## Was du für das Energiedashboard brauchst
 
@@ -43,7 +43,7 @@ Das Dashboard arbeitet mit Energiezählern, nicht mit Leistungswerten. Du brauch
 | Netzeinspeisung | Zählerstand Einspeisung (meist 2.8.0) | Smart Meter Lesekopf |
 | Einzelgeräte (optional) | Energieverbrauch in kWh | Smarte Steckdose mit Messung, z. B. [Shelly Plug S *](https://amzn.to/4utK5fm) |
 
-Die Hardware für die ersten drei Zeilen ist überschaubar: Ein [SmartMeterReader USB, IR Lesekopf *](https://amzn.to/4cnVF5N) für den Zählerkasten und ein [OpenDTU-Board *](https://link.amazon/B07YXHnc1) für den Wechselrichter reichen aus. Falls du noch keinen Lesekopf hast, ist der [Hichi am Stromzähler](/posts/smartmeter-hichi-in-homeassistant/) der aufwendigste Teil – der Rest ist Klickarbeit.
+Die Hardware für die ersten drei Zeilen ist überschaubar: Ein [SmartMeterReader USB, IR Lesekopf *](https://amzn.to/4cnVF5N) für den Zählerkasten und ein [OpenDTU-Board *](https://link.amazon/B07YXHnc1) für den Wechselrichter reichen aus. Falls du noch keinen Lesekopf hast, ist der [Hichi am Stromzähler](/posts/smartmeter-hichi-in-homeassistant/) der aufwendigste Teil. Der Rest ist Klickarbeit.
 
 ## Schritt 1: Die richtigen Sensoren finden
 
@@ -53,7 +53,7 @@ Wichtig sind diese drei Eigenschaften:
 
 - **Einheit:** `kWh`, nicht `W` oder `Wh`.
 - **Geräteklasse:** Energie.
-- **Zustandsklasse:** `total_increasing` – also ein Zählerstand, der nur nach oben geht.
+- **Zustandsklasse:** `total_increasing`, also ein Zählerstand, der nur nach oben geht.
 
 Typische Namen sind `sensor.stromzaehler_zaehlerstand_bezug`, `sensor.stromzaehler_zaehlerstand_einspeisung` und etwas wie `sensor.opendtu_wechselrichter_gesamtenergie`. Die genauen Entitäts-IDs hängen von deiner Benennung ab, deshalb lohnt ein Blick unter **Entwicklerwerkzeuge → Zustände**.
 
@@ -88,11 +88,11 @@ Das Dashboard rechnet aus den drei Zählern den Eigenverbrauch aus: Alles, was d
 | Hausverbrauch gesamt | 3,5 kWh |
 | Autarkiegrad | rund 86 % |
 
-Du musst diese Werte nicht selbst berechnen – Home Assistant zeigt Eigenverbrauch, Autarkie und Kosten automatisch an. Wichtig ist nur, dass Bezug und Einspeisung getrennt eingetragen sind. Wer beide Zahlen in einen Topf wirft oder die Einspeisung ganz vergisst, bekommt völlig falsche Ergebnisse.
+Du musst diese Werte nicht selbst berechnen. Home Assistant zeigt Eigenverbrauch, Autarkie und Kosten automatisch an. Wichtig ist nur, dass Bezug und Einspeisung getrennt eingetragen sind. Wer beide Zahlen in einen Topf wirft oder die Einspeisung ganz vergisst, bekommt falsche Ergebnisse.
 
 ## Schritt 4: Strompreis, Vergütung und Einzelgeräte
 
-Damit das Dashboard auch in Euro aussagekräftige Zahlen liefert, trägst du unter den Energiekosten deinen Arbeitspreis pro kWh ein, zum Beispiel 32 Cent. Für die Einspeisung hinterlegst du die Einspeisevergütung – bei Balkonkraftwerken liegt sie je nach Inbetriebnahme oft nur bei wenigen Cent pro kWh. So siehst du sofort, dass sich Eigenverbrauch deutlich mehr lohnt als Einspeisen.
+Damit das Dashboard auch in Euro aussagekräftige Zahlen liefert, trägst du unter den Energiekosten deinen Arbeitspreis pro kWh ein, zum Beispiel 32 Cent. Für die Einspeisung hinterlegst du die Einspeisevergütung. Bei Balkonkraftwerken liegt sie je nach Inbetriebnahme oft nur bei wenigen Cent pro kWh. So siehst du sofort, dass sich Eigenverbrauch mehr lohnt als Einspeisen.
 
 Wenn du einzelne Verbraucher messen willst, nimm smarte Steckdosen mit Leistungsmessung und trage sie unter **Einzelgeräte** ein. Besonders spannend sind Geräte, die viel oder lange laufen: Waschmaschine, Trockner, Fernseher, Gaming-PC oder Drucker. Welche Standby-Fresser ich damit entlarvt habe, steht in [Strom sparen mit Home Assistant](/posts/strom-sparen-home-assistant/).
 

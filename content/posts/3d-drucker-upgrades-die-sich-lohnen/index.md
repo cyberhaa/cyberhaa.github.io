@@ -15,19 +15,19 @@ tags:
 showTableOfContents: true
 cardImage: true
 ---
-Wenn man einen 3D-Drucker kauft, dauert es ungefähr eine Woche bis man anfängt, Upgrades zu recherchieren. Das Internet ist voll mit "Must-Have Mods" – aber ehrlich gesagt ist die Hälfte davon Geldverschwendung. Zumindest bei modernen Druckern wie dem Elegoo Neptune 4, der ab Werk schon ziemlich gut ist.
+Wenn man einen 3D-Drucker kauft, dauert es ungefähr eine Woche bis man anfängt, Upgrades zu recherchieren. Das Internet ist voll mit "Must-Have Mods". Ehrlich gesagt ist die Hälfte davon Geldverschwendung. Zumindest bei modernen Druckern wie dem Elegoo Neptune 4, der ab Werk schon ziemlich gut ist.
 
-Hier sind die Upgrades die bei mir einen echten Unterschied gemacht haben – und ein paar, die ich mir hätte sparen können.
+Hier sind die Upgrades, die bei mir einen Unterschied gemacht haben, und ein paar, die ich mir hätte sparen können.
 
 ## Lohnt sich: PEI-Federstahlplatte
 
 Das beste Upgrade überhaupt. Die originale Druckplatte vom Neptune 4 funktioniert, aber Teile lösen sich manchmal schwer oder haften nicht gleichmäßig. Eine [PEI-Federstahlplatte *](https://amzn.to/4v3dRaA) löst beides:
 
-- **Haftung:** PETG, PLA und ASA haften perfekt ohne Klebestift oder Haarspray
-- **Ablösung:** Platte biegen → Teil springt ab. Kein Kratzen mit dem Spachtel mehr
-- **Haltbarkeit:** Hält ewig, muss nur ab und zu mit Isopropanol abgewischt werden
+- PETG, PLA und ASA haften ohne Klebestift oder Haarspray
+- Du biegst die Platte, das Teil springt ab. Kein Kratzen mit dem Spachtel mehr
+- Sie hält ewig und braucht nur ab und zu einen Wisch mit Isopropanol
 
-Einzige Einschränkung: Bei TPU (flexiblem Filament) haftet es zu gut – da lieber die originale Platte nehmen.
+Einzige Einschränkung: Bei TPU (flexiblem Filament) haftet es zu gut. Nimm da lieber die originale Platte.
 
 **Kosten:** ~20€. Amortisiert sich nach dem dritten Druck, bei dem du nicht mehr 10 Minuten mit dem Spachtel kämpfst.
 
@@ -47,13 +47,13 @@ Der originale weiße PTFE-Schlauch (Bowden-Tube) hat einen etwas größeren Inne
 
 ## Lohnt sich: Klipper-Tuning (kostenlos!)
 
-Der Neptune 4 läuft ab Werk mit Klipper – aber die Standard-Konfiguration ist konservativ. Mit ein paar Anpassungen in der `printer.cfg` holst du deutlich mehr raus:
+Der Neptune 4 läuft ab Werk mit Klipper – aber die Standard-Konfiguration ist konservativ. Mit ein paar Anpassungen in der `printer.cfg` holst du mehr raus:
 
-- **Input Shaper kalibrieren:** Reduziert Ghosting/Ringing bei hohen Geschwindigkeiten
-- **Pressure Advance tunen:** Sauberere Ecken und weniger Blobs
-- **Acceleration erhöhen:** Von 3000 auf 5000-8000 mm/s² (nach Input Shaper Kalibrierung)
+- Input Shaper kalibrieren: Reduziert Ghosting/Ringing bei hohen Geschwindigkeiten
+- Pressure Advance tunen: Sauberere Ecken und weniger Blobs
+- Acceleration erhöhen: Von 3000 auf 5000-8000 mm/s² (nach Input Shaper Kalibrierung)
 
-Das kostet nichts außer einer Stunde Einarbeitung. Die Druckqualität bei hoher Geschwindigkeit verbessert sich dramatisch.
+Das kostet nichts außer einer Stunde Einarbeitung. Die Druckqualität bei hoher Geschwindigkeit wird spürbar besser.
 
 ## Lohnt sich NICHT: All-Metal Hotend (beim Neptune 4)
 
@@ -71,11 +71,11 @@ Ein Gehäuse um den Drucker ist nur nötig wenn du ASA oder ABS druckst (wegen W
 
 Wenn du gerade erst anfängst und nicht alles auf einmal kaufen willst:
 
-1. **PEI-Platte** (~20€) – sofort spürbarer Unterschied
-2. **Capricorn-Schlauch** (~8€) – schnell getauscht, weniger Stringing
-3. **Klipper-Tuning** (kostenlos) – Input Shaper + Pressure Advance
-4. **Gehärtete Düsen** (~10€) – sobald du abrasive Filamente drucken willst
-5. **[USB-Kamera](/posts/neptune-4-usb-kamera/)** (~15€) – Drucke remote überwachen
+1. **PEI-Platte** (~20€): sofort spürbarer Unterschied
+2. **Capricorn-Schlauch** (~8€): schnell getauscht, weniger Stringing
+3. **Klipper-Tuning** (kostenlos): Input Shaper + Pressure Advance
+4. **Gehärtete Düsen** (~10€): sobald du abrasive Filamente drucken willst
+5. **[USB-Kamera](/posts/neptune-4-usb-kamera/)** (~15€): Drucke remote überwachen
 
 Gesamtkosten für alle sinnvollen Upgrades: unter 60€. Damit hast du einen Drucker, der mit Geräten für das Doppelte mithalten kann.
 
@@ -83,4 +83,4 @@ Gesamtkosten für alle sinnvollen Upgrades: unter 60€. Damit hast du einen Dru
 
 Weniger ist mehr. Die meisten "Must-Have" Upgrades aus YouTube-Videos sind für Klicks optimiert, nicht für echten Mehrwert. Ein Neptune 4 mit PEI-Platte, Capricorn-Schlauch und gut kalibriertem Klipper druckt besser als ein teurer Drucker mit Standard-Settings.
 
-Spar dir das Geld für Upgrades die keinen Unterschied machen – und investier es lieber in gutes [Filament für deine Outdoor-Projekte](/posts/petg-pla-asa-filament-vergleich-outdoor/).
+Spar dir das Geld für Upgrades, die keinen Unterschied machen. Investier es lieber in gutes [Filament für deine Outdoor-Projekte](/posts/petg-pla-asa-filament-vergleich-outdoor/).

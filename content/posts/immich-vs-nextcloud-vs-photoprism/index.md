@@ -16,7 +16,7 @@ cardImage: true
 ---
 Wer seine Fotos von Google Photos befreien will, steht vor der Qual der Wahl. Es gibt mittlerweile drei ernstzunehmende Open-Source-Alternativen: **Immich**, **Nextcloud Photos** und **PhotoPrism**. Alle drei laufen auf dem eigenen Server, alle drei versprechen das Google-Photos-Erlebnis ohne Cloud.
 
-Ich habe alle drei auf meinem [Unraid-Server](/posts/mini-pc-vs-pi-unraid-switch/) getestet und bin am Ende bei Immich gelandet. Hier ist warum – und für wen die anderen besser passen. Welche anderen Container ich auf Unraid nutze, steht in den [Top 10 Docker-Apps](/posts/unraid-docker-top-10-apps/).
+Ich habe alle drei auf meinem [Unraid-Server](/posts/mini-pc-vs-pi-unraid-switch/) getestet und bin am Ende bei Immich gelandet. Hier steht, warum, und für wen die anderen besser passen. Welche anderen Container ich auf Unraid nutze, steht in den [Top 10 Docker-Apps](/posts/unraid-docker-top-10-apps/).
 
 ## Immich: Der Google-Photos-Klon
 
@@ -27,10 +27,10 @@ Immich ist das jüngste der drei Projekte und hat ein klares Ziel: Google Photos
 - Gesichtserkennung und Objekt-Suche (lokal, Machine Learning)
 - Timeline-Ansicht, Karten, Erinnerungen ("Vor 3 Jahren...")
 - Geteilte Alben für Familie
-- Schnell – auch bei 100.000+ Fotos
+- Schnell, auch bei 100.000+ Fotos
 
 **Was nervt:**
-- Noch in aktiver Entwicklung – Breaking Changes bei Updates möglich
+- Noch in aktiver Entwicklung, Breaking Changes bei Updates möglich
 - Kein Datei-Manager (es ist NUR für Fotos/Videos)
 - Braucht relativ viel RAM für Machine Learning (~4GB empfohlen)
 
@@ -90,7 +90,7 @@ PhotoPrism richtet sich an Leute, die ihre Foto-Sammlung wirklich organisieren w
 
 ## Mein Fazit
 
-Ich nutze **Immich** – weil es sich am meisten wie Google Photos anfühlt und meine Familie damit klarkommt, ohne dass ich was erklären muss. Die App ist intuitiv, der Upload läuft automatisch, und die Gesichtserkennung gruppiert unsere Fotos nach Personen.
+Ich nutze **Immich**, weil es sich am meisten wie Google Photos anfühlt und meine Familie damit klarkommt, ohne dass ich was erklären muss. Die App ist intuitiv, der Upload läuft automatisch, und die Gesichtserkennung gruppiert unsere Fotos nach Personen.
 
 Wer schon Nextcloud hat und keine extra Software installieren will: Nextcloud Photos reicht für den Grundbedarf. Aber erwarte nicht das Google-Photos-Feeling.
 

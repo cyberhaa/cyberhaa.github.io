@@ -16,9 +16,9 @@ alt: Kapazitiver Bodenfeuchtesensor am ESP32 im Blumentopf
 featureimagecaption: Der fertige DIY-Pflanzensensor im Einsatz
 showTableOfContents: true
 ---
-Ich bin ein Pflanzen-Killer. Nicht absichtlich – ich vergesse es einfach. Die Monstera im Wohnzimmer sieht drei Wochen lang prächtig aus und dann hängen plötzlich alle Blätter. Bis ich es merke, ist es fast zu spät.
+Ich bin ein Pflanzen-Killer. Nicht absichtlich, ich vergesse es einfach. Die Monstera im Wohnzimmer sieht drei Wochen lang prächtig aus und dann hängen plötzlich alle Blätter. Bis ich es merke, ist es fast zu spät.
 
-Die Lösung: Ein [ESP32 *](https://amzn.to/4fapQ1C) mit einem [Bodenfeuchtesensor *](https://amzn.to/431MrGi) in der Erde, der mir eine Push-Nachricht aufs Handy schickt wenn die Pflanze Durst hat. Kosten: unter 8€. Bauzeit: 15 Minuten.
+Die Lösung: Ein [ESP32 *](https://amzn.to/4fapQ1C) mit einem [Bodenfeuchtesensor *](https://amzn.to/431MrGi) in der Erde, der mir eine Push-Nachricht aufs Handy schickt, wenn die Pflanze Durst hat. Kosten: unter 8€. Bauzeit: 15 Minuten.
 
 ## Warum kapazitiv und nicht resistiv?
 
@@ -45,7 +45,7 @@ Drei Kabel, fertig:
 | GND | GND |
 | AOUT | GPIO0 |
 
-Den Sensor steckst du bis zur Markierung in die Erde (nicht tiefer – die Elektronik oben darf nicht nass werden). Den ESP32 legst du neben den Topf oder klebst ihn mit doppelseitigem Klebeband an die Rückseite.
+Den Sensor steckst du bis zur Markierung in die Erde (nicht tiefer, die Elektronik oben darf nicht nass werden). Den ESP32 legst du neben den Topf oder klebst ihn mit doppelseitigem Klebeband an die Rückseite.
 
 ## ESPHome Config
 
@@ -91,11 +91,11 @@ sensor:
           return x;
 ```
 
-**Update-Intervall:** Alle 5 Minuten (300s) reicht völlig. Erde trocknet nicht in Sekunden aus, und der ESP32 braucht so weniger Strom.
+**Update-Intervall:** Alle 5 Minuten (300s) reicht. Erde trocknet nicht in Sekunden aus, und der ESP32 braucht so weniger Strom.
 
 ## Kalibrierung: Einmal machen, dann passt es
 
-Die Werte `2.75` und `1.25` in der Config sind Startwerte – die musst du für deinen Sensor anpassen:
+Die Werte `2.75` und `1.25` in der Config sind Startwerte. Die musst du für deinen Sensor anpassen:
 
 1. **Sensor in die Luft halten** → In den ESPHome-Logs den Rohwert ablesen (z.B. 2.8V) → Das ist dein 0%-Wert
 2. **Sensor in ein Glas Wasser stecken** (bis zur Markierung) → Rohwert ablesen (z.B. 1.2V) → Das ist dein 100%-Wert
@@ -105,7 +105,7 @@ Danach zeigt der Sensor in Home Assistant einen sauberen Prozentwert an: 0% = st
 
 ## Home Assistant: Gieß-Erinnerung
 
-Jetzt der eigentliche Sinn des Ganzen – die automatische Benachrichtigung:
+Jetzt der eigentliche Sinn des Ganzen, die automatische Benachrichtigung:
 
 ```yaml
 automation:
@@ -122,7 +122,7 @@ automation:
           message: "Bodenfeuchtigkeit bei {{ states('sensor.monstera_bodenfeuchtigkeit') }}%. Zeit zum Gießen."
 ```
 
-**Warum `for: 01:00:00`?** Damit du nicht sofort eine Nachricht bekommst wenn der Wert kurz unter 30% fällt (z.B. weil der Sensor beim Umtopfen kurz in der Luft war). Erst wenn die Erde eine Stunde lang unter 30% ist, kommt die Erinnerung.
+**Warum `for: 01:00:00`?** Damit du nicht sofort eine Nachricht bekommst, wenn der Wert kurz unter 30% fällt (z.B. weil der Sensor beim Umtopfen kurz in der Luft war). Erst wenn die Erde eine Stunde lang unter 30% ist, kommt die Erinnerung.
 
 ## Mehrere Pflanzen? Kein Problem
 
@@ -151,22 +151,22 @@ Ein ESP32 für 3-4 Pflanzen, ein USB-Netzteil, fertig. Ich habe einen im Wohnzim
 ## Dashboard: Alle Pflanzen auf einen Blick
 
 In Home Assistant kannst du dir eine schöne Übersicht bauen:
-- **Gauge-Karte** pro Pflanze (grün = feucht, rot = trocken)
-- **History-Graph** um zu sehen wie schnell die Erde austrocknet
-- **Conditional Card** die nur angezeigt wird wenn eine Pflanze unter 30% ist
+- Gauge-Karte pro Pflanze (grün = feucht, rot = trocken)
+- History-Graph, um zu sehen, wie schnell die Erde austrocknet
+- Conditional Card, die nur angezeigt wird, wenn eine Pflanze unter 30% ist
 
 Aus dem History-Graph lernst du auch, wie oft welche Pflanze gegossen werden muss. Meine Monstera braucht alle 10 Tage Wasser, der Basilikum alle 3 Tage.
 
 ## Tipps aus der Praxis
 
-- **Sensor-Position:** Steck den Sensor nicht direkt neben den Stamm, sondern etwas weiter außen. Dort trocknet die Erde zuerst aus.
-- **Schwellenwert:** 30% ist ein guter Startwert für die meisten Zimmerpflanzen. Sukkulenten mögen es trockener (20%), Farne feuchter (50%).
-- **Gehäuse:** Druck dir ein kleines [Gehäuse für den ESP32](/posts/3d-drucker-upgrades-die-sich-lohnen/) – sieht besser aus als ein nacktes Board neben dem Blumentopf.
-- **Kabel verstecken:** Das USB-Kabel hinter dem Topf entlang zur nächsten Steckdose führen. Oder eine Steckdosenleiste hinter der Pflanze verstecken.
+- Steck den Sensor nicht direkt neben den Stamm, sondern etwas weiter außen. Dort trocknet die Erde zuerst aus.
+- 30% sind ein guter Schwellenwert für die meisten Zimmerpflanzen. Sukkulenten mögen es trockener (20%), Farne feuchter (50%).
+- Druck dir ein kleines [Gehäuse für den ESP32](/posts/3d-drucker-upgrades-die-sich-lohnen/) – sieht besser aus als ein nacktes Board neben dem Blumentopf.
+- Das USB-Kabel hinter dem Topf entlang zur nächsten Steckdose führen. Oder eine Steckdosenleiste hinter der Pflanze verstecken.
 
 ## Fazit
 
-8€ und 15 Minuten Arbeit – und ich habe seit Monaten keine Pflanze mehr vertrocknen lassen. Die Push-Nachricht kommt genau dann wenn es nötig ist, nicht zu früh und nicht zu spät. Und das History-Diagramm in Home Assistant zeigt mir über die Zeit, welche Pflanze wie viel Wasser braucht.
+8€ und 15 Minuten Arbeit, und ich habe seit Monaten keine Pflanze mehr vertrocknen lassen. Die Push-Nachricht kommt genau dann, wenn es nötig ist, nicht zu früh und nicht zu spät. Und das History-Diagramm in Home Assistant zeigt mir über die Zeit, welche Pflanze wie viel Wasser braucht.
 
 Das ist für mich Smart Home in seiner besten Form: Ein echtes Problem lösen, für fast kein Geld, komplett lokal.
 

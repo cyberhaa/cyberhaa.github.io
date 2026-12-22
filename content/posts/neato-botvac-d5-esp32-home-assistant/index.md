@@ -17,7 +17,7 @@ featureimagecaption: Mein Neato Botvac D5 – äußerlich top, nur die Cloud ist
 showTableOfContents: true
 ---
 
-Wenn du einen Neato Botvac D5 (oder D3, D4, D6, D7) besitzt, hast du es vermutlich schon mitbekommen: **Neato hat die Cloud-Server abgeschaltet.** Die App? Tot. Die Home Assistant Cloud-Integration? Auch tot. Dein 400-Euro-Saugroboter ist jetzt im Grunde ein teurer Briefbeschwerer mit einem einzigen Knopf oben drauf.
+Wenn du einen Neato Botvac D5 (oder D3, D4, D6, D7) besitzt, hast du es vermutlich schon mitbekommen: **Neato hat die Cloud-Server abgeschaltet.** Die App ist tot, die Home Assistant Cloud-Integration auch. Dein 400-Euro-Saugroboter ist jetzt im Grunde ein teurer Briefbeschwerer mit einem einzigen Knopf oben drauf.
 
 Wegwerfen? Kommt nicht in die Tüte. Der Roboter selbst funktioniert ja noch einwandfrei – nur die Verbindung zur Außenwelt fehlt. Und genau die bauen wir jetzt selbst. Mit einem [ESP32-C3 Super Mini *](https://amzn.to/3RAZADG) für unter 5 Euro und ESPHome.
 
@@ -35,13 +35,13 @@ Kein Löten an der Neato-Platine nötig, nur Dupont-Stecker aufstecken.
 ## Hardware: Was du brauchst
 
 - [ESP32-C3 Super Mini *](https://amzn.to/3RAZADG) (winzig, günstig, reicht völlig)
-- [Dupont-Kabel (Female-to-Female) *](https://amzn.to/42NAQuo) – 3 Stück reichen
+- [Dupont-Kabel (Female-to-Female) *](https://amzn.to/42NAQuo), 3 Stück reichen
 - Doppelseitiges Klebeband für die Montage
 - Optional: Kleiner Kondensator (100µF) zur Stabilisierung
 
 ## Schritt 1: Den Debug-Port finden
 
-Beim D5 (und allen Gen3-Modellen) sitzt der Debug-Port **vorne am Bumper**. Bumper vorsichtig abnehmen – da ist ein 4-Pin Stecker. Belegung von links nach rechts:
+Beim D5 (und allen Gen3-Modellen) sitzt der Debug-Port **vorne am Bumper**. Bumper vorsichtig abnehmen. Dort sitzt ein 4-Pin Stecker. Belegung von links nach rechts:
 
 | Pin | Funktion |
 |-----|----------|
@@ -63,9 +63,9 @@ Drei Kabel, das war's:
 | Pin 3 (TX) | GPIO 7 (RX) | Neato sendet → ESP empfängt |
 | Pin 4 (GND) | GND | Gemeinsame Masse (Pflicht!) |
 
-**Wichtig – Fallstricke beim ESP32-C3 Super Mini:**
-- **GPIO 20/21 NICHT verwenden** – die sind für USB-CDC reserviert und killen das WiFi
-- **GPIO 4/5 NICHT verwenden** – JTAG-Pins, verursachen Probleme
+**Wichtig, Fallstricke beim ESP32-C3 Super Mini:**
+- **GPIO 20/21 NICHT verwenden**: die sind für USB-CDC reserviert und killen das WiFi
+- **GPIO 4/5 NICHT verwenden**: JTAG-Pins, verursachen Probleme
 - **GPIO 6/7 sind die richtigen** für UART
 - **Niemals USB und Neato-3.3V gleichzeitig anschließen!** Entweder USB oder Neato-Strom, nicht beides
 
@@ -74,7 +74,7 @@ GND muss immer verbunden sein, auch wenn der ESP per USB versorgt wird. Ohne gem
 ![ESP32-C3 Super Mini mit Kondensator zur Spannungsstabilisierung im Neato](esp-neato-kondensator.jpeg)
 _Der ESP32-C3 Super Mini mit Stabilisierungs-Kondensator, bereit für den Einbau_
 
-Befestigt den ESP32 mit doppelseitigem Klebeband im Roboter. Lasst die Kabel lang genug, damit sich der Bumper noch abnehmen lässt.
+Befestige den ESP32 mit doppelseitigem Klebeband im Roboter. Lass die Kabel lang genug, damit sich der Bumper noch abnehmen lässt.
 
 ## Schritt 3: ESPHome konfigurieren
 
@@ -172,7 +172,7 @@ button:
 
 **Warum die ganzen WiFi-Parameter?** Der ESP32-C3 Super Mini hat ein bekanntes Problem: Wenn UART aktiv ist, bricht das WiFi gerne ab ("Auth Expired"). Die Kombination aus `power_save_mode: none`, `fast_connect: true` und reduzierter `output_power` behebt das. Hat mich einen ganzen Abend Fehlersuche gekostet, bis ich das rausgefunden hatte.
 
-**Wichtig:** Gen3-Neatos (D3-D7) erwarten Befehle mit `\n` am Ende – nicht `\r\n` wie die älteren Modelle!
+**Wichtig:** Gen3-Neatos (D3-D7) erwarten Befehle mit `\n` am Ende, nicht `\r\n` wie die älteren Modelle!
 
 ## Schritt 4: Flashen
 
@@ -180,20 +180,20 @@ Der ESP32-C3 Super Mini hat keinen separaten USB-Chip, sondern nutzt den interne
 
 1. **BOOT-Knopf gedrückt halten** → USB einstecken → 2 Sekunden warten → BOOT loslassen
 2. In ESPHome auf "Install" → "Plug into this computer" klicken
-3. Nach dem ersten Flash verbindet sich der ESP32 mit eurem WLAN
+3. Nach dem ersten Flash verbindet sich der ESP32 mit deinem WLAN
 4. Ab jetzt laufen Updates Over-the-Air (kein USB mehr nötig)
 
 Alternativ geht auch [web.esphome.io](https://web.esphome.io) direkt im Chrome-Browser.
 
 ## Schritt 5: Testen
 
-Steck die Dupont-Kabel an den Neato Debug-Port, schaltet den Neato ein (nicht nur Standby – er muss richtig an sein) und schau in Home Assistant unter **Einstellungen → Geräte & Dienste**. Der ESP32 sollte automatisch erkannt werden.
+Steck die Dupont-Kabel an den Neato Debug-Port, schalte den Neato ein (nicht nur Standby, er muss richtig an sein) und schau in Home Assistant unter **Einstellungen → Geräte & Dienste**. Der ESP32 sollte automatisch erkannt werden.
 
-Drück auf "Neato finden (Piep)" – wenn der Roboter piept, steht die Verbindung. Dann drückt auf "Neato Haus saugen" und der totgeglaubte Saugroboter springt an. Ein ziemlich geiles Gefühl, muss ich sagen.
+Drück auf "Neato finden (Piep)", wenn der Roboter piept, steht die Verbindung. Dann drück auf "Neato Haus saugen" und der totgeglaubte Saugroboter springt an. Ein ziemlich geiles Gefühl, muss ich sagen.
 
 ## Troubleshooting
 
-Falls es nicht auf Anhieb klappt – hier die häufigsten Probleme:
+Falls es nicht auf Anhieb klappt, hier die häufigsten Probleme:
 
 - **ESP32 verbindet sich nicht mit WiFi:** GPIO 20/21 als UART-Pins verwendet? Das killt WiFi. Auf GPIO 6/7 wechseln.
 - **Neato reagiert nicht auf Befehle:** TX und RX vertauscht? TX vom Neato muss an RX vom ESP (und umgekehrt). Auch prüfen: Ist GND verbunden?
@@ -202,7 +202,7 @@ Falls es nicht auf Anhieb klappt – hier die häufigsten Probleme:
 
 ## Bonus: Weitere Befehle
 
-Der Neato versteht noch deutlich mehr. Hier die nützlichsten:
+Der Neato versteht noch mehr. Hier die nützlichsten:
 
 | Befehl | Funktion |
 |--------|----------|
@@ -237,7 +237,7 @@ automation:
 
 ## Fazit
 
-Für unter 5 Euro und einen Abend Bastelei hast du deinen Neato komplett wiederbelebt – ohne Cloud, ohne App, ohne Abo. Alles läuft lokal über euer eigenes Netzwerk. So wie es sein sollte.
+Für unter 5 Euro und einen Abend Bastelei hast du deinen Neato komplett wiederbelebt, ohne Cloud, ohne App, ohne Abo. Alles läuft lokal über dein eigenes Netzwerk.
 
 Und das Projekt zeigt mal wieder, warum ein [lokaler Home Assistant Server](/posts/mini-pc-vs-pi-unraid-switch/) Gold wert ist: Wenn ein Hersteller seine Cloud abschaltet, baut man sich die Verbindung halt selbst. Tschüss, geplante Obsoleszenz.
 

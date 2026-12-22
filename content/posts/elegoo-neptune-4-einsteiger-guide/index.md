@@ -33,16 +33,16 @@ Hier ist die Kurzversion: Vom Auspacken bis zum ersten fertigen Druck in 30 Minu
 ## Schritt 1: Zusammenbauen (10 Minuten)
 
 Der Neptune 4 kommt zu 90% vormontiert. Du musst nur:
-1. **Oberen Rahmen** (mit dem Druckkopf) auf den unteren schrauben – 4 Schrauben
-2. **Bildschirm** anschrauben – 2 Schrauben
-3. **Kabel verbinden** – 3 Stecker, alle unterschiedlich groß (kann man nicht falsch machen)
+1. **Oberen Rahmen** (mit dem Druckkopf) auf den unteren schrauben (4 Schrauben)
+2. **Bildschirm** anschrauben (2 Schrauben)
+3. **Kabel verbinden** (3 Stecker, alle unterschiedlich groß, kann man nicht falsch machen)
 4. **Filament-Halter** oben draufstecken
 
-Werkzeug liegt bei. Das Ganze dauert wirklich nur 10 Minuten wenn man nicht jeden Schritt dreimal in der Anleitung nachliest.
+Werkzeug liegt bei. Das Ganze dauert nur 10 Minuten, wenn man nicht jeden Schritt dreimal in der Anleitung nachliest.
 
 ## Schritt 2: Erster Start und Auto-Leveling
 
-Strom rein, einschalten. Der Neptune 4 hat Klipper vorinstalliert – das ist die schnelle Firmware die auch teure Drucker nutzen. Du musst dich damit aber erstmal nicht beschäftigen.
+Strom rein, einschalten. Der Neptune 4 hat Klipper vorinstalliert. Das ist die schnelle Firmware, die auch teure Drucker nutzen. Du musst dich damit aber erstmal nicht beschäftigen.
 
 **Auto-Leveling starten:**
 1. Am Touchscreen: **Vorbereiten → Auto-Leveling**
@@ -53,12 +53,12 @@ Das musst du nur einmal machen (und nach jedem Umstellen des Druckers wiederhole
 
 ## Schritt 3: Z-Offset einstellen
 
-Das ist der einzige Schritt der etwas Fingerspitzengefühl braucht. Der Z-Offset bestimmt, wie nah die Düse am Bett ist beim ersten Layer.
+Das ist der einzige Schritt, der etwas Fingerspitzengefühl braucht. Der Z-Offset bestimmt, wie nah die Düse am Bett ist beim ersten Layer.
 
 1. **Vorbereiten → Z-Offset**
 2. Der Druckkopf fährt in die Mitte
 3. Schieb ein Blatt Papier zwischen Düse und Bett
-4. Dreh am Rad (am Bildschirm) bis das Papier gerade noch so durchziehbar ist – mit leichtem Widerstand
+4. Dreh am Rad (am Bildschirm) bis das Papier gerade noch so durchziehbar ist, mit leichtem Widerstand
 5. Speichern
 
 **Zu weit weg:** Filament haftet nicht, erster Layer löst sich
@@ -78,7 +78,7 @@ Wenn es nicht sofort kommt: Düse muss erst aufheizen (190-200°C für PLA). Der
 
 ## Schritt 5: Erste Datei drucken
 
-Auf der mitgelieferten SD-Karte sind Test-Dateien. Steck sie ein und wähle am Bildschirm eine aus. Ich empfehle den **Benchy** (das kleine Boot) – das ist der Standard-Testdruck der Welt.
+Auf der mitgelieferten SD-Karte sind Test-Dateien. Steck sie ein und wähle am Bildschirm eine aus. Ich empfehle den **Benchy** (das kleine Boot). Das ist der Standard-Testdruck der Welt.
 
 1. SD-Karte einstecken
 2. **Drucken → SD-Karte → benchy.gcode** auswählen
@@ -89,7 +89,7 @@ Der Benchy dauert je nach Einstellung 15-25 Minuten auf dem Neptune 4 (der ist s
 
 ## Schritt 6: Eigene Modelle drucken (Slicer einrichten)
 
-Für eigene Modelle brauchst du einen **Slicer** – das ist die Software die 3D-Modelle (STL-Dateien) in Druckanweisungen (G-Code) umwandelt.
+Für eigene Modelle brauchst du einen **Slicer**. Das ist die Software, die 3D-Modelle (STL-Dateien) in Druckanweisungen (G-Code) umwandelt.
 
 **Meine Empfehlung: OrcaSlicer** (kostenlos, Open Source)
 1. [OrcaSlicer herunterladen](https://github.com/SoftFever/OrcaSlicer/releases)
@@ -125,7 +125,7 @@ Wenn der erste Benchy sauber aussieht, bist du bereit für echte Projekte:
 
 ## Fazit
 
-Der Neptune 4 ist ein verdammt guter Einsteiger-Drucker. Klipper ab Werk, schnell, und die Druckqualität stimmt ohne stundenlange Kalibrierung. Die 30 Minuten vom Auspacken bis zum ersten Druck sind realistisch – wenn man nicht anfängt an Einstellungen rumzudrehen die man noch nicht versteht.
+Der Neptune 4 ist ein verdammt guter Einsteiger-Drucker. Klipper ab Werk, schnell, und die Druckqualität stimmt ohne stundenlange Kalibrierung. Die 30 Minuten vom Auspacken bis zum ersten Druck sind realistisch, wenn du nicht anfängst, an Einstellungen rumzudrehen, die du noch nicht verstehst.
 
 Mein Rat: Druck erstmal 5-10 Sachen mit den Standard-Settings. Lern den Drucker kennen. Und dann fang an zu optimieren.
 

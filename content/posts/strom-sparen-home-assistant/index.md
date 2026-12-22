@@ -26,11 +26,11 @@ faq:
   a: Ja. Mit Tibber und Home Assistant verschiebst du Spülmaschine, E-Auto-Ladung oder Warmwasserboiler in günstige Stunden. Der Smart Meter liefert die nötigen Preisdaten.
 cardImage: true
 ---
-Strom kostet in Deutschland mittlerweile über 30 Cent pro Kilowattstunde. Da lohnt es sich, genauer hinzuschauen. Und genau das kann Home Assistant richtig gut: Messen, visualisieren und automatisch abschalten, was gerade nicht gebraucht wird.
+Strom kostet in Deutschland mittlerweile über 30 Cent pro Kilowattstunde. Da lohnt es sich, genauer hinzuschauen. Home Assistant kann dabei helfen: Es misst, visualisiert und schaltet automatisch ab, was gerade nicht gebraucht wird.
 
-Ich habe mit ein paar smarten Steckdosen und meinem [Smart Meter Lesekopf](/posts/smartmeter-hichi-in-homeassistant/) angefangen – und war ehrlich gesagt schockiert, was manche Geräte im Standby ziehen. Hier sind meine konkreten Maßnahmen, die zusammen über 150 € im Jahr sparen.
+Ich habe mit ein paar smarten Steckdosen und meinem [Smart Meter Lesekopf](/posts/smartmeter-hichi-in-homeassistant/) angefangen und war ehrlich gesagt schockiert, was manche Geräte im Standby ziehen. Hier sind meine konkreten Maßnahmen, die zusammen über 150 € im Jahr sparen.
 
-## Schritt 1: Messen – Wo geht der Strom hin?
+## Schritt 1: Messen, wo der Strom hingeht
 
 Bevor du optimieren kannst, musst du wissen wo der Strom hinfließt. Dafür brauchst du:
 - Einen [Smart Meter Lesekopf](/posts/smartmeter-hichi-in-homeassistant/) für den Gesamtverbrauch
@@ -100,11 +100,11 @@ Allein die Visualisierung ändert schon das Verhalten. Wenn du siehst, dass der 
 
 ## Schritt 5: Zeitbasierte Optimierung
 
-Manche Geräte müssen laufen – aber nicht unbedingt zur teuersten Zeit. Mit einem dynamischen Stromtarif (z.B. Tibber) und Home Assistant kannst du Verbraucher in günstige Stunden verschieben:
+Manche Geräte müssen laufen, aber nicht unbedingt zur teuersten Zeit. Mit einem dynamischen Stromtarif (z.B. Tibber) und Home Assistant kannst du Verbraucher in günstige Stunden verschieben:
 
-- **Spülmaschine:** Startet nachts um 2:00 wenn der Strom am günstigsten ist
-- **E-Auto laden:** Nur zwischen 1:00 und 5:00 Uhr
-- **Warmwasser-Boiler:** Aufheizen wenn Solar-Überschuss da ist oder Strom billig ist
+- Spülmaschine: Startet nachts um 2:00 wenn der Strom am günstigsten ist
+- E-Auto laden: Nur zwischen 1:00 und 5:00 Uhr
+- Warmwasser-Boiler: Aufheizen wenn Solar-Überschuss da ist oder Strom billig ist
 
 ## Was spart das konkret?
 
@@ -121,7 +121,7 @@ Und das sind nur die offensichtlichen Sachen. Je mehr du misst, desto mehr finde
 
 ## Fazit
 
-Home Assistant ist nicht nur ein Spielzeug für Technik-Nerds – es spart echtes Geld. Die Kombination aus Strommessung, smarten Steckdosen und Automatisierungen macht Schluss mit unsichtbarem Standby-Verbrauch. Und wer ein Balkonkraftwerk hat, maximiert damit den Eigenverbrauch.
+Home Assistant spart echtes Geld. Die Kombination aus Strommessung, smarten Steckdosen und Automatisierungen macht Schluss mit unsichtbarem Standby-Verbrauch. Und wer ein Balkonkraftwerk hat, maximiert damit den Eigenverbrauch.
 
 Die Investition (ein paar Shelly Plugs für je 15 €) hat sich bei mir in weniger als 3 Monaten amortisiert. Wichtig ist nur, dass du mit dem Messen anfängst, statt alle Steckdosen blind zu kaufen – sonst schaltest du womöglich Geräte ab, die gar nichts kosten.
 

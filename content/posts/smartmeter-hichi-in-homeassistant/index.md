@@ -30,20 +30,22 @@ In diesem Artikel zeige ich dir, wie ich meinen digitalen Stromzähler (Smart Me
 _USB Smartmeter am Zähler_
 </div>
 
-Moderne digitale Stromzähler haben auf der Vorderseite zwei kleine optische Dioden. Darüber funken sie im Sekundentakt per Infrarot den aktuellen Zählerstand und den Live-Verbrauch in die Welt hinaus. Man sieht das Blinken nicht mit dem bloßen Auge (haltet mal die Handykamera davor!), aber man kann es auslesen.
+Moderne digitale Stromzähler haben auf der Vorderseite zwei kleine optische Dioden. Darüber funken sie im Sekundentakt per Infrarot den aktuellen Zählerstand und den Live-Verbrauch in die Welt hinaus. Man sieht das Blinken nicht mit dem bloßen Auge (halt mal die Handykamera davor!), aber man kann es auslesen.
 
 Dafür habe ich mir den **[SmartMeterReader USB, IR Lesekopf (Optokopf - UART) *](https://amzn.to/4cnVF5N)** gekauft. 
 Er kostet nicht viel, hat einen integrierten Magneten und "klebt" damit von ganz alleine exakt über der Infrarot-Schnittstelle des Zählers. 
 
-*Hinweis: Es gibt den Hichi auch als WLAN-Version (mit ESP8266). Da mein [Unraid-Server](/posts/mini-pc-vs-pi-unraid-switch/) aber ohnehin direkt im Keller neben dem Zählerschrank steht, habe ich mich ganz bewusst für die stabile USB-Variante entschieden. Kein WLAN-Abbruch, keine Verzögerung.*
+*Hinweis: Es gibt den Hichi auch als WLAN-Version (mit ESP8266). Da mein [Unraid-Server](/posts/mini-pc-vs-pi-unraid-switch/) aber ohnehin direkt im Keller neben dem Zählerschrank steht, habe ich mich für die stabile USB-Variante entschieden. Kein WLAN-Abbruch, keine Verzögerung.*
+
+Wenn dein Zähler weit vom Server entfernt hängt oder du eine andere Lösung suchst, hilft der [Vergleich der Möglichkeiten, einen Stromzähler in Home Assistant auszulesen](/posts/stromzaehler-auslesen-home-assistant-vergleich/).
 
 ## Schritt 1: Den Zähler freischalten (WICHTIG!)
 Standardmäßig senden die Stromzähler in Deutschland aus Datenschutzgründen nur volle Kilowattstunden (kWh) und verstecken den genauen Live-Verbrauch. 
 
-Damit der Zähler im Detail mit euch redet, brauchst du die **PIN deines Stromzählers**. 
+Damit der Zähler im Detail mit dir redet, brauchst du die **PIN deines Stromzählers**. 
 1. Ruf bei deinem Netzbetreiber an (nicht dem Stromanbieter, sondern dem Betreiber der Leitungen vor Ort, z.B. Stadtwerke).
-2. Sag, dass du die PIN für euren Zähler (Zählernummer bereithalten) braucht. Die schicken das meistens kostenlos per Post.
-3. Wenn die PIN da ist, musst du sie mit einer Taschenlampe (!) in den Zähler blinken. Das genaue Vorgehen steht in der Anleitung eures Zählers. Aktivier dabei zwingend den Menüpunkt **"INFO"** oder **"InF"** auf "ON". Erst dann funkt der Zähler die Nachkommastellen und den Live-Verbrauch!
+2. Sag, dass du die PIN für deinen Zähler (Zählernummer bereithalten) brauchst. Die schicken das meistens kostenlos per Post.
+3. Wenn die PIN da ist, musst du sie mit einer Taschenlampe (!) in den Zähler blinken. Das genaue Vorgehen steht in der Anleitung deines Zählers. Aktivier dabei zwingend den Menüpunkt **"INFO"** oder **"InF"** auf "ON". Erst dann funkt der Zähler die Nachkommastellen und den Live-Verbrauch!
 
 ## Schritt 2: USB Passthrough in Unraid
 Den USB-Stecker des Hichi stecken wir nun in unseren Server. Weil ich [Home Assistant als VM in Unraid](/posts/install-ha-vm/) laufen lasse, ist die Einbindung ein Kinderspiel:
@@ -58,9 +60,9 @@ Die meisten Stromzähler in Deutschland sprechen die Sprache "SML" (Smart Messag
 4. Klick auf Absenden.
 
 Das war's! Home Assistant legt nun automatisch die Sensoren an. Die wichtigsten für unser Energy Dashboard sind:
-* **Zählerstand Bezug (meist 1.8.0):** Das ist der Strom, den ihr aus dem Netz kauft.
-* **Zählerstand Einspeisung (meist 2.8.0):** Das ist der Solarstrom, den ihr ins Netz fließen lasst.
-* **Aktuelle Leistung (W):** Euer absoluter Live-Verbrauch im Haus (wird bei Überschuss durch Solar negativ!).
+* **Zählerstand Bezug (meist 1.8.0):** Das ist der Strom, den du aus dem Netz kaufst.
+* **Zählerstand Einspeisung (meist 2.8.0):** Das ist der Solarstrom, den du ins Netz fließen lässt.
+* **Aktuelle Leistung (W):** Dein Live-Verbrauch im Haus (wird bei Überschuss durch Solar negativ!).
 
 Wie du die drei Sensoren im Energy Dashboard richtig zuordnest und Kosten hinterlegst, steht in meiner Anleitung zum [Home Assistant Energiedashboard](/posts/home-assistant-energiedashboard-einrichten/).
 

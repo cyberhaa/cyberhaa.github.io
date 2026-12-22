@@ -19,7 +19,7 @@ faq:
 - q: 'Wie viel Ertrag bringt ein 800-W-Balkonkraftwerk im Dezember?'
   a: 'In Deutschland meist nur etwa 15 bis 30 kWh im ganzen Monat, also rund 0,2 bis 1,0 kWh pro Tag. An einem sonnigen, kalten Tag kann auch mal mehr drin sein, an dunklen Nebeltagen fast nichts. Standort, Ausrichtung und Verschattung machen große Unterschiede.'
 - q: 'Lohnt sich ein Speicher für den Winter?'
-  a: 'Für den Winter allein fast nie. Im Dezember fällt so wenig Solarstrom an, dass ein kleiner Speicher kaum voll wird und sich die Anschaffung nicht über den Winter rechne. Messe zuerst mit OpenDTU und Smart Meter, wie viel Überschuss du wirklich hast.'
+  a: 'Für den Winter allein fast nie. Im Dezember fällt so wenig Solarstrom an, dass ein kleiner Speicher kaum voll wird und sich die Anschaffung nicht über den Winter rechnet. Messe zuerst mit OpenDTU und Smart Meter, wie viel Überschuss du wirklich hast.'
 - q: 'Soll ich Schnee von den Solarmodulen räumen?'
   a: 'Nur wenn du gefahrlos drankommst: mit einem weichen Besen vorsichtig abstreifen, niemals mit Schaufel, Metall oder heißem Wasser. Kratzer und Temperaturschocks können das Glas beschädigen. Wenn die Module unerreichbar sind, lass den Schnee liegen.'
 - q: 'Muss ich das Balkonkraftwerk im Winter abmelden oder abschalten?'
@@ -28,9 +28,9 @@ faq:
   a: 'Kalte Module arbeiten tatsächlich etwas effizienter als heiße. Der Effekt ist aber klein im Vergleich zu dem, was im Winter fehlt: flacher Sonnenstand, kurze Tage und viele Wolken. Mehr Kälte macht aus diffusem Licht keine Sonne.'
 ---
 
-Es ist Dezember, der Himmel ist grau, und die Hoymiles-App zeigt gefühlt nur noch ein müdes Grinsen. Trotzdem lohnt es sich, das Balkonkraftwerk im Winter nicht einfach abzuhängen. Denn auch im Dezember kommt noch Solarstrom vom Balkon – nur eben deutlich weniger als im Sommer, und genau den will man möglichst selbst verbrauchen.
+Es ist Dezember, der Himmel ist grau, und die Hoymiles-App zeigt gefühlt nur noch ein müdes Grinsen. Trotzdem lohnt es sich, das Balkonkraftwerk im Winter nicht einfach abzuhängen. Denn auch im Dezember kommt noch Solarstrom vom Balkon. Es ist nur deutlich weniger als im Sommer, und den willst du möglichst selbst verbrauchen.
 
-Ich schaue mir jeden Winter wieder die Zahlen aus [OpenDTU](/posts/balkonkraftwerk-opendtu-home-assistant/) und meinem [Smart Meter Lesekopf](/posts/smartmeter-hichi-in-homeassistant/) an. Hier ist, was im Dezember wirklich passiert – und was du tun kannst, damit die dunkle Jahreszeit nicht komplett für die Tonne ist.
+Ich schaue mir jeden Winter wieder die Zahlen aus [OpenDTU](/posts/balkonkraftwerk-opendtu-home-assistant/) und meinem [Smart Meter Lesekopf](/posts/smartmeter-hichi-in-homeassistant/) an. Hier steht, was im Dezember wirklich passiert und was du tun kannst, damit die dunkle Jahreszeit nicht komplett für die Tonne ist.
 
 ## Wie viel Ertrag kommt im Dezember wirklich?
 
@@ -60,7 +60,7 @@ Ein Vorteil des Balkons: Wenn die Module am Geländer fast senkrecht hängen, fa
 
 ## Schnee, Eis und Reinigung
 
-Bei Schnee auf den Modulen gilt: Ruhe bewahren. Wenn du gefahrlos an die Module kommst, kannst du eine leichte Schicht mit einem weichen Besen vorsichtig abstreifen. Auf keinen Fall mit einer Schaufel, einem Eiskratzer oder Metall rangehen – Kratzer auf dem Glas kosten dich dauerhaft Ertrag.
+Bei Schnee auf den Modulen gilt: Ruhe bewahren. Wenn du gefahrlos an die Module kommst, kannst du eine leichte Schicht mit einem weichen Besen vorsichtig abstreifen. Auf keinen Fall mit einer Schaufel, einem Eiskratzer oder Metall rangehen. Kratzer auf dem Glas kosten dich dauerhaft Ertrag.
 
 Auch heißes Wasser ist keine gute Idee: Der Temperaturschock kann das Glas oder die Rahmendichtung belasten, und anschließend friert das Wasser auf dem Modul wieder fest. Wenn du die Module nicht sicher erreichst, lass den Schnee einfach liegen. Er schmilzt irgendwann von allein.
 
@@ -72,7 +72,7 @@ Ansonsten reicht es, im Herbst Laub und groben Schmutz mit klarem Wasser und ein
 
 Der wichtigste Hebel im Winter ist nicht mehr Ertrag, sondern besserer Eigenverbrauch. Zwischen 11 und 14 Uhr kommt selbst im Dezember der größte Teil des Tagesertrags an. Waschmaschine, Trockner, Spülmaschine, E-Bike-Akku oder Laptop sollten genau dann laufen, wenn die Sonne durchkommt.
 
-Mit Home Assistant kannst du dir eine Benachrichtigung schicken lassen, sobald genug Leistung vom Balkon kommt – die passende Automatisierung habe ich in [Strom sparen mit Home Assistant](/posts/strom-sparen-home-assistant/) gezeigt. Noch genauer wird es, wenn du die Einspeisung am Stromzähler mitliest: Ist die aktuelle Leistung negativ, hast du Überschuss und kannst Geräte gezielt starten.
+Mit Home Assistant kannst du dir eine Benachrichtigung schicken lassen, sobald genug Leistung vom Balkon kommt. Die passende Automatisierung habe ich in [Strom sparen mit Home Assistant](/posts/strom-sparen-home-assistant/) gezeigt. Noch genauer wird es, wenn du die Einspeisung am Stromzähler mitliest: Ist die aktuelle Leistung negativ, hast du Überschuss und kannst Geräte gezielt starten.
 
 ### 2. Grundlast prüfen
 
@@ -84,7 +84,7 @@ Die tief stehende Wintersonne steht ganz anders am Himmel als im Sommer. Ein Nac
 
 ### 4. Keinen Speicher nur für den Winter kaufen
 
-Ein Batteriespeicher fürs Balkonkraftwerk klingt verlockend, gerade wenn man im Winter wenig Überschuss sieht. Aber: Im Dezember gibt es kaum Überschuss, den man speichern könnte. Ein kleiner Speicher wäre die meiste Zeit leer und würde sich über den Winter kaum rechnen. Miss zuerst über mehrere Monate, wie viel Überschuss du im Frühjahr und Sommer wirklich hast – erst dann lohnt sich die Diskussion über einen Speicher.
+Ein Batteriespeicher fürs Balkonkraftwerk klingt verlockend, gerade wenn man im Winter wenig Überschuss sieht. Aber: Im Dezember gibt es kaum Überschuss, den man speichern könnte. Ein kleiner Speicher wäre die meiste Zeit leer und würde sich über den Winter kaum rechnen. Miss zuerst über mehrere Monate, wie viel Überschuss du im Frühjahr und Sommer wirklich hast. Erst dann lohnt sich die Diskussion über einen Speicher.
 
 ### 5. Anlage einfach weiterlaufen lassen
 

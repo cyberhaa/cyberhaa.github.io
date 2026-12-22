@@ -15,31 +15,31 @@ tags:
 showTableOfContents: true
 cardImage: true
 ---
-Die meisten Überwachungskameras wollen dich in ein Cloud-Abo drücken. Ring, Arlo, Nest – alle speichern deine Videos auf fremden Servern und verlangen monatlich Geld dafür. Und wenn der Hersteller den Dienst einstellt? Dann hast du eine teure Kamera ohne Aufzeichnung.
+Die meisten Überwachungskameras wollen dich in ein Cloud-Abo drücken. Ring, Arlo, Nest: Alle speichern deine Videos auf fremden Servern und verlangen monatlich Geld dafür. Und wenn der Hersteller den Dienst einstellt, hast du eine teure Kamera ohne Aufzeichnung.
 
-Bei mir läuft das anders: Meine Kameras streamen direkt in **AgentDVR** auf meinem [Unraid-Server](/posts/mini-pc-vs-pi-unraid-switch/). Lokale Aufzeichnung, Bewegungserkennung, Push-Benachrichtigungen über Home Assistant – alles ohne Cloud, alles unter meiner Kontrolle.
+Bei mir läuft das anders: Meine Kameras streamen direkt in **AgentDVR** auf meinem [Unraid-Server](/posts/mini-pc-vs-pi-unraid-switch/). Lokale Aufzeichnung, Bewegungserkennung, Push-Benachrichtigungen über Home Assistant: alles ohne Cloud, alles unter meiner Kontrolle.
 
 ## Warum AgentDVR?
 
-Es gibt mehrere NVR-Lösungen (Network Video Recorder) für den Heimgebrauch: Frigate, Blue Iris, Shinobi, AgentDVR. Ich habe mich für AgentDVR entschieden weil:
+Es gibt mehrere NVR-Lösungen (Network Video Recorder) für den Heimgebrauch: Frigate, Blue Iris, Shinobi, AgentDVR. Ich habe mich für AgentDVR entschieden, weil:
 
-- **Kostenlos** für den privaten Einsatz (unbegrenzt Kameras)
-- **Web-UI** – Konfiguration komplett im Browser, kein Kommandozeilen-Gefummel
-- **Docker-Container** – läuft sauber auf Unraid
-- **ONVIF-Support** – funktioniert mit quasi jeder IP-Kamera
-- **Bewegungserkennung** eingebaut (Zonen definierbar)
-- **Zeitplan** – Aufzeichnung nur nachts oder wenn niemand da ist
-- **RTSP-Restream** – stellt die Kamera-Streams für Home Assistant bereit
+- Kostenlos für den privaten Einsatz (unbegrenzt Kameras)
+- Web-UI: Konfiguration komplett im Browser, kein Kommandozeilen-Gefummel
+- Docker-Container: läuft sauber auf Unraid
+- ONVIF-Support: funktioniert mit quasi jeder IP-Kamera
+- Bewegungserkennung eingebaut (Zonen definierbar)
+- Zeitplan: Aufzeichnung nur nachts oder wenn niemand da ist
+- RTSP-Restream: stellt die Kamera-Streams für Home Assistant bereit
 
 ## Hardware: Welche Kameras?
 
-Für ein lokales Setup brauchst du Kameras die **RTSP** oder **ONVIF** unterstützen. Das sind die offenen Protokolle, mit denen du den Video-Stream direkt abgreifen kannst – ohne App, ohne Cloud.
+Für ein lokales Setup brauchst du Kameras, die **RTSP** oder **ONVIF** unterstützen. Das sind die offenen Protokolle, mit denen du den Video-Stream direkt abgreifen kannst, ohne App, ohne Cloud.
 
 Meine Empfehlungen:
-- **Outdoor (4K):** [Reolink RLC-811A *](https://amzn.to/3RvrIIu) – PoE, 4K, Personen-/Fahrzeugerkennung on-board, kein Abo
-- **Outdoor (Budget):** [Reolink RLC-510A *](https://amzn.to/49pOyY3) – PoE, 5MP, solide Nachtsicht
+- **Outdoor (4K):** [Reolink RLC-811A *](https://amzn.to/3RvrIIu): PoE, 4K, Personen-/Fahrzeugerkennung on-board, kein Abo
+- **Outdoor (Budget):** [Reolink RLC-510A *](https://amzn.to/49pOyY3): PoE, 5MP, solide Nachtsicht
 
-**Warum Reolink?** Die Kameras haben RTSP ab Werk aktiviert, brauchen keine Cloud-Registrierung und funktionieren komplett offline. Außerdem PoE – ein Kabel für Strom und Daten, kein extra Netzteil nötig.
+**Warum Reolink?** Die Kameras haben RTSP ab Werk aktiviert, brauchen keine Cloud-Registrierung und funktionieren komplett offline. Außerdem PoE: ein Kabel für Strom und Daten, kein extra Netzteil nötig.
 
 **Für PoE brauchst du:** Einen PoE-Switch wie den [UniFi Switch Lite 8 PoE *](https://amzn.to/4u1cRDg) oder einen günstigen TP-Link PoE-Switch. Der versorgt die Kameras über das Netzwerkkabel mit Strom.
 
@@ -64,8 +64,8 @@ Nach dem Start erreichst du AgentDVR unter `http://DEINE-UNRAID-IP:8090`.
 
 ## Aufzeichnung konfigurieren
 
-Ich nehme nicht 24/7 auf – das frisst zu viel Speicher. Stattdessen:
-- **Bewegungserkennung:** Aufnahme startet nur wenn sich was bewegt
+Ich nehme nicht 24/7 auf, das frisst zu viel Speicher. Stattdessen:
+- **Bewegungserkennung:** Aufnahme startet nur, wenn sich was bewegt
 - **Zeitplan:** Nachts (22:00 - 06:00) immer aufnehmen, tagsüber nur bei Bewegung
 - **Speicherlimit:** Alte Aufnahmen nach 14 Tagen automatisch löschen
 
@@ -77,7 +77,7 @@ AgentDVR stellt die Kamera-Streams per RTSP bereit. In Home Assistant fügst du 
 
 1. **Einstellungen → Geräte & Dienste → Integration hinzufügen → Generic Camera**
 2. Stream-URL: `rtsp://UNRAID-IP:8090/live/KAMERA-ID`
-3. Fertig – die Kamera erscheint als Entity in HA
+3. Fertig. Die Kamera erscheint als Entity in HA
 
 Jetzt kannst du:
 - Das Live-Bild auf deinem Dashboard anzeigen
@@ -116,9 +116,9 @@ Nur wenn niemand zu Hause ist, bekomme ich eine Benachrichtigung mit Snapshot. W
 
 ## Warum nicht Frigate?
 
-Frigate ist die andere populäre Lösung und hat bessere KI-Erkennung (Personen, Autos, Tiere). Aber: Frigate braucht idealerweise einen Google Coral TPU für die Objekterkennung, die Konfiguration läuft komplett über YAML-Dateien, und es ist deutlich komplexer einzurichten.
+Frigate ist die andere populäre Lösung und hat bessere KI-Erkennung (Personen, Autos, Tiere). Aber: Frigate braucht idealerweise einen Google Coral TPU für die Objekterkennung, die Konfiguration läuft komplett über YAML-Dateien, und es ist komplexer einzurichten.
 
-AgentDVR ist für mich der bessere Kompromiss: Web-UI für die Konfiguration, funktioniert ohne extra Hardware, und die eingebaute Bewegungserkennung reicht für den Hausgebrauch völlig aus.
+AgentDVR ist für mich der bessere Kompromiss: Web-UI für die Konfiguration, funktioniert ohne extra Hardware, und die eingebaute Bewegungserkennung reicht für den Hausgebrauch aus.
 
 ## Fazit
 

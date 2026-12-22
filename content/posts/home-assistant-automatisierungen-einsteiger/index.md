@@ -14,9 +14,9 @@ tags:
 showTableOfContents: true
 cardImage: true
 ---
-Home Assistant ist installiert, die ersten Geräte sind eingebunden – und jetzt? Viele bleiben beim manuellen Schalten über die App hängen. Dabei sind Automatisierungen der eigentliche Grund, warum sich ein Smart Home lohnt: Das Haus denkt mit, ohne dass du ständig zum Handy greifen musst.
+Home Assistant ist installiert, die ersten Geräte sind eingebunden. Und jetzt? Viele bleiben beim manuellen Schalten über die App hängen. Dabei sind Automatisierungen der eigentliche Grund, warum sich ein Smart Home lohnt: Das Haus denkt mit, ohne dass du ständig zum Handy greifen musst.
 
-Hier sind 5 Automatisierungen, die bei mir seit Tag 1 laufen und die du in 5 Minuten nachbauen kannst. Alles über den visuellen Editor – kein YAML nötig.
+Hier sind 5 Automatisierungen, die bei mir seit Tag 1 laufen und die du in 5 Minuten nachbauen kannst. Alles über den visuellen Editor, kein YAML nötig.
 
 ## 1. Licht an bei Bewegung (und aus nach 3 Minuten)
 
@@ -36,18 +36,18 @@ Die Klassiker-Automatisierung. Ein [Bewegungssensor *](https://amzn.to/4nMnKHi) 
 
 ## 2. Heizung runter wenn das Fenster offen ist
 
-Jeder kennt es: Man lüftet und vergisst, die Heizung runterzudrehen. Mit einem [Tür-/Fenstersensor *](https://amzn.to/3Ptt6uC) für 10€ ist das Problem gelöst. Dazu brauchst du ein smartes Heizkörperthermostat – zum Beispiel das [Aqara W600 *](https://link.amazon/B0dLU4mHH).
+Jeder kennt es: Man lüftet und vergisst, die Heizung runterzudrehen. Mit einem [Tür-/Fenstersensor *](https://amzn.to/3Ptt6uC) für 10€ ist das Problem gelöst. Dazu brauchst du ein smartes Heizkörperthermostat, zum Beispiel das [Aqara W600 *](https://link.amazon/B0dLU4mHH).
 
 **So baust du es:**
 1. **Auslöser:** Fenstersensor → "offen" für 2 Minuten
 2. **Aktion:** Thermostat auf 5°C setzen (Frostschutz)
 3. **Zweite Automatisierung:** Fenstersensor → "geschlossen" → Thermostat zurück auf Wunschtemperatur
 
-Die 2 Minuten Verzögerung sind wichtig – sonst springt die Heizung bei jedem kurzen Fenster-Öffnen hin und her.
+Die 2 Minuten Verzögerung sind wichtig, sonst springt die Heizung bei jedem kurzen Fenster-Öffnen hin und her.
 
 ## 3. Benachrichtigung wenn die Waschmaschine fertig ist
 
-Kein smartes Gerät nötig – nur eine [smarte Steckdose mit Strommessung *](https://amzn.to/4utK5fm). Die Waschmaschine zieht während des Waschgangs 200-2000W. Wenn der Verbrauch unter 5W fällt, ist sie fertig.
+Du brauchst kein smartes Gerät, nur eine [smarte Steckdose mit Strommessung *](https://amzn.to/4utK5fm). Die Waschmaschine zieht während des Waschgangs 200-2000W. Wenn der Verbrauch unter 5W fällt, ist sie fertig.
 
 **So baust du es:**
 1. **Auslöser:** Stromsensor der Steckdose → unter 5W für 3 Minuten
@@ -80,7 +80,7 @@ Jeden Morgen um 6:30 (nur an Werktagen):
 2. **Bedingung:** Wochentag ist Mo-Fr
 3. **Aktionen:** Licht dimmen, Steckdose einschalten, Rollladen hoch
 
-Am Wochenende passiert nichts – da darf man ausschlafen.
+Am Wochenende passiert nichts. Da darf man ausschlafen.
 
 ## Bonus-Tipp: Der Helfer "input_boolean"
 
@@ -94,6 +94,6 @@ So kannst du z.B. die Bewegungsmelder-Automatisierung abschalten wenn Besuch da 
 
 ## Fazit
 
-Das Schöne an diesen Automatisierungen: Sie sind simpel, aber man merkt den Unterschied sofort im Alltag. Das Haus fühlt sich "intelligent" an, ohne dass man ständig am Handy hängt. Und das Beste: Alles läuft lokal auf deinem [Home Assistant Server](/posts/install-ha-vm/) – keine Cloud, keine Verzögerung.
+Die Automatisierungen sind simpel, aber du merkst den Unterschied sofort im Alltag. Das Haus fühlt sich "intelligent" an, ohne dass du ständig am Handy hängst. Alles läuft lokal auf deinem [Home Assistant Server](/posts/install-ha-vm/), ohne Cloud und ohne Verzögerung.
 
 *Für die Hardware-Grundlage (Zigbee-Sensoren, Sticks) schau dir meinen [Zigbee-Stick Vergleich](/posts/top-5-zigbee-sticks-fuer-home-assistant/) an. Welche Integration danach besser passt, erkläre ich im [Vergleich von Zigbee2MQTT und ZHA](/posts/zigbee2mqtt-vs-zha-vergleich/).*

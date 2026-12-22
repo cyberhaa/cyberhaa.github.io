@@ -25,9 +25,9 @@ faq:
   a: Ja, solange genügend RAM vorhanden ist. Plane für Immich mit Machine Learning 2–4 GB ein und für AgentDVR etwa 500 MB.
 cardImage: true
 ---
-Einer der größten Vorteile von [Unraid gegenüber einer Synology](/posts/unraid-vs-synology-warum-kein-fertiges-nas/) ist die Docker-Unterstützung. Über die Community Applications installierst du Container mit einem Klick – kein docker-compose, kein Terminal. Einfach Template auswählen, Pfade eintragen, starten.
+Einer der größten Vorteile von [Unraid gegenüber einer Synology](/posts/unraid-vs-synology-warum-kein-fertiges-nas/) ist die Docker-Unterstützung. Über die Community Applications installierst du Container mit einem Klick. Kein docker-compose, kein Terminal. Einfach Template auswählen, Pfade eintragen, starten.
 
-Hier sind die 10 Container, die auf meinem [Mini-PC](/posts/mini-pc-vs-pi-unraid-switch/) 24/7 laufen – und warum ich auf keinen davon verzichten will.
+Hier sind die 10 Container, die auf meinem [Mini-PC](/posts/mini-pc-vs-pi-unraid-switch/) 24/7 laufen, und warum ich auf keinen davon verzichten will.
 
 ## Alle Container auf einen Blick
 
@@ -48,7 +48,7 @@ Hier sind die 10 Container, die auf meinem [Mini-PC](/posts/mini-pc-vs-pi-unraid
 
 **Was es tut:** Netzwerkweiter Werbeblocker mit eigenem DNS-Resolver und Cache.
 
-Seit ich [AdGuard auf Unraid](/posts/adguard-unbound/) laufen habe, ist das Internet im ganzen Haus werbefrei – auf jedem Gerät, ohne App, ohne Browser-Extension. Der Smart-TV zeigt keine Werbung mehr, die Kids sind vor Malware-Seiten geschützt, und Unbound sorgt dafür, dass kein DNS-Anbieter mein Surfverhalten mitliest.
+Seit ich [AdGuard auf Unraid](/posts/adguard-unbound/) laufen habe, ist das Internet im ganzen Haus werbefrei: auf jedem Gerät, ohne App, ohne Browser-Extension. Der Smart-TV zeigt keine Werbung mehr, die Kids sind vor Malware-Seiten geschützt, und Unbound sorgt dafür, dass kein DNS-Anbieter mein Surfverhalten mitliest.
 
 **RAM:** ~150MB | **Unverzichtbar:** Ja
 
@@ -56,7 +56,7 @@ Seit ich [AdGuard auf Unraid](/posts/adguard-unbound/) laufen habe, ist das Inte
 
 **Was es tut:** Verbindet alle Zigbee-Geräte mit Home Assistant über MQTT.
 
-Über 40 Sensoren, Schalter und Lampen laufen darüber. Der Container ist winzig, läuft seit über einem Jahr ohne Neustart und unterstützt quasi jedes Zigbee-Gerät das es gibt. Warum ich [Z2M statt ZHA](/posts/zigbee2mqtt-vs-zha-vergleich/) nutze, habe ich separat erklärt.
+Über 40 Sensoren, Schalter und Lampen laufen darüber. Der Container ist winzig, läuft seit über einem Jahr ohne Neustart und unterstützt quasi jedes Zigbee-Gerät, das es gibt. Warum ich [Z2M statt ZHA](/posts/zigbee2mqtt-vs-zha-vergleich/) nutze, habe ich separat erklärt.
 
 **RAM:** ~80MB | **Unverzichtbar:** Ja
 
@@ -80,7 +80,7 @@ Alle Familienfotos landen automatisch auf meinem Server statt bei Google. Die Ap
 
 **Was es tut:** Lokaler Netzwerk-Videorekorder für Überwachungskameras.
 
-Meine Reolink-Kameras streamen direkt in AgentDVR. Bewegungserkennung, Zeitplan-Aufnahme, und über Home Assistant bekomme ich Push-Benachrichtigungen mit Snapshot wenn sich jemand an der Haustür bewegt. Alles ohne Cloud-Abo. Details im [Kamera-Artikel](/posts/ueberwachungskamera-lokal-home-assistant-agentdvr/).
+Meine Reolink-Kameras streamen direkt in AgentDVR. Bewegungserkennung, Zeitplan-Aufnahme, und über Home Assistant bekomme ich Push-Benachrichtigungen mit Snapshot, wenn sich jemand an der Haustür bewegt. Alles ohne Cloud-Abo. Details im [Kamera-Artikel](/posts/ueberwachungskamera-lokal-home-assistant-agentdvr/).
 
 **RAM:** ~500MB | **Unverzichtbar:** Ja
 
@@ -88,7 +88,7 @@ Meine Reolink-Kameras streamen direkt in AgentDVR. Bewegungserkennung, Zeitplan-
 
 **Was es tut:** Zentrale Verwaltung meines [UniFi-Netzwerks](/posts/unifi-netzwerk-smart-home/).
 
-Alle Access Points, Switches und Firewall-Regeln werden hierüber konfiguriert. Läuft als Docker statt auf dem Dream Router selbst – so habe ich mehr Kontrolle und kann einfacher Backups machen.
+Alle Access Points, Switches und Firewall-Regeln werden hierüber konfiguriert. Läuft als Docker statt auf dem Dream Router selbst. So habe ich mehr Kontrolle und kann einfacher Backups machen.
 
 **RAM:** ~500MB (Java...) | **Unverzichtbar:** Ja
 
@@ -104,7 +104,7 @@ Filme auf dem NAS, gestreamt auf jeden Fernseher im Haus. Plex transkodiert bei 
 
 **Was es tut:** Selbst gehosteter Passwort-Manager (Bitwarden-kompatibel).
 
-Alle Passwörter der Familie liegen auf meinem Server statt bei einem Cloud-Anbieter. Die Bitwarden-Apps funktionieren damit ganz normal – Browser-Extension, Handy-App, Auto-Fill. Und wenn Bitwarden morgen die Preise erhöht, juckt mich das nicht.
+Alle Passwörter der Familie liegen auf meinem Server statt bei einem Cloud-Anbieter. Die Bitwarden-Apps funktionieren damit ganz normal: Browser-Extension, Handy-App, Auto-Fill. Und wenn Bitwarden morgen die Preise erhöht, juckt mich das nicht.
 
 **RAM:** ~30MB | **Unverzichtbar:** Ja
 
@@ -120,7 +120,7 @@ Damit erreiche ich meine Dienste von unterwegs über HTTPS mit eigener Subdomain
 
 **Was es tut:** Aktualisiert Docker-Container automatisch.
 
-Einmal am Tag prüft Watchtower ob es neue Images gibt und aktualisiert die Container automatisch. Kein manuelles Klicken mehr. Für kritische Container (Home Assistant, Immich) habe ich das deaktiviert – da update ich lieber manuell nach einem [verschlüsselten Backup](/posts/unraid-backup-rclone-hetzner-verschluesselt/).
+Einmal am Tag prüft Watchtower, ob es neue Images gibt und aktualisiert die Container automatisch. Kein manuelles Klicken mehr. Für kritische Container (Home Assistant, Immich) habe ich das deaktiviert. Da update ich lieber manuell nach einem [verschlüsselten Backup](/posts/unraid-backup-rclone-hetzner-verschluesselt/).
 
 **RAM:** ~20MB | **Unverzichtbar:** Nein, aber spart Zeit
 
@@ -137,7 +137,7 @@ Alle 10 Container + die Home Assistant VM zusammen:
 
 ## Fazit
 
-Da ist noch massig Luft nach oben. Und genau das ist der Punkt: Mit einem [Mini-PC und Unraid](/posts/mini-pc-vs-pi-unraid-switch/) hast du einen Server, der all das gleichzeitig kann – für den Preis einer Synology, die nur Dateien speichert.
+Da ist noch massig Luft nach oben. Mit einem [Mini-PC und Unraid](/posts/mini-pc-vs-pi-unraid-switch/) hast du einen Server, der all das gleichzeitig kann – für den Preis einer Synology, die nur Dateien speichert.
 
 Welche Apps bei mir Pflicht sind und welche nicht, hängt natürlich von deinem Setup ab. Starte mit Broker und Zigbee-Bridge, nimm AdGuard fürs ganze Netz dazu und erweitere dann Schritt für Schritt – so bleibt der Server übersichtlich.
 

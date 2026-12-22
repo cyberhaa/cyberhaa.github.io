@@ -19,16 +19,16 @@ showTableOfContents: true
 
 Wer kennt es nicht: Man macht den teuren Smart-TV an und wird im Menü direkt mit Werbebannern zugekleistert. Man surft auf dem Handy und klickt versehentlich auf einen unsichtbaren Werbe-Layer. Oder noch schlimmer: Die Kinder klicken auf dubiose Links, die Malware nachladen.
 
-Früher habe ich auf jedem Gerät einzeln Adblocker installiert. Heute erledigt mein [Unraid-Server](/posts/mini-pc-vs-pi-unraid-switch/) das zentral für das *komplette* Haus – vollautomatisch für jedes WLAN-Gerät, ohne dass ich irgendwo eine App installieren muss. 
+Früher habe ich auf jedem Gerät einzeln Adblocker installiert. Heute erledigt mein [Unraid-Server](/posts/mini-pc-vs-pi-unraid-switch/) das zentral für das *komplette* Haus. Das läuft vollautomatisch für jedes WLAN-Gerät, ohne dass ich irgendwo eine App installieren muss. 
 
-Mein Geheimnis? Die Unraid-App **adguardhome-unbound-redis**.
+Dafür nutze ich die Unraid-App **adguardhome-unbound-redis**.
 
 ## Warum dieses 3-in-1 Paket?
-Viele kennen "Pi-hole" als Netzwerk-Werbeblocker. AdGuard Home ist die moderne, aufgeräumtere Alternative. In den Unraid "Community Applications" gibt es einen speziellen Docker-Container, der gleich drei geniale Tools vereint:
+Viele kennen "Pi-hole" als Netzwerk-Werbeblocker. AdGuard Home ist die moderne, aufgeräumtere Alternative. In den Unraid "Community Applications" gibt es einen speziellen Docker-Container, der gleich drei Tools vereint:
 
 1. **AdGuard Home:** Das ist die Kommandozentrale. Hier trage ich meine Blocklisten ein und sehe in schicken Graphen, welches Gerät im Haus gerade wohin telefoniert.
 2. **Unbound:** Das ist ein eigener, lokaler DNS-Resolver. Normalerweise weiß dein Internetanbieter (oder Google/Cloudflare), welche Webseiten du aufrufst. Unbound umgeht diese Mittelsmänner und fragt direkt bei den obersten Stammservern des Internets an. Maximale Privatsphäre!
-3. **Redis:** Eine In-Memory-Datenbank. Sie merkt sich (cacht) extrem schnell die IP-Adressen der aufgerufenen Webseiten. Das Ergebnis: Webseiten laden spürbar flotter.
+3. **Redis:** Eine In-Memory-Datenbank. Sie merkt sich (cacht) schnell die IP-Adressen der aufgerufenen Webseiten. Das Ergebnis: Webseiten laden spürbar flotter.
 
 ## Meine Lieblings-Features im Alltag
 
@@ -40,7 +40,7 @@ Ich habe Blocklisten für alles Mögliche abonniert:
 * **Smart Home Tracker:** Verhindert, dass billige China-Gadgets ungefragt Daten ins Internet senden.
 
 ### 2. Die eingebaute Kindersicherung (Parental Control)
-Das ist für Familien ein absoluter Gamechanger. Mit einem Klick kann ich in AdGuard bestimmte Dienste (wie TikTok, YouTube, Tinder oder Roblox) für das komplette Netzwerk oder nur für bestimmte Geräte (z.B. das Tablet der Kinder) sperren. 
+Für Familien ist das besonders praktisch. Mit einem Klick kann ich in AdGuard bestimmte Dienste (wie TikTok, YouTube, Tinder oder Roblox) für das komplette Netzwerk oder nur für bestimmte Geräte (z.B. das Tablet der Kinder) sperren. 
 Ich kann sogar die "Safe Search" (Sichere Suche) für Google und Bing netzwerkweit erzwingen, damit keine nicht-jugendfreien Inhalte in den Suchergebnissen auftauchen.
 
 ![AdGuard Home Dienste sperren – TikTok, YouTube und andere Dienste blockieren](adguard-dienste-sperren.png)

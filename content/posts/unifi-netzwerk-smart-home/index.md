@@ -23,11 +23,11 @@ Ich bin vor einer Weile auf **Ubiquiti UniFi** umgestiegen und bereue nichts. Hi
 
 ## Warum UniFi?
 
-UniFi ist kein einzelner Router – es ist ein System. Du kaufst dir die Komponenten, die du brauchst, und steuerst alles über eine zentrale Software (den UniFi Controller). Der läuft bei mir als Docker-Container auf meinem [Unraid-Server](/posts/mini-pc-vs-pi-unraid-switch/).
+UniFi ist ein System aus einzelnen Komponenten, kein einzelner Router. Du kaufst dir die Komponenten, die du brauchst, und steuerst alles über eine zentrale Software (den UniFi Controller). Der läuft bei mir als Docker-Container auf meinem [Unraid-Server](/posts/mini-pc-vs-pi-unraid-switch/).
 
-Die Killer-Features für Smart Homes:
+Die wichtigsten Features für Smart Homes:
 - **VLANs:** Du kannst dein Netzwerk in getrennte Bereiche aufteilen. IoT-Geräte kommen in ein eigenes VLAN und sehen deine PCs und NAS nicht.
-- **Mehrere SSIDs:** Ein WLAN für die Familie, eins für Gäste, eins für IoT – alles über die gleichen Access Points.
+- **Mehrere SSIDs:** Ein WLAN für die Familie, eins für Gäste, eins für IoT, alles über die gleichen Access Points.
 - **Zentrale Verwaltung:** Alle Geräte, Firewall-Regeln und Traffic-Statistiken an einem Ort.
 - **PoE:** Access Points werden über das Netzwerkkabel mit Strom versorgt. Kein extra Netzteil nötig.
 
@@ -42,7 +42,7 @@ Bei mir steht er im Flur und versorgt Erdgeschoss und Keller. Für den ersten St
 Im Obergeschoss hängt ein [UniFi U6+ *](https://amzn.to/3S3r593) an der Decke. Der versorgt Schlafzimmer, Bad und Kinderzimmer mit stabilem WiFi 6. Für den Garten (Landroid, Outdoor-Kameras) habe ich einen [U6 Mesh *](https://amzn.to/43BT1mZ) unter dem Dachüberstand montiert.
 
 ### Switch: Flex Mini wo nötig
-Am Schreibtisch und im Netzwerkschrank stecken [UniFi Flex Mini Switches *](https://amzn.to/4tUm5kn). Die sind winzig, lautlos und werden per USB-C mit Strom versorgt. Perfekt für Stellen, wo man mehrere Geräte per Kabel anbinden will.
+Am Schreibtisch und im Netzwerkschrank stecken [UniFi Flex Mini Switches *](https://amzn.to/4tUm5kn). Die sind winzig, lautlos und werden per USB-C mit Strom versorgt. Praktisch für Stellen, wo man mehrere Geräte per Kabel anbinden will.
 
 ## VLANs: IoT-Geräte einsperren
 
@@ -72,15 +72,15 @@ Die Anwesenheitserkennung nutze ich für Automatisierungen: Licht aus wenn niema
 
 ## Was kostet der Spaß?
 
-UniFi ist nicht billig – aber auch nicht so teuer wie viele denken:
+UniFi ist nicht billig, aber auch nicht so teuer wie viele denken:
 - Dream Router: ~200€
 - U6+ Access Point: ~100€
 - Flex Mini Switch: ~30€
 
-Für ein Einfamilienhaus mit gutem WLAN überall (inkl. Garten) landest du bei ca. 400-500€. Das klingt nach viel, aber eine Fritz!Box 7590 AX kostet auch schon 250€ – und kann kein VLAN.
+Für ein Einfamilienhaus mit gutem WLAN überall (inkl. Garten) landest du bei ca. 400-500€. Das klingt nach viel, aber eine Fritz!Box 7590 AX kostet auch schon 250€, kann aber kein VLAN.
 
 ## Fazit
 
 Wenn du mehr als eine Handvoll Smart-Home-Geräte hast und dir Sicherheit wichtig ist, führt an einem vernünftigen Netzwerk kein Weg vorbei. UniFi gibt dir die Kontrolle, die eine Consumer-Box einfach nicht bieten kann. Und das zentrale Management über den Controller (der bei mir auf [Unraid als Docker](/posts/mini-pc-vs-pi-unraid-switch/) läuft) macht das Ganze erstaunlich pflegeleicht.
 
-*Für werbefreies Internet im ganzen Netzwerk schau dir meinen Artikel zu [AdGuard Home auf Unraid](/posts/adguard-unbound/) an – das ergänzt sich perfekt mit den UniFi VLANs.*
+*Für werbefreies Internet im ganzen Netzwerk schau dir meinen Artikel zu [AdGuard Home auf Unraid](/posts/adguard-unbound/) an. Das ergänzt sich gut mit den UniFi VLANs.*

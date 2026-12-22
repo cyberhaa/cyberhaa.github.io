@@ -17,16 +17,16 @@ featureimagecaption: So sieht ein erfolgreicher Backup-Lauf im Unraid User Scrip
 showTableOfContents: true
 ---
 
-Ein NAS im Keller ist großartig. Aber was passiert, wenn es brennt, ein Blitz einschlägt oder ein Einbrecher den ganzen Netzwerkschrank mitnimmt? Dann sind nicht nur die Smart-Home-Configs weg, sondern auch 20 Jahre Familienfotos. Darüber will man nicht nachdenken – muss man aber.
+Ein NAS im Keller ist großartig. Aber was passiert, wenn es brennt, ein Blitz einschlägt oder ein Einbrecher den ganzen Netzwerkschrank mitnimmt? Dann sind die Smart-Home-Configs weg und auch 20 Jahre Familienfotos. Darüber will man nicht nachdenken, muss man aber.
 
 Die Lösung heißt **Off-Site-Backup**: Eine verschlüsselte Kopie aller wichtigen Daten, die physisch woanders liegt. Ich nutze dafür [rclone](https://rclone.org/) (Open Source, kostenlos) zusammen mit einer [Hetzner Storage Box](https://www.hetzner.com/storage/storage-box/). Das Ganze läuft vollautomatisch jeden Sonntag Nacht auf meinem [Unraid-Server](/posts/mini-pc-vs-pi-unraid-switch/), und ich muss mich um nichts kümmern.
 
 ## Warum Hetzner Storage Box?
 
-- **Günstig:** Ab ca. 3,50€/Monat für 1TB, Rechenzentrum in Deutschland
-- **DSGVO-konform:** Daten liegen in deutschen Rechenzentren
-- **SFTP/SSH-Zugang:** Perfekt für rclone, kein proprietäres Protokoll
-- **Snapshots:** Hetzner kann serverseitig Snapshots erstellen (zusätzliche Sicherheit)
+- Günstig: Ab ca. 3,50€/Monat für 1TB, Rechenzentrum in Deutschland
+- DSGVO-konform: Daten liegen in deutschen Rechenzentren
+- SFTP/SSH-Zugang: passt zu rclone, kein proprietäres Protokoll
+- Snapshots: Hetzner kann serverseitig Snapshots erstellen (zusätzliche Sicherheit)
 
 Alternativen wie Backblaze B2 oder Wasabi funktionieren auch mit rclone, aber für uns in Deutschland ist Hetzner preislich und rechtlich einfach die naheliegendste Wahl.
 
@@ -35,9 +35,9 @@ Alternativen wie Backblaze B2 oder Wasabi funktionieren auch mit rclone, aber f�
 Mein Setup hat zwei Schichten:
 
 1. **Transport-Verschlüsselung:** Die Verbindung zu Hetzner läuft über SFTP (SSH). Niemand kann die Daten unterwegs mitlesen.
-2. **Datei-Verschlüsselung:** rclone verschlüsselt jede Datei *bevor* sie hochgeladen wird (AES-256). Selbst Hetzner kann eure Daten nicht lesen. Auch die Dateinamen werden verschlüsselt.
+2. **Datei-Verschlüsselung:** rclone verschlüsselt jede Datei *bevor* sie hochgeladen wird (AES-256). Selbst Hetzner kann deine Daten nicht lesen. Auch die Dateinamen werden verschlüsselt.
 
-Das bedeutet: Selbst wenn jemand Zugang zu eurer Storage Box bekommt, sieht er nur unlesbaren Datenmüll. Hetzner selbst übrigens auch – die haben keine Ahnung, was da liegt. Genau so will ich das.
+Das bedeutet: Selbst wenn jemand Zugang zu deiner Storage Box bekommt, sieht er nur unlesbaren Datenmüll. Hetzner selbst übrigens auch. Die haben keine Ahnung, was da liegt. Genau so will ich das.
 
 ## Schritt 1: rclone auf Unraid installieren
 
@@ -99,7 +99,7 @@ Directory name encryption: true
 Password: (ein langes, sicheres Passwort eingeben)
 ```
 
-> ⚠️ **Dieses Passwort ist der Schlüssel zu euren Daten!** Ohne dieses Passwort sind alle Backups auf Hetzner unwiederbringlich verloren. Ich meine das ernst: Speichert es in eurem Passwort-Manager, druckt es aus und legt den Zettel irgendwo hin, wo ihr ihn im Notfall findet.
+> ⚠️ **Dieses Passwort ist der Schlüssel zu deinen Daten!** Ohne dieses Passwort sind alle Backups auf Hetzner unwiederbringlich verloren. Ich meine das ernst: Speicher es in deinem Passwort-Manager, druck es aus und leg den Zettel irgendwo hin, wo du ihn im Notfall findest.
 
 ## Schritt 4: Testen
 

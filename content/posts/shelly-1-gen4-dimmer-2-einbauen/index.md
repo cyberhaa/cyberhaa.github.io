@@ -34,7 +34,7 @@ Im [PowerNet-Artikel](/posts/busch-jaeger-powernet-knxd-home-assistant/) hatte i
 
 ## Wichtig zuerst: 230 Volt sind kein Bastelei-Spaß
 
-Die folgenden Arbeiten finden an der Netzspannung statt. Wenn du nicht sicher bist, was du tust, lass den Einbau von einer Elektrofachkraft machen. Vor jeder Arbeit gilt: **Sicherung ausschalten, Spannungsfreiheit mit einem geeigneten Messgerät prüfen** – nicht nur mit dem Phasenprüfer, und niemals unter Spannung arbeiten. Ein Foto der Verkabelung vor dem Ausbau hilft später enorm.
+Die folgenden Arbeiten finden an der Netzspannung statt. Wenn du nicht sicher bist, was du tust, lass den Einbau von einer Elektrofachkraft machen. Vor jeder Arbeit gilt: **Sicherung ausschalten, Spannungsfreiheit mit einem geeigneten Messgerät prüfen**, nicht nur mit dem Phasenprüfer. Arbeite niemals unter Spannung. Ein Foto der Verkabelung vor dem Ausbau hilft später enorm.
 
 ## Shelly 1 Gen4 oder Dimmer 2 – welcher passt?
 
@@ -88,7 +88,7 @@ Für ein Garagentor nutzt du dagegen genau den potentialfreien Kontakt: Der Shel
 
 ## Shelly Dimmer 2 anschließen
 
-Der Dimmer 2 funktioniert ähnlich, hat aber ein paar Eigenheiten. Die Lampe hängt am Dimmerausgang, der Schalter kommt an den Schaltereingang, und die Phase liegt an L. Den Neutralleiter schließt du an, wenn er vorhanden ist. Fehlt er, kann der Dimmer 2 in vielen Fällen trotzdem arbeiten – vorausgesetzt, die Last stimmt.
+Der Dimmer 2 funktioniert ähnlich, hat aber ein paar Eigenheiten. Die Lampe hängt am Dimmerausgang, der Schalter kommt an den Schaltereingang, und die Phase liegt an L. Den Neutralleiter schließt du an, wenn er vorhanden ist. Fehlt er, kann der Dimmer 2 in vielen Fällen trotzdem arbeiten, wenn die Last stimmt.
 
 Typische Probleme beim Dimmer:
 
@@ -106,16 +106,16 @@ Ist der Shelly eingebaut und mit dem WLAN verbunden, geht der Rest fast von alle
 2. **Feste IP vergeben:** Reserviere im Router eine feste IP für den Shelly, damit er in Home Assistant zuverlässig erreichbar bleibt.
 3. **Integration hinzufügen:** In Home Assistant unter **Einstellungen → Geräte & Dienste → Integration hinzufügen** nach **Shelly** suchen. Meist wird das Gerät automatisch gefunden, ansonsten gibst du die IP-Adresse ein.
 4. **Entitäten benennen:** Benenne die Entität sinnvoll (zum Beispiel `light.flur_decke`) und ordne sie einem Raum zu.
-5. **Cloud abschalten:** Für den lokalen Betrieb brauchst du keine Shelly-Cloud. Wenn du willst, sperrst du den Internetzugang des Geräts im Router oder per VLAN – wie das mit [UniFi](/posts/unifi-netzwerk-smart-home/) funktioniert, habe ich dort beschrieben.
+5. **Cloud abschalten:** Für den lokalen Betrieb brauchst du keine Shelly-Cloud. Wenn du willst, sperrst du den Internetzugang des Geräts im Router oder per VLAN. Wie das mit [UniFi](/posts/unifi-netzwerk-smart-home/) funktioniert, habe ich dort beschrieben.
 
-Der Shelly 1 Gen4 meldet sich als Switch-Entität, der Dimmer 2 als Light-Entität. Beide reagieren lokal sehr schnell, ohne dass eine Cloud dazwischenfunkt.
+Der Shelly 1 Gen4 meldet sich als Switch-Entität, der Dimmer 2 als Light-Entität. Beide reagieren lokal schnell, ohne dass eine Cloud dazwischenfunkt.
 
 ## Sinnvolle Automatisierungen
 
 Mit dem Shelly in Home Assistant kannst du die alten Schalter aufwerten, ohne sie zu ersetzen:
 
 - **Licht nach Sonnenuntergang:** Der Schalter schaltet weiter wie gewohnt, Home Assistant dimmt oder schaltet zusätzlich je nach Tageszeit.
-- **Bewegungslicht im Flur:** Kombiniere den Shelly mit einem Bewegungsmelder und einem Zeitfenster – die Grundlage findest du in meinen [Home-Assistant-Automatisierungen](/posts/home-assistant-automatisierungen-einsteiger/).
+- **Bewegungslicht im Flur:** Kombiniere den Shelly mit einem Bewegungsmelder und einem Zeitfenster. Die Grundlage findest du in meinen [Home-Assistant-Automatisierungen](/posts/home-assistant-automatisierungen-einsteiger/).
 - **Garagentor:** Der potentialfreie Kontakt des Shelly 1 Gen4 eignet sich für die Torsteuerung; in Home Assistant siehst du den Status und kannst das Tor per App öffnen.
 - **Alte PowerNet-Kreise ablösen:** Wenn ein Aktor stirbt, ersetzt du ihn Schritt für Schritt durch einen Shelly, ohne die ganze Anlage anzufassen. Mehr dazu im [PowerNet-Artikel](/posts/busch-jaeger-powernet-knxd-home-assistant/).
 
@@ -131,7 +131,7 @@ Mit dem Shelly in Home Assistant kannst du die alten Schalter aufwerten, ohne si
 
 Shelly 1 Gen4 und Dimmer 2 sind für mich die pragmatischste Art, alte Lichtschalter smart zu machen. Die Optik bleibt, die Bedienung bleibt, und Home Assistant bekommt lokale Kontrolle ohne Cloud. Der Shelly 1 Gen4 ist die sichere Wahl für Ein-/Aus-Kreise und potentialfreie Anwendungen wie das Garagentor; der Dimmer 2 lohnt sich, wenn du dimmbare Lampen hast und die Mindestlast stimmt.
 
-Die wichtigste Regel bleibt aber: Arbeiten an der Netzspannung sind nichts für schnelle Experimente. Sicherung raus, Spannung prüfen, im Zweifel Fachkraft holen – dann ist der Einbau in einer halben Stunde erledigt.
+Die wichtigste Regel bleibt aber: Arbeiten an der Netzspannung sind nichts für schnelle Experimente. Sicherung raus, Spannung prüfen, im Zweifel Fachkraft holen. Dann ist der Einbau in einer halben Stunde erledigt.
 
 *Du willst noch mehr aus deinen alten Schaltern herausholen? Im [PowerNet-Artikel](/posts/busch-jaeger-powernet-knxd-home-assistant/) zeige ich, wie ich die alte Anlage Schritt für Schritt ablöse, und in den [Home-Assistant-Automatisierungen](/posts/home-assistant-automatisierungen-einsteiger/) findest du passende Ideen für Licht und Bewegung.*
 

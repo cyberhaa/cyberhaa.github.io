@@ -15,24 +15,24 @@ tags:
 showTableOfContents: true
 cardImage: true
 ---
-Zigbee-Sensoren sind praktisch – aber manchmal will man was Spezielles, das es fertig nicht gibt. Oder man will einfach nicht 25€ für einen Temperatursensor ausgeben, wenn ein ESP32 mit Sensor-Modul für unter 10€ das Gleiche kann.
+Zigbee-Sensoren sind praktisch, aber manchmal will man was Spezielles, das es fertig nicht gibt. Oder man will einfach nicht 25€ für einen Temperatursensor ausgeben, wenn ein ESP32 mit Sensor-Modul für unter 10€ das Gleiche kann.
 
-Mit **ESPHome** baust du dir in 15 Minuten eigene Sensoren, die direkt in Home Assistant auftauchen. Kein Programmieren nötig – alles läuft über eine YAML-Config. Und das Beste: Die Dinger laufen über WLAN, du brauchst keinen Zigbee-Stick dafür.
+Mit **ESPHome** baust du dir in 15 Minuten eigene Sensoren, die direkt in Home Assistant auftauchen. Du musst nicht programmieren, alles läuft über eine YAML-Config. Die Dinger laufen über WLAN, du brauchst keinen Zigbee-Stick dafür.
 
 Hier sind 3 Projekte für den Einstieg, die ich selbst im Einsatz habe.
 
 ## Was du für alle Projekte brauchst
 
-- [ESP32-C3 Super Mini *](https://amzn.to/4fapQ1C) – winzig, günstig (~4€), WiFi eingebaut
+- [ESP32-C3 Super Mini *](https://amzn.to/4fapQ1C): winzig, günstig (~4€), WiFi eingebaut
 - USB-C Kabel zum Flashen (danach OTA über WiFi)
 - [Dupont-Kabel *](https://amzn.to/42NAQuo) zum Verbinden
 - ESPHome Add-on in Home Assistant (im Add-on Store installieren)
 
-Die Sensoren steckst du einfach mit Dupont-Kabeln auf den ESP32 – kein Löten nötig für den Anfang. Wenn es dauerhaft sein soll, kannst du später löten.
+Die Sensoren steckst du einfach mit Dupont-Kabeln auf den ESP32, löten musst du zum Start nicht. Wenn es dauerhaft sein soll, kannst du später löten.
 
 ## Projekt 1: Temperatur & Luftfeuchtigkeit (DHT22)
 
-Der Klassiker. Ein [DHT22-Sensor *](https://amzn.to/4fJlU8b) misst Temperatur und Luftfeuchtigkeit. Perfekt für Räume, den Keller oder draußen (in einem wetterfesten Gehäuse).
+Der Klassiker. Ein [DHT22-Sensor *](https://amzn.to/4fJlU8b) misst Temperatur und Luftfeuchtigkeit. Passt für Räume, den Keller oder draußen (in einem wetterfesten Gehäuse).
 
 ### Verkabelung
 
@@ -82,7 +82,7 @@ Nach dem Flashen taucht der Sensor automatisch in Home Assistant auf. Aktualisie
 
 ## Projekt 2: Lichtsensor (BH1750)
 
-Ein [BH1750 *](https://amzn.to/4tY4uIu) misst die Helligkeit in Lux. Damit kannst du Automatisierungen bauen wie "Licht einschalten wenn es draußen dunkel wird" – präziser als nur nach Sonnenuntergang zu gehen (bewölkte Tage sind auch dunkel).
+Ein [BH1750 *](https://amzn.to/4tY4uIu) misst die Helligkeit in Lux. Damit kannst du Automatisierungen bauen wie "Licht einschalten wenn es draußen dunkel wird". Das ist präziser als nur nach Sonnenuntergang zu gehen (bewölkte Tage sind auch dunkel).
 
 ### Verkabelung (I2C)
 
@@ -166,6 +166,6 @@ Für Stellen mit Steckdose in der Nähe ist ESPHome unschlagbar günstig und fle
 
 ## Fazit
 
-ESPHome ist der perfekte Einstieg in die DIY-Smart-Home-Welt. Für unter 10€ pro Sensor baust du dir genau das, was du brauchst – ohne auf einen Hersteller angewiesen zu sein. Und wenn der Sensor kaputt geht, baust du für ein paar Euro einen neuen.
+ESPHome ist ein guter Einstieg in die DIY-Smart-Home-Welt. Für unter 10€ pro Sensor baust du dir genau das, was du brauchst – ohne auf einen Hersteller angewiesen zu sein. Und wenn der Sensor kaputt geht, baust du für ein paar Euro einen neuen.
 
 *Den ESP32-C3 Super Mini kennst du vielleicht schon aus meinem [Neato-Saugroboter-Projekt](/posts/neato-botvac-d5-esp32-home-assistant/) – das gleiche Board, nur anderer Einsatzzweck.*

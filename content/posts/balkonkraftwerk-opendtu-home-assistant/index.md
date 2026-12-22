@@ -29,22 +29,22 @@ faq:
 ---
 Seit der Gesetzesänderung darf ein Balkonkraftwerk in Deutschland bis zu 800 Watt ins Hausnetz einspeisen. Einstecken, anmelden, fertig. Aber dann? Die Hoymiles-App zeigt zwar irgendwas an, aber die Daten laufen über chinesische Cloud-Server, die Aktualisierung dauert ewig, und in Home Assistant siehst du erstmal gar nichts.
 
-Bei mir hängt das [Balkonkraftwerk *](https://amzn.to/4dwTvRk) am Balkongeländer mit einem [Hoymiles Wechselrichter *](https://amzn.to/4f4mL33). Um die Live-Produktion lokal und ohne Cloud in Home Assistant zu bekommen, nutze ich **OpenDTU** – eine Open-Source-Firmware auf einem ESP32, die direkt per Funk mit dem Wechselrichter spricht. Wie viel im Dezember tatsächlich ankommt, zeigt der Artikel [Balkonkraftwerk im Winter](/posts/balkonkraftwerk-im-winter/).
+Bei mir hängt das [Balkonkraftwerk *](https://amzn.to/4dwTvRk) am Balkongeländer mit einem [Hoymiles Wechselrichter *](https://amzn.to/4f4mL33). Um die Live-Produktion lokal und ohne Cloud in Home Assistant zu bekommen, nutze ich **OpenDTU**, eine Open-Source-Firmware auf einem ESP32, die direkt per Funk mit dem Wechselrichter spricht. Wie viel im Dezember tatsächlich ankommt, zeigt der Artikel [Balkonkraftwerk im Winter](/posts/balkonkraftwerk-im-winter/).
 
 ## Was ist OpenDTU?
 
 OpenDTU ist ein Ersatz für die originale Hoymiles DTU (Data Transfer Unit). Statt die Daten in die s-Miles Cloud zu schicken, liest der ESP32 die Produktionsdaten per Funk direkt vom Wechselrichter aus und stellt sie lokal bereit – per Webinterface und per MQTT.
 
 Der Vorteil gegenüber der Hoymiles-App:
-- **Echtzeit-Daten** – Aktualisierung alle paar Sekunden statt alle 15 Minuten
-- **Keine Cloud** – Alles bleibt in deinem Netzwerk
-- **MQTT** – Perfekte Integration in Home Assistant
-- **Kostenlos** – Open Source, ESP32 kostet unter 10€
+- Die Daten aktualisieren sich alle paar Sekunden statt alle 15 Minuten
+- Alles bleibt in deinem Netzwerk, ohne Cloud
+- Die Anbindung an Home Assistant läuft über MQTT
+- Open Source und kostenlos, der ESP32 kostet unter 10€
 
 ## Hardware: Was du brauchst
 
-- [OpenDTU-Board (ESP32 + NRF24L01+) *](https://amzn.to/4f9TYu2) – es gibt fertige Boards, auf denen alles schon verlötet ist
-- [OpenDTU Fusion *](https://link.amazon/B07YXHnc1) – Board mit ESP32-S3, NRF24L01+ und CMT2300A für HM-, HMS- und HMT-Wechselrichter
+- [OpenDTU-Board (ESP32 + NRF24L01+) *](https://amzn.to/4f9TYu2), es gibt fertige Boards, auf denen alles schon verlötet ist
+- [OpenDTU Fusion *](https://link.amazon/B07YXHnc1), ein Board mit ESP32-S3, NRF24L01+ und CMT2300A für HM-, HMS- und HMT-Wechselrichter
 - Alternativ: Einen ESP32 + ein NRF24L01+ Funkmodul (für HM-Serie) oder CMT2300A (für HMS-Serie) selbst zusammenstecken
 - USB-Netzteil zur Stromversorgung
 
@@ -92,18 +92,18 @@ OpenDTU schickt jetzt alle paar Sekunden die aktuellen Werte an deinen MQTT-Brok
 
 In Home Assistant brauchst du die **MQTT-Integration** (falls noch nicht eingerichtet: Einstellungen → Geräte & Dienste → MQTT hinzufügen).
 
-OpenDTU unterstützt **MQTT Auto-Discovery** – das heißt: Sobald die MQTT-Verbindung steht, tauchen die Sensoren automatisch in Home Assistant auf. Kein manuelles YAML nötig.
+OpenDTU unterstützt **MQTT Auto-Discovery**. Sobald die MQTT-Verbindung steht, tauchen die Sensoren automatisch in Home Assistant auf. Kein manuelles YAML nötig.
 
 Du findest dann unter Geräte einen neuen Eintrag "OpenDTU" mit Sensoren wie:
-- **Aktuelle Leistung (W)** – was gerade vom Balkon kommt
-- **Tagesertrag (Wh)** – was heute schon produziert wurde
-- **Gesamtertrag (kWh)** – seit Installation
-- **Spannung und Strom** – pro Panel einzeln
-- **Wechselrichter-Temperatur**
+- Aktuelle Leistung (W): was gerade vom Balkon kommt
+- Tagesertrag (Wh): was heute schon produziert wurde
+- Gesamtertrag (kWh): seit Installation
+- Spannung und Strom: pro Panel einzeln
+- Wechselrichter-Temperatur
 
 ## Schritt 5: Energy Dashboard einrichten
 
-Jetzt kommt der schöne Teil. Geh in Home Assistant auf **Einstellungen → Dashboards → Energie**.
+Geh in Home Assistant auf **Einstellungen → Dashboards → Energie**.
 
 Unter "Solarproduktion" fügst du den Sensor für den Gesamtertrag hinzu (der Sensor, der in kWh zählt). Home Assistant rechnet daraus automatisch die tägliche, wöchentliche und monatliche Produktion. Wie du Netzbezug, Einspeisung und Kosten richtig zuordnest, zeige ich Schritt für Schritt im Artikel [Home Assistant Energiedashboard einrichten](/posts/home-assistant-energiedashboard-einrichten/).
 
@@ -131,21 +131,21 @@ automation:
           message: "Über 200W Überschuss seit 5 Minuten. Guter Zeitpunkt für die Waschmaschine."
 ```
 
-Klar, die Waschmaschine schaltet sich nicht von alleine ein – aber die Benachrichtigung aufs Handy reicht, um den Strom sinnvoll zu nutzen statt ihn für 8 Cent ins Netz zu verschenken.
+Die Waschmaschine schaltet sich zwar nicht von allein ein, aber die Benachrichtigung aufs Handy reicht, um den Strom sinnvoll zu nutzen statt ihn für 8 Cent ins Netz zu verschenken.
 
 ## Warum nicht einfach die Hoymiles-App?
 
-Kurze Antwort: Weil ich meine Daten nicht über chinesische Server schicken will, nur um zu sehen wie viel mein Balkon gerade produziert. Und weil die App-Daten nur alle 15 Minuten aktualisiert werden – OpenDTU liefert Echtzeit.
+Kurze Antwort: Weil ich meine Daten nicht über chinesische Server schicken will, nur um zu sehen wie viel mein Balkon gerade produziert. Und weil die App-Daten nur alle 15 Minuten aktualisiert werden. OpenDTU liefert Echtzeit.
 
-Außerdem: Wenn Hoymiles irgendwann den Cloud-Service einstellt (wie Neato es mit den [Saugrobotern gemacht hat](/posts/neato-botvac-d5-esp32-home-assistant/)), stehst du ohne Daten da. Mit OpenDTU bist du davon komplett unabhängig.
+Außerdem: Wenn Hoymiles irgendwann den Cloud-Service einstellt (wie Neato es mit den [Saugrobotern gemacht hat](/posts/neato-botvac-d5-esp32-home-assistant/)), stehst du ohne Daten da. Mit OpenDTU bist du davon unabhängig.
 
 ## Fazit
 
-Für unter 20 Euro (ESP32-Board) hast du dein Balkonkraftwerk komplett lokal in Home Assistant eingebunden. Echtzeit-Daten, Energy Dashboard, Automatisierungen bei Überschuss – alles ohne Cloud, alles in deiner Hand. Wie du den Überschuss anschließend sinnvoll nutzt, zeige ich dir in [Strom sparen mit Home Assistant](/posts/strom-sparen-home-assistant/).
+Für unter 20 Euro (ESP32-Board) hast du dein Balkonkraftwerk komplett lokal in Home Assistant eingebunden. Du bekommst Echtzeit-Daten, das Energy Dashboard und Automatisierungen bei Überschuss, alles ohne Cloud. Wie du den Überschuss anschließend sinnvoll nutzt, zeige ich dir in [Strom sparen mit Home Assistant](/posts/strom-sparen-home-assistant/).
 
-Das Setup läuft bei mir seit Monaten absolut stabil. Der ESP32 hängt per USB-Netzteil neben dem Wechselrichter am Balkon und funkt fröhlich vor sich hin. Einmal eingerichtet, null Wartung.
+Das Setup läuft bei mir seit Monaten stabil. Der ESP32 hängt per USB-Netzteil neben dem Wechselrichter am Balkon und funkt fröhlich vor sich hin. Einmal eingerichtet, null Wartung.
 
-*Noch keinen Smart Meter? In meinem Artikel [Stromzähler smart machen](/posts/smartmeter-hichi-in-homeassistant/) zeige ich dir, wie du den Live-Verbrauch deines Hauses in Home Assistant bekommst – die perfekte Ergänzung zum Balkonkraftwerk.*
+*Noch keinen Smart Meter? In meinem Artikel [Stromzähler smart machen](/posts/smartmeter-hichi-in-homeassistant/) zeige ich dir, wie du den Live-Verbrauch deines Hauses in Home Assistant bekommst. Das passt gut zum Balkonkraftwerk.*
 
 ## Häufige Fragen
 

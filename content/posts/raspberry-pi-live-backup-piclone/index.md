@@ -16,7 +16,7 @@ featureimagecaption: Meine beiden Raspberry Pis
 showTableOfContents: true
 ---
 
-Wer sein Smart Home auf einem [Raspberry Pi *](https://amzn.to/4kJjV44) betreibt, lebt gefährlich. SD-Karten sind nicht für 24/7-Schreibzugriffe (Log-Dateien!) gemacht. Irgendwann kommt der Tag, an dem nichts mehr geht – und meistens hat man dann kein aktuelles Backup zur Hand.
+Wer sein Smart Home auf einem [Raspberry Pi *](https://amzn.to/4kJjV44) betreibt, lebt gefährlich. SD-Karten sind nicht für 24/7-Schreibzugriffe (Log-Dateien!) gemacht. Irgendwann kommt der Tag, an dem nichts mehr geht, und meistens hat man dann kein aktuelles Backup zur Hand.
 
 Das Problem: Die meisten Tools verlangen, dass du den Pi ausschaltest und die Karte am PC klonst. Nervig, zeitaufwendig und das Smart Home ist währenddessen offline.
 
@@ -25,9 +25,9 @@ Hier kommt **piclone_cmd** ins Spiel.
 ## Warum piclone_cmd?
 Das Tool ist die Kommandozeilen-Version des bekannten "SD Card Copier". Der Clou: Es erstellt einen **Live-Dump** auf eine zweite, per USB angeschlossene SD-Karte oder SSD, während dein System (z. B. Home Assistant) einfach weiterläuft.
 
-* **Hot-Backup:** Kein Herunterfahren nötig.
-* **Resize-Support:** Die Ziel-Karte kann größer oder kleiner als die Quelle sein.
-* **Headless:** Funktioniert perfekt über SSH.
+* Du musst den Pi nicht herunterfahren.
+* Die Ziel-Karte kann größer oder kleiner als die Quelle sein.
+* Es funktioniert headless über SSH.
 
 ## Vorbereitung: Die Hardware
 Damit das Backup sauber durchläuft, empfehle ich einen ordentlichen USB-Kartenleser. Billig-Adapter sorgen oft für Abbruchfehler mitten im Klonvorgang.
@@ -69,6 +69,6 @@ sudo ./piclone_cmd /dev/sda
 Das Tool erledigt nun den Rest: Es legt die Partitionen auf dem Ziel an, formatiert sie passend und schaufelt die Daten rüber. Je nachdem, wie voll deine SD-Karte ist, dauert das etwa 10 bis 30 Minuten.
 
 ## Fazit
-`piclone_cmd` ist ein Pflicht-Tool auf jedem Pi. Es ist simpel, braucht keine grafische Oberfläche und rettet dir im Ernstfall den Hintern. Einmal eingerichtet, hast du immer eine physische Kopie deiner SD-Karte parat, die du im Notfall nur umstecken musst.
+`piclone_cmd` gehört für mich auf jeden Pi. Es ist simpel, braucht keine grafische Oberfläche und rettet dir im Ernstfall den Hintern. Einmal eingerichtet, hast du immer eine physische Kopie deiner SD-Karte parat, die du im Notfall nur umstecken musst.
 
-*Wenn dir die Grenzen des Pi irgendwann zu eng werden: Ich habe mein Smart Home auf einen [Mini-PC mit Unraid umgezogen](/posts/mini-pc-vs-pi-unraid-switch/) – und bereue nichts.*
+*Wenn dir die Grenzen des Pi irgendwann zu eng werden: Ich habe mein Smart Home auf einen [Mini-PC mit Unraid umgezogen](/posts/mini-pc-vs-pi-unraid-switch/), und ich bereue nichts.*

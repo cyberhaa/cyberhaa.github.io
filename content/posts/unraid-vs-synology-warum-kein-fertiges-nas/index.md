@@ -14,18 +14,18 @@ tags:
 showTableOfContents: true
 cardImage: true
 ---
-Wenn man "NAS kaufen" googelt, landet man unweigerlich bei Synology. Die DiskStations sind überall empfohlen, sehen schick aus und versprechen einfache Einrichtung. Ich hab trotzdem keins gekauft – und stattdessen Unraid auf einen [Mini-PC](/posts/mini-pc-vs-pi-unraid-switch/) gepackt. Hier ist warum.
+Wenn man "NAS kaufen" googelt, landet man unweigerlich bei Synology. Die DiskStations sind überall empfohlen, sehen schick aus und versprechen einfache Einrichtung. Ich hab trotzdem keins gekauft und stattdessen Unraid auf einen [Mini-PC](/posts/mini-pc-vs-pi-unraid-switch/) gepackt.
 
 ## Was Synology gut kann
 
 Erstmal fair bleiben: Synology hat seine Berechtigung.
 
-- **Plug and Play:** Auspacken, Festplatten rein, einschalten, fertig. Die DSM-Oberfläche ist wirklich gut gemacht.
-- **Stabil:** Das Ding läuft einfach. Jahrelang. Ohne dass man was anfassen muss.
-- **Apps:** Synology Photos, Drive, Surveillance Station – alles vorinstallierbar mit einem Klick.
-- **Support:** Wenn was kaputt ist, gibt es einen Hersteller den man anrufen kann.
+- Plug and Play: Auspacken, Festplatten rein, einschalten, fertig. Die DSM-Oberfläche ist gut gemacht.
+- Stabil: Das Ding läuft einfach. Jahrelang. Ohne dass man was anfassen muss.
+- Apps: Synology Photos, Drive, Surveillance Station – alles vorinstallierbar mit einem Klick.
+- Support: Wenn was kaputt ist, gibt es einen Hersteller, den man anrufen kann.
 
-Für jemanden der einfach nur Dateien im Netzwerk speichern will und sich nicht mit Linux beschäftigen möchte, ist Synology völlig okay.
+Für jemanden, der einfach nur Dateien im Netzwerk speichern will und sich nicht mit Linux beschäftigen möchte, ist Synology okay.
 
 ## Warum ich trotzdem Unraid nehme
 
@@ -39,7 +39,7 @@ Mein [Mini-PC *](https://amzn.to/3ZKYmH2) hat für ähnliches Geld einen Ryzen 7
 
 Synology nutzt klassisches RAID. Das heißt: Alle Festplatten sollten gleich groß sein. Wenn du mit 2x 4TB anfängst und später auf 8TB erweitern willst, musst du beide Platten tauschen.
 
-Unraid ist da komplett anders: Du kannst Festplatten beliebiger Größe mischen. Eine 2TB, eine 4TB und eine 8TB? Kein Problem. Einfach reinstecken und der Pool wird größer. Genau das brauche ich – ich kaufe [Festplatten *](https://amzn.to/3PL4CNh) wenn sie im Angebot sind, egal welche Größe.
+Unraid ist da komplett anders: Du kannst Festplatten beliebiger Größe mischen. Eine 2TB, eine 4TB und eine 8TB? Kein Problem. Einfach reinstecken und der Pool wird größer. Genau das brauche ich: Ich kaufe [Festplatten *](https://amzn.to/3PL4CNh), wenn sie im Angebot sind, egal welche Größe.
 
 ### 3. VMs und Docker ohne Limits
 
@@ -63,7 +63,7 @@ Unraid ist zwar auch nicht Open Source (Lizenz ~60-130€ einmalig), aber deine 
 
 ### 5. Community Applications
 
-Der Unraid "App Store" hat hunderte vorkonfigurierte Docker-Container. Ein Klick und der Container läuft – mit Web-UI für die Konfiguration. Das ist genauso einfach wie Synology Package Center, nur mit deutlich mehr Auswahl.
+Der Unraid "App Store" hat hunderte vorkonfigurierte Docker-Container. Ein Klick und der Container läuft, mit Web-UI für die Konfiguration. Das ist genauso einfach wie Synology Package Center, nur mit mehr Auswahl.
 
 ## Der ehrliche Vergleich
 
@@ -82,7 +82,7 @@ Der Unraid "App Store" hat hunderte vorkonfigurierte Docker-Container. Ein Klick
 
 ## Wann Synology trotzdem Sinn macht
 
-Ich will hier nicht dogmatisch sein. Synology ist die richtige Wahl wenn:
+Ich will hier nicht dogmatisch sein. Synology ist die richtige Wahl, wenn:
 - Du dich null mit Linux/Docker beschäftigen willst
 - Du nur Dateien speichern und teilen willst (kein Smart Home)
 - Du Wert auf Hersteller-Support legst
@@ -90,8 +90,8 @@ Ich will hier nicht dogmatisch sein. Synology ist die richtige Wahl wenn:
 
 ## Fazit
 
-Für ein reines NAS ist Synology top. Aber sobald du einen Smart-Home-Server, Foto-Verwaltung, Werbeblocker und Media-Server auf der gleichen Kiste laufen lassen willst, ist ein Mini-PC mit Unraid die deutlich bessere Wahl. Mehr Leistung, mehr Flexibilität, gleicher Preis. Welche Foto-Lösung sich lohnt, vergleiche ich im [Immich-Nextcloud-PhotoPrism-Vergleich](/posts/immich-vs-nextcloud-vs-photoprism/).
+Für ein reines NAS ist Synology top. Aber sobald du einen Smart-Home-Server, Foto-Verwaltung, Werbeblocker und Media-Server auf der gleichen Kiste laufen lassen willst, ist ein Mini-PC mit Unraid die bessere Wahl. Mehr Leistung, mehr Flexibilität, gleicher Preis. Welche Foto-Lösung sich lohnt, vergleiche ich im [Immich-Nextcloud-PhotoPrism-Vergleich](/posts/immich-vs-nextcloud-vs-photoprism/).
 
-Und ehrlich: Die Einrichtung von Unraid ist auch kein Hexenwerk. Wenn du Home Assistant zum Laufen gebracht hast, schaffst du auch Unraid.
+Die Einrichtung von Unraid ist auch kein Hexenwerk. Wenn du Home Assistant zum Laufen gebracht hast, schaffst du auch Unraid.
 
 *Wie ich meinen Mini-PC als Unraid-Server eingerichtet habe, steht in meinem [Hardware-Artikel](/posts/mini-pc-vs-pi-unraid-switch/). Und welches Betriebssystem am besten passt, vergleiche ich in [Proxmox vs. TrueNAS vs. Unraid](/posts/proxmox-vs-unraid-smart-home-server/).*

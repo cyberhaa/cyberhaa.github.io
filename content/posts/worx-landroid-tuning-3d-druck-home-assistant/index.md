@@ -29,7 +29,7 @@ Die Lösung sind 3D-gedruckte Traktor-Räder mit aggressivem Profil. Ich nutze d
 
 ### Was du brauchst
 - 3D-Drucker (ich nutze meinen [Elegoo Neptune 4](/posts/neptune-4-usb-kamera/))
-- [PETG Filament *](https://amzn.to/4u8wQQx) – PLA ist zu spröde für den Außeneinsatz!
+- [PETG Filament *](https://amzn.to/4u8wQQx): PLA ist zu spröde für den Außeneinsatz!
 - Die STL-Dateien vom Printables-Link oben
 
 ### Druckeinstellungen
@@ -47,7 +47,7 @@ Die neuen Hinterräder haben einen größeren Durchmesser (220mm statt original)
 
 ## Mod 2: 6-Klingen-Messerscheibe
 
-Der Landroid kommt ab Werk mit einer Scheibe, an der drei kleine Klingen hängen. Das funktioniert so lala, aber gerade im Frühling, wenn das Gras explodiert, sieht man deutlich die Schnittspuren. Die Lösung ist simpel: mehr Klingen.
+Der Landroid kommt ab Werk mit einer Scheibe, an der drei kleine Klingen hängen. Das funktioniert so lala, aber gerade im Frühling, wenn das Gras explodiert, sieht man die Schnittspuren. Die Lösung ist simpel: mehr Klingen.
 
 Auf Printables gibt es eine kostenlose 6-Klingen-Scheibe: [Modell #203620 von Crazy3D](https://www.printables.com/model/203620). Die kommt sogar mit einem Adapter, damit sie auf die Original-Aufnahme passt.
 
@@ -59,11 +59,11 @@ Auf Printables gibt es eine kostenlose 6-Klingen-Scheibe: [Modell #203620 von Cr
 ### Druckeinstellungen
 - **Material:** PETG
 - **Layer:** 0.2mm
-- **Infill:** 100% – die Scheibe muss die Vibrationen und Fliehkräfte aushalten!
+- **Infill:** 100%, die Scheibe muss die Vibrationen und Fliehkräfte aushalten!
 
 Die Gewindeeinsätze werden mit einem Lötkolben in die vorgesehenen Löcher eingeschmolzen. Klingen drauf, festschrauben, Scheibe auf den Landroid – fertig.
 
-**Das Ergebnis:** Der Rasen sieht deutlich gleichmäßiger aus. Durch die doppelte Klingenanzahl wird jeder Grashalm öfter erwischt, auch wenn der Mäher etwas schneller fährt.
+**Das Ergebnis:** Der Rasen sieht gleichmäßiger aus. Durch die doppelte Klingenanzahl wird jeder Grashalm öfter erwischt, auch wenn der Mäher etwas schneller fährt.
 
 ## Mod 3: Smarte Mäh-Automatisierung mit Home Assistant
 
@@ -75,7 +75,7 @@ Der Landroid hat zwar eine eigene App mit Zeitplan, aber die ist ziemlich dumm. 
 1. Home Assistant läuft (z.B. als [VM auf Unraid](/posts/install-ha-vm/))
 2. HACS installiert
 3. In HACS nach "Landroid Cloud" suchen und installieren
-4. Mit deinem Worx-Konto anmelden – der Mäher taucht als `lawn_mower`-Entity auf
+4. Mit deinem Worx-Konto anmelden, der Mäher taucht als `lawn_mower`-Entity auf
 
 ### Meine Automatisierung: Smart Mähen
 
@@ -110,7 +110,7 @@ automation:
 
 ## Was ist mit dem ACS Ultraschall-Sensor?
 
-Ich habe den [ACS-Sensor (WA0860) *](https://amzn.to/4dXeM6L) nachgerüstet. Ehrliche Meinung: Naja. Er erkennt Bäume, Mauern und Gartenbänke ganz okay. Aber dünne Hindernisse wie Blumentöpfe, Spielzeug oder den Gartenschlauch, den jemand liegen gelassen hat? Übersieht er fröhlich. Das ist leider eine Hardware-Limitation des Ultraschalls – da wird auch kein Firmware-Update was dran ändern.
+Ich habe den [ACS-Sensor (WA0860) *](https://amzn.to/4dXeM6L) nachgerüstet. Ehrliche Meinung: Naja. Er erkennt Bäume, Mauern und Gartenbänke ganz okay. Aber dünne Hindernisse wie Blumentöpfe, Spielzeug oder den Gartenschlauch, den jemand liegen gelassen hat? Übersieht er fröhlich. Das ist leider eine Hardware-Limitation des Ultraschalls. Da wird auch kein Firmware-Update was dran ändern.
 
 Mein Tipp: Spar dir den Frust und investier lieber in ordentliche Rasenkanten aus Metall oder Stein (ca. 10cm hoch) um Beete und empfindliche Bereiche. Das ist zuverlässiger als jeder Sensor und kostet weniger Nerven.
 
@@ -121,6 +121,6 @@ Die drei Mods zusammen haben meinen Landroid ehrlich gesagt erst richtig brauchb
 - **6-Klingen-Scheibe:** Saubereres Schnittbild, keine Streifen mehr
 - **Home Assistant:** Der Mäher fährt nur noch, wenn es auch Sinn macht
 
-Und das Beste: Die 3D-Druck-Mods kosten nur ein paar Euro Filament. Wer keinen eigenen Drucker hat – fragt mal im lokalen Maker-Space oder bei Nachbarn mit Drucker.
+Die 3D-Druck-Mods kosten nur ein paar Euro Filament. Wer keinen eigenen Drucker hat, frag mal im lokalen Maker-Space oder bei Nachbarn mit Drucker.
 
 *Du hast noch keinen 3D-Drucker? In meinem Artikel zur [USB-Kamera am Neptune 4](/posts/neptune-4-usb-kamera/) zeige ich dir, wie du deinen Drucker smart überwachst.*

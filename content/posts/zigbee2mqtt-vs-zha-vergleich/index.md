@@ -15,42 +15,42 @@ tags:
 showTableOfContents: true
 cardImage: true
 ---
-Wer Zigbee-Geräte in Home Assistant einbinden will, steht vor einer grundlegenden Entscheidung: **Zigbee2MQTT (Z2M)** oder **ZHA (Zigbee Home Automation)**? Beide machen im Grunde das Gleiche – Zigbee-Geräte mit Home Assistant verbinden. Aber der Weg dahin und die Möglichkeiten unterscheiden sich deutlich.
+Wer Zigbee-Geräte in Home Assistant einbinden will, steht vor einer grundlegenden Entscheidung: **Zigbee2MQTT (Z2M)** oder **ZHA (Zigbee Home Automation)**? Beide verbinden Zigbee-Geräte mit Home Assistant. Der Weg dahin und die Möglichkeiten unterscheiden sich aber.
 
-Ich habe mit ZHA angefangen, bin nach ein paar Monaten zu Zigbee2MQTT gewechselt und bin seitdem dabei geblieben. Hier ist mein ehrlicher Vergleich.
+Ich habe mit ZHA angefangen, bin nach ein paar Monaten zu Zigbee2MQTT gewechselt und bin seitdem dabei geblieben. Hier ist mein Vergleich.
 
 ## ZHA: Die eingebaute Lösung
 
 ZHA ist direkt in Home Assistant integriert. Kein extra Container, kein MQTT-Broker, keine zusätzliche Software. Stick rein, Integration hinzufügen, Geräte pairen.
 
 **Vorteile:**
-- **Zero Setup:** Stick einstecken → Integration hinzufügen → fertig
-- **Kein MQTT nötig:** Alles läuft intern in Home Assistant
-- **Offiziell unterstützt:** Wird vom HA-Team gepflegt
-- **SkyConnect Plug-and-Play:** Der offizielle HA-Stick funktioniert sofort mit ZHA
+- Zero Setup: Stick einstecken → Integration hinzufügen → fertig
+- Kein MQTT nötig: Alles läuft intern in Home Assistant
+- Offiziell unterstützt: Wird vom HA-Team gepflegt
+- SkyConnect Plug-and-Play: Der offizielle HA-Stick funktioniert sofort mit ZHA
 
 **Nachteile:**
-- **Geräte-Support:** Weniger Geräte unterstützt als Z2M, besonders exotische China-Sensoren
-- **Updates:** Neue Geräte-Definitionen kommen erst mit HA-Updates (alle 4 Wochen)
-- **Weniger Konfiguration:** Manche Geräte-Optionen sind nicht zugänglich
-- **Debugging:** Wenn was nicht funktioniert, ist die Fehlersuche schwieriger
+- Geräte-Support: Weniger Geräte unterstützt als Z2M, besonders exotische China-Sensoren
+- Updates: Neue Geräte-Definitionen kommen erst mit HA-Updates (alle 4 Wochen)
+- Weniger Konfiguration: Manche Geräte-Optionen sind nicht zugänglich
+- Debugging: Wenn was nicht funktioniert, ist die Fehlersuche schwieriger
 
 ## Zigbee2MQTT: Die Power-Lösung
 
-Zigbee2MQTT läuft als separater Dienst (Docker-Container oder HA Add-on) und kommuniziert über MQTT mit Home Assistant. Das klingt komplizierter – ist es auch. Aber dafür bekommst du mehr Kontrolle.
+Zigbee2MQTT läuft als separater Dienst (Docker-Container oder HA Add-on) und kommuniziert über MQTT mit Home Assistant. Das klingt komplizierter, und das ist es auch. Aber dafür bekommst du mehr Kontrolle.
 
 **Vorteile:**
-- **Geräte-Support:** Über 4000 Geräte unterstützt. Wenn es Zigbee spricht, läuft es mit Z2M.
-- **Schnelle Updates:** Neue Geräte werden oft innerhalb von Tagen hinzugefügt (Community-driven)
-- **Eigenes Web-UI:** Dashboard mit Netzwerk-Karte, Geräte-Info, OTA-Updates
-- **Unabhängig von HA:** Läuft weiter auch wenn Home Assistant neustartet
-- **MQTT:** Andere Systeme können die gleichen Geräte nutzen (Node-RED, Grafana etc.)
-- **Geräte-Optionen:** Voller Zugriff auf alle Zigbee-Cluster und Attribute
+- Geräte-Support: Über 4000 Geräte unterstützt. Wenn es Zigbee spricht, läuft es mit Z2M.
+- Schnelle Updates: Neue Geräte werden oft innerhalb von Tagen hinzugefügt (Community-driven)
+- Eigenes Web-UI: Dashboard mit Netzwerk-Karte, Geräte-Info, OTA-Updates
+- Unabhängig von HA: Läuft weiter auch wenn Home Assistant neustartet
+- MQTT: Andere Systeme können die gleichen Geräte nutzen (Node-RED, Grafana etc.)
+- Geräte-Optionen: Voller Zugriff auf alle Zigbee-Cluster und Attribute
 
 **Nachteile:**
-- **Mehr Setup:** MQTT-Broker + Z2M Container + Konfiguration
-- **Extra Ressourcen:** Ein zusätzlicher Container der RAM und CPU braucht
-- **Lernkurve:** MQTT-Konzept muss man erstmal verstehen
+- Mehr Setup: MQTT-Broker + Z2M Container + Konfiguration
+- Extra Ressourcen: Ein zusätzlicher Container der RAM und CPU braucht
+- Lernkurve: MQTT-Konzept muss man erstmal verstehen
 
 ## Der direkte Vergleich
 
@@ -86,13 +86,13 @@ Zigbee2MQTT läuft als separater Dienst (Docker-Container oder HA Add-on) und ko
 
 Ja, aber es ist nervig. Beim Wechsel von ZHA zu Z2M (oder umgekehrt) musst du alle Geräte neu pairen. Das heißt: Jedes Gerät in den Pairing-Modus bringen und neu verbinden. Bei 5 Geräten kein Problem, bei 50 ein ganzer Nachmittag.
 
-Deshalb mein Rat: Entscheide dich am Anfang und bleib dabei. Wenn du unsicher bist und einen Sonoff-Stick hast: Nimm Z2M. Der Mehraufwand bei der Einrichtung ist 15 Minuten – dafür hast du langfristig weniger Probleme mit nicht-unterstützten Geräten.
+Deshalb mein Rat: Entscheide dich am Anfang und bleib dabei. Wenn du unsicher bist und einen Sonoff-Stick hast: Nimm Z2M. Der Mehraufwand bei der Einrichtung ist 15 Minuten. Dafür hast du langfristig weniger Probleme mit nicht-unterstützten Geräten.
 
 ## Mein Setup
 
 Ich nutze Zigbee2MQTT als Docker-Container auf [Unraid](/posts/mini-pc-vs-pi-unraid-switch/), mit Mosquitto als MQTT-Broker. Der [Sonoff ZBDongle-P *](https://amzn.to/40opU4Z) ist per [USB Passthrough](/posts/install-ha-vm/) an die Home Assistant VM durchgereicht.
 
-Das Netzwerk läuft seit über einem Jahr ohne einen einzigen Ausfall. Über 40 Geräte, null Probleme. Das war mit dem ConBee II und ZHA damals anders – da gab es regelmäßig Verbindungsabbrüche.
+Das Netzwerk läuft seit über einem Jahr ohne einen einzigen Ausfall. Über 40 Geräte, null Probleme. Das war mit dem ConBee II und ZHA damals anders. Da gab es regelmäßig Verbindungsabbrüche.
 
 ## Fazit
 

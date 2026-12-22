@@ -27,6 +27,8 @@ smartTOCHideUnfocusedChildren = false
 fingerprintAlgorithm = "sha512"
 
 [seo]
+  # Brand suffix costs ~21 of ~60 title characters; the site name comes from the WebSite schema
+  disableTitleSuffix = true
   # Meta-Description: erst description, dann summary, dann Site-Beschreibung
   metaDescriptionOrder = ["description", "summary", "site"]
 
@@ -84,10 +86,6 @@ fingerprintAlgorithm = "sha512"
   cardViewScreenWidth = false
   constrainItemsWidth = false
   featureImageHover = false
-
-[sitemap]
-  # Dünne Tag-/Kategorie-Seiten nicht in die Sitemap aufnehmen
-  excludedKinds = ["taxonomy", "term"]
 
 [taxonomy]
   showTermCount = true

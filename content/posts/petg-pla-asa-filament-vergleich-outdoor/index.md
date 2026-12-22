@@ -15,7 +15,7 @@ alt: Verschiedene 3D-Druck Filamente (PLA, PETG, ASA) im Vergleich
 featureimagecaption: 'Die Qual der Wahl: Welches Filament für welchen Zweck?'
 showTableOfContents: true
 ---
-Wer seinen 3D-Drucker nicht nur für Deko-Figuren nutzt, steht irgendwann vor der Frage: Welches Filament hält draußen? Meine [Landroid Traktor-Räder](/posts/worx-landroid-tuning-3d-druck-home-assistant/) stehen das ganze Jahr im Garten – Sonne, Regen, Frost. Da kann man nicht einfach PLA nehmen und hoffen.
+Wer seinen 3D-Drucker nicht nur für Deko-Figuren nutzt, steht irgendwann vor der Frage: Welches Filament hält draußen? Meine [Landroid Traktor-Räder](/posts/worx-landroid-tuning-3d-druck-home-assistant/) stehen das ganze Jahr im Garten: Sonne, Regen, Frost. Da kann man nicht einfach PLA nehmen und hoffen.
 
 Hier ist mein ehrlicher Vergleich nach über einem Jahr Praxiserfahrung mit allen drei Materialien im Außeneinsatz.
 
@@ -24,18 +24,18 @@ Hier ist mein ehrlicher Vergleich nach über einem Jahr Praxiserfahrung mit alle
 [PLA *](https://amzn.to/4e5fuim) ist das Material, mit dem jeder anfängt. Druckt sich butterweich, riecht kaum, braucht kein beheiztes Bett und verzieht sich nicht.
 
 **Draußen taugt es trotzdem nichts:**
-- Ab ~55°C wird es weich – ein schwarzes Teil in der Sonne erreicht das locker
-- UV-Strahlung macht es spröde – nach ein paar Monaten bricht es bei Belastung
+- Ab ~55°C wird es weich: ein schwarzes Teil in der Sonne erreicht das locker
+- UV-Strahlung macht es spröde: nach ein paar Monaten bricht es bei Belastung
 - Feuchtigkeit zieht ein und schwächt die Schichtverbindung
 
-**Wann PLA okay ist:** Teile die im Schatten hängen und keine mechanische Belastung haben. Briefkasten-Schilder, Kabelclips unter dem Dachüberstand. Sonst: Finger weg für Outdoor.
+**Wann PLA okay ist:** Teile, die im Schatten hängen und keine mechanische Belastung haben. Briefkasten-Schilder, Kabelclips unter dem Dachüberstand. Sonst: Finger weg für Outdoor.
 
 ## PETG: Mein Standard für draußen
 
 [PETG *](https://amzn.to/4dH0CW8) ist mein Go-to für alles, was nach draußen muss. Es ist der beste Kompromiss aus Druckbarkeit und Haltbarkeit.
 
 **Warum PETG für Outdoor funktioniert:**
-- Hitzebeständig bis ~80°C – überlebt jeden deutschen Sommer
+- Hitzebeständig bis ~80°C, überlebt jeden deutschen Sommer
 - UV-beständiger als PLA (nicht perfekt, aber deutlich besser)
 - Flexibler als PLA – bricht nicht so schnell bei Schlägen
 - Chemisch resistent gegen die meisten Reinigungsmittel
@@ -43,8 +43,8 @@ Hier ist mein ehrlicher Vergleich nach über einem Jahr Praxiserfahrung mit alle
 **Meine Erfahrung:** Die Landroid-Räder aus schwarzem PETG laufen seit über einem Jahr im Garten. Kein Verziehen, kein Bruch, keine sichtbare Degradation. Auch meine Gartenhalterungen für Sensoren und Kabel sind alle aus PETG.
 
 **Nachteile:**
-- Stringing beim Drucken (die nervigen Fäden) – mit guten Retraction-Settings beherrschbar
-- Nicht so knackig-hart wie PLA – Gewinde und Snap-Fits sind etwas weicher
+- Stringing beim Drucken (die nervigen Fäden), mit guten Retraction-Settings beherrschbar
+- Nicht so knackig-hart wie PLA: Gewinde und Snap-Fits sind etwas weicher
 - Braucht beheiztes Bett (~70-80°C)
 
 **Druckeinstellungen für meinen Neptune 4:**
@@ -60,16 +60,16 @@ Hier ist mein ehrlicher Vergleich nach über einem Jahr Praxiserfahrung mit alle
 **Warum ASA der König für Outdoor ist:**
 - Beste UV-Beständigkeit aller gängigen Filamente
 - Hitzebeständig bis ~100°C
-- Extrem schlagfest und zäh
+- Schlagfest und zäh
 - Behält seine Farbe über Jahre
 
 **Warum ich es trotzdem selten nutze:**
-- Stinkt beim Drucken (Styrol-Dämpfe) – Drucker muss in einem belüfteten Raum stehen oder ein Gehäuse mit Abluft haben
-- Verzieht sich stark (Warping) – braucht ein Gehäuse (Enclosure) um den Drucker
-- Haftet schlecht auf dem Bett – Klebestift oder spezielles Spray nötig
+- Stinkt beim Drucken (Styrol-Dämpfe): Der Drucker muss in einem belüfteten Raum stehen oder ein Gehäuse mit Abluft haben
+- Verzieht sich stark (Warping), braucht ein Gehäuse (Enclosure) um den Drucker
+- Haftet schlecht auf dem Bett: Klebestift oder spezielles Spray nötig
 - Teurer als PETG
 
-**Wann ASA sich lohnt:** Teile die jahrelang in der prallen Sonne stehen und mechanisch belastet werden. Halterungen für Überwachungskameras, Wetterstationen, Outdoor-Gehäuse für Elektronik.
+**Wann ASA sich lohnt:** Teile, die jahrelang in der prallen Sonne stehen und mechanisch belastet werden. Halterungen für Überwachungskameras, Wetterstationen, Outdoor-Gehäuse für Elektronik.
 
 ## Meine Empfehlung
 
@@ -82,7 +82,7 @@ Hier ist mein ehrlicher Vergleich nach über einem Jahr Praxiserfahrung mit alle
 
 ## Fazit
 
-Für 90 % aller Outdoor-Projekte ist **PETG die richtige Wahl**. ASA lohnt sich nur, wenn du weißt dass das Teil jahrelang in der prallen Mittagssonne hängt und dabei Belastung aushalten muss. Und PLA hat draußen einfach nichts verloren – egal was manche YouTube-Videos behaupten. Ein Praxisbeispiel für gedruckte Ersatzteile ist der [Siemens-EQ6-Artikel](/posts/siemens-eq6-3d-druck-ersatzteile/).
+Für 90 % aller Outdoor-Projekte ist **PETG die richtige Wahl**. ASA lohnt sich nur, wenn du weißt, dass das Teil jahrelang in der prallen Mittagssonne hängt und dabei Belastung aushalten muss. Und PLA hat draußen einfach nichts verloren, egal was manche YouTube-Videos behaupten. Ein Praxisbeispiel für gedruckte Ersatzteile ist der [Siemens-EQ6-Artikel](/posts/siemens-eq6-3d-druck-ersatzteile/).
 
 *Wenn du wissen willst, was man mit PETG alles drucken kann: Meine [Landroid Traktor-Räder](/posts/worx-landroid-tuning-3d-druck-home-assistant/) laufen seit über einem Jahr problemlos im Garten.*
 

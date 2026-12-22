@@ -26,9 +26,9 @@ faq:
   a: Ja, Home Assistant verwaltet auch mehrere Koordinatoren. Achte darauf, dass die Netze unterschiedliche Zigbee-Kanäle nutzen, damit sie sich nicht gegenseitig stören.
 cardImage: true
 ---
-Wer sein Smart Home ernst nimmt, wirft die ganzen proprietären Hubs von Philips Hue, IKEA oder Aqara früher oder später genervt raus. Das Ziel ist klar: **Ein einziger Zigbee-Stick am Home-Assistant-Server**, der alle Geräte zentral und lokal steuert. Das spart nicht nur Strom und Steckdosen, sondern reduziert auch die Verzögerung beim Schalten extrem.
+Wer sein Smart Home ernst nimmt, wirft die ganzen proprietären Hubs von Philips Hue, IKEA oder Aqara früher oder später genervt raus. Das Ziel ist klar: **Ein einziger Zigbee-Stick am Home-Assistant-Server**, der alle Geräte zentral und lokal steuert. Das spart Strom und Steckdosen und reduziert die Verzögerung beim Schalten.
 
-Aber welchen Stick soll man nehmen? Diese Frage hat mich am Anfang auch beschäftigt – und mich erstmal Geld und Nerven gekostet. Hier sind meine Erfahrungen mit den gängigsten Zigbee-Koordinatoren.
+Aber welchen Stick soll man nehmen? Diese Frage hat mich am Anfang auch beschäftigt und mich erstmal Geld und Nerven gekostet. Hier sind meine Erfahrungen mit den gängigsten Zigbee-Koordinatoren.
 
 ## Die Kandidaten im Überblick
 
@@ -42,13 +42,13 @@ Aber welchen Stick soll man nehmen? Diese Frage hat mich am Anfang auch beschäf
 ## Mein holpriger Start: Der Phoscon ConBee II
 Ich hatte anfangs den [ConBee II *](https://amzn.to/3OmtdHn) von Dresden Elektronik im Einsatz. Das ist eigentlich ein echter Klassiker und läuft mit der hauseigenen "deCONZ"-Software auch ziemlich einsteigerfreundlich. 
 
-Mein Problem fing aber an, als ich tiefer in die Materie einsteigen und zu **Zigbee2MQTT (Z2M)** wechseln wollte. Z2M ist für mich die absolute Pflicht-Software, weil sie gefühlt jedes noch so exotische China-Gadget sofort unterstützt – warum ich [Z2M klar vor ZHA](/posts/zigbee2mqtt-vs-zha-vergleich/) sehe, habe ich separat aufgeschrieben. Leider hat der ConBee in Kombination mit Z2M bei mir immer wieder rumgezickt. Es gab Verbindungsabbrüche und das Netzwerk lief einfach nicht rund. Er kocht da leider hardwareseitig etwas sein eigenes Süppchen.
+Mein Problem fing aber an, als ich tiefer in die Materie einsteigen und zu **Zigbee2MQTT (Z2M)** wechseln wollte. Z2M ist für mich Pflicht-Software, weil sie gefühlt jedes noch so exotische China-Gadget sofort unterstützt. Warum ich [Z2M klar vor ZHA](/posts/zigbee2mqtt-vs-zha-vergleich/) sehe, habe ich separat aufgeschrieben. Leider hat der ConBee in Kombination mit Z2M bei mir immer wieder rumgezickt. Es gab Verbindungsabbrüche und das Netzwerk lief einfach nicht rund. Er kocht da leider hardwareseitig etwas sein eigenes Süppchen.
 
 ## Die Erlösung: Sonoff ZBDongle-P
 Nach etlichen Frust-Momenten habe ich den ConBee in Rente geschickt und mir den [Sonoff Zigbee 3.0 USB Dongle Plus (P-Version) *](https://amzn.to/40opU4Z) gekauft. Das "P" steht hier für den verbauten Texas Instruments Chip (CC2652P).
 
-Was soll ich sagen? Das war die beste Entscheidung für mein Setup. 
-Der Stick ist quasi die inoffizielle Referenz-Hardware für Zigbee2MQTT. Ich habe ihn eingesteckt, das Backup eingespielt und seit Tag 1 läuft das Netzwerk absolut fehlerfrei. Durch die externe Antenne ist die Reichweite zudem gigantisch – selbst Sensoren durch zwei Wände hindurch haben einen super Empfang. Und das Beste: Er kostet meistens nur die Hälfte von dem, was man für einen ConBee hinblättert.
+Das war die beste Entscheidung für mein Setup. 
+Der Stick ist quasi die inoffizielle Referenz-Hardware für Zigbee2MQTT. Ich habe ihn eingesteckt, das Backup eingespielt und seit Tag 1 läuft das Netzwerk fehlerfrei. Durch die externe Antenne ist die Reichweite zudem gigantisch: Selbst Sensoren durch zwei Wände hindurch haben einen super Empfang. Außerdem kostet er meistens nur die Hälfte von dem, was man für einen ConBee hinblättert.
 
 *Tipp: Wie du den Sonoff-Stick per USB Passthrough in eine Unraid-VM durchreichst, zeige ich dir in meinem [Tutorial zur Home Assistant VM](/posts/install-ha-vm/).*
 
@@ -65,7 +65,7 @@ Kleiner Hinweis beim Kauf: Es gibt vom Platzhirsch auch noch eine E-Version, den
 ## Mein Fazit & Ein wichtiger Setup-Tipp
 Wenn du dein Smart Home aufbaust und Home Assistant mit Zigbee2MQTT nutzen willst, mach nicht den gleichen Fehler wie ich am Anfang. Kauf dir direkt den **[Sonoff Dongle-P *](https://amzn.to/40opU4Z)**.
 
-**Ganz wichtig:** Bestell dir unbedingt ein [kurzes USB-Verlängerungskabel *](https://amzn.to/3OmtkCN) (ca. 1 Meter) dazu! Steck den Stick niemals direkt in den USB-Port deines Raspberry Pi oder Mini-PCs. Die USB 3.0 Anschlüsse strahlen extrem stark ab und stören das 2,4 GHz Zigbee-Signal massiv. Mit dem Kabel dazwischen hast du sofort ein bombenfestes Netzwerk.
+**Ganz wichtig:** Bestell dir ein [kurzes USB-Verlängerungskabel *](https://amzn.to/3OmtkCN) (ca. 1 Meter) dazu! Steck den Stick niemals direkt in den USB-Port deines Raspberry Pi oder Mini-PCs. Die USB 3.0 Anschlüsse strahlen stark ab und stören das 2,4 GHz Zigbee-Signal. Mit dem Kabel dazwischen hast du sofort ein bombenfestes Netzwerk.
 
 ## Häufige Fragen
 

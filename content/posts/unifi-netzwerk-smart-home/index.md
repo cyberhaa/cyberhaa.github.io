@@ -59,7 +59,7 @@ Die Firewall-Regeln sind simpel:
 - Home Assistant (im Standard-VLAN) darf **ins** IoT-VLAN (um die Geräte zu steuern)
 - Gäste dürfen nur ins Internet, sonst nichts
 
-So kann die billige China-Kamera zwar ins Internet (für Firmware-Updates), aber sie sieht mein NAS mit den Familienfotos nicht. Und wenn ein IoT-Gerät gehackt wird, ist der Schaden begrenzt.
+So kann die billige China-Kamera zwar ins Internet (für Firmware-Updates), aber sie sieht mein NAS mit den Familienfotos nicht. Und wenn ein IoT-Gerät gehackt wird, ist der Schaden begrenzt. Die Einrichtung Schritt für Schritt steht im Artikel [UniFi VLAN fürs Smart Home einrichten](/posts/unifi-vlan-iot-smart-home-einrichten/).
 
 ## UniFi + Home Assistant
 

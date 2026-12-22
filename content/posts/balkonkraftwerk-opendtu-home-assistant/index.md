@@ -39,7 +39,7 @@ Der Vorteil gegenüber der Hoymiles-App:
 - Die Daten aktualisieren sich alle paar Sekunden statt alle 15 Minuten
 - Alles bleibt in deinem Netzwerk, ohne Cloud
 - Die Anbindung an Home Assistant läuft über MQTT
-- Open Source und kostenlos, der ESP32 kostet unter 10€
+- Open Source und kostenlos, der ESP32 kostet meist unter 10 €
 
 ## Hardware: Was du brauchst
 
@@ -141,7 +141,7 @@ Außerdem: Wenn Hoymiles irgendwann den Cloud-Service einstellt (wie Neato es mi
 
 ## Fazit
 
-Für unter 20 Euro (ESP32-Board) hast du dein Balkonkraftwerk komplett lokal in Home Assistant eingebunden. Du bekommst Echtzeit-Daten, das Energy Dashboard und Automatisierungen bei Überschuss, alles ohne Cloud. Wie du den Überschuss anschließend sinnvoll nutzt, zeige ich dir in [Strom sparen mit Home Assistant](/posts/strom-sparen-home-assistant/).
+Für unter 20 Euro (ESP32 plus Funkmodul) hast du dein Balkonkraftwerk komplett lokal in Home Assistant eingebunden. Du bekommst Echtzeit-Daten, das Energy Dashboard und Automatisierungen bei Überschuss, alles ohne Cloud. Wie du den Überschuss anschließend sinnvoll nutzt, zeige ich dir in [Strom sparen mit Home Assistant](/posts/strom-sparen-home-assistant/).
 
 Das Setup läuft bei mir seit Monaten stabil. Der ESP32 hängt per USB-Netzteil neben dem Wechselrichter am Balkon und funkt fröhlich vor sich hin. Einmal eingerichtet, null Wartung.
 

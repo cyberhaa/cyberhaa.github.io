@@ -40,7 +40,7 @@ ZHA ist direkt in Home Assistant integriert. Kein extra Container, kein MQTT-Bro
 Zigbee2MQTT läuft als separater Dienst (Docker-Container oder HA Add-on) und kommuniziert über MQTT mit Home Assistant. Das klingt komplizierter, und das ist es auch. Aber dafür bekommst du mehr Kontrolle.
 
 **Vorteile:**
-- Geräte-Support: Über 4000 Geräte unterstützt. Wenn es Zigbee spricht, läuft es mit Z2M.
+- Geräte-Support: Über 6000 Geräte von mehr als 600 Herstellern sind gelistet, und die meisten Zigbee-Geräte laufen damit.
 - Schnelle Updates: Neue Geräte werden oft innerhalb von Tagen hinzugefügt (Community-driven)
 - Eigenes Web-UI: Dashboard mit Netzwerk-Karte, Geräte-Info, OTA-Updates
 - Unabhängig von HA: Läuft weiter auch wenn Home Assistant neustartet
@@ -57,7 +57,7 @@ Zigbee2MQTT läuft als separater Dienst (Docker-Container oder HA Add-on) und ko
 | Kriterium | ZHA | Zigbee2MQTT |
 |-----------|-----|-------------|
 | Einrichtung | 2 Minuten | 15-30 Minuten |
-| Geräte-Support | ~3000 | ~4000+ |
+| Geräte-Support | Standard-Geräte, Sonderfälle per Anpassung (keine feste Liste) | Über 6000 gelistete Geräte |
 | Neue Geräte | Alle 4 Wochen (HA-Update) | Innerhalb von Tagen |
 | MQTT nötig | Nein | Ja |
 | Eigenes Web-UI | Nein | Ja (mit Netzwerk-Karte) |
@@ -90,7 +90,7 @@ Deshalb mein Rat: Entscheide dich am Anfang und bleib dabei. Wenn du unsicher bi
 
 ## Mein Setup
 
-Ich nutze Zigbee2MQTT als Docker-Container auf [Unraid](/posts/mini-pc-vs-pi-unraid-switch/), mit Mosquitto als MQTT-Broker. Der [Sonoff ZBDongle-P *](https://amzn.to/40opU4Z) ist per [USB Passthrough](/posts/install-ha-vm/) an die Home Assistant VM durchgereicht.
+Ich nutze Zigbee2MQTT als Add-on in meiner Home Assistant VM, die auf [Unraid](/posts/mini-pc-vs-pi-unraid-switch/) läuft, mit Mosquitto als MQTT-Broker. Unraid reicht den [Sonoff ZBDongle-P *](https://amzn.to/40opU4Z) per [USB Passthrough](/posts/install-ha-vm/) an die VM durch.
 
 Das Netzwerk läuft seit über einem Jahr ohne einen einzigen Ausfall. Über 40 Geräte, null Probleme. Das war mit dem ConBee II und ZHA damals anders. Da gab es regelmäßig Verbindungsabbrüche.
 

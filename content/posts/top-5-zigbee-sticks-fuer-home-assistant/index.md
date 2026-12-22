@@ -34,7 +34,7 @@ Aber welchen Stick soll man nehmen? Diese Frage hat mich am Anfang auch beschäf
 
 | Stick | Chip | Gute Wahl für | Mein Urteil |
 |-------|------|---------------|-------------|
-| ConBee II | CC2531 (deCONZ) | deCONZ, ZHA | Klassiker, bei mir mit Z2M zu instabil |
+| ConBee II | ATSAMR21B18 (deCONZ) | deCONZ, ZHA | Klassiker, bei mir mit Z2M zu instabil |
 | Sonoff ZBDongle-P | CC2652P | Zigbee2MQTT, ZHA | Meine klare Empfehlung für Z2M |
 | Home Assistant SkyConnect | EFR32MG21 | ZHA, Zigbee + Thread | Plug-and-Play, für Z2M weniger meine Wahl |
 | Sonoff ZBDongle-E | EFR32MG21 | ZHA, Thread | Günstiger SkyConnect-Bruder, gut als Router |

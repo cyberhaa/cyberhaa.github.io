@@ -43,7 +43,7 @@ Beide Geräte verschwinden hinter dem vorhandenen Schalter in der Dose, aber sie
 | Gerät | Wofür | Besonderheit |
 |-------|-------|--------------|
 | [Shelly 1 Gen4 *](https://link.amazon/B0i4NDDtl) | Licht ein/aus, Steckdose, Garagentor | Potentialfreier Kontakt, 16 A, Matter; braucht L und N |
-| [Shelly Dimmer 2 *](https://www.amazon.de/dp/B08LuLkE4?tag=unserzuhauseh-21) | Dimmbare Lampen | Kann oft ohne Neutralleiter arbeiten, braucht passende Last |
+| [Shelly Dimmer 2 *](https://link.amazon/B0g7423Es) | Dimmbare Lampen | Kann oft ohne Neutralleiter arbeiten, braucht passende Last |
 
 Beide gibt es aktuell im 2er-Pack, was sich lohnt, wenn du mehrere Schalter umrüsten willst. Der Shelly 1 Gen4 ist der Allrounder für einfache Ein-/Aus-Kreise. Der Dimmer 2 lohnt sich nur, wenn deine Lampen wirklich dimmbar sind und du das Dimmen auch nutzen willst.
 

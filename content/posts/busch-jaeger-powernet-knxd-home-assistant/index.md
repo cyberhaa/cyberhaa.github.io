@@ -152,7 +152,7 @@ Das Schöne an dieser Lösung: Du musst nicht alles auf einmal umbauen. Home Ass
 Wenn dann irgendwann ein PowerNet-Aktor stirbt und auf eBay keiner mehr aufzutreiben ist, ersetzt du genau diesen einen Aktor durch was Modernes:
 
 - **Lichtschalter:** [Shelly 1 Gen4 *](https://link.amazon/B0i4NDDtl) (2er-Pack) hinter den bestehenden Schalter klemmen (WLAN, lokal steuerbar)
-- **Dimmer:** [Shelly Dimmer 2 *](https://link.amazon/B08LuLkE4) (2er-Pack) oder Zigbee-Dimmer (z.B. über einen [Zigbee-Stick](/posts/top-5-zigbee-sticks-fuer-home-assistant/))
+- **Dimmer:** [Shelly Dimmer 2 *](https://www.amazon.de/dp/B08LuLkE4?tag=unserzuhauseh-21) (2er-Pack) oder Zigbee-Dimmer (z.B. über einen [Zigbee-Stick](/posts/top-5-zigbee-sticks-fuer-home-assistant/))
 - **Rollladenaktoren:** Shelly 2PM oder Zigbee-Rollladenaktoren
 - **Heizungssteuerung:** Zigbee-Thermostate (z.B. [Aqara W600 *](https://link.amazon/B0dLU4mHH))
 

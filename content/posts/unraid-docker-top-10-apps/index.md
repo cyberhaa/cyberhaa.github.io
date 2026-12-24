@@ -6,6 +6,7 @@ date: '2025-09-28'
 lastmod: '2026-12-19'
 description: Meine Top 10 Docker-Container für Unraid im Smart-Home-Einsatz – von AdGuard über Immich und Zigbee2MQTT bis Vaultwarden. Mit RAM-Bedarf und Setup.
 summary: Meine Top 10 Docker-Container für Unraid im Smart-Home-Einsatz – von AdGuard über Immich und Zigbee2MQTT bis Vaultwarden. Mit RAM-Bedarf und Setup.
+alt: 'Unraid Web-Oberfläche mit Docker-Container-Übersicht'
 categories:
 - Server und Netzwerk
 tags:

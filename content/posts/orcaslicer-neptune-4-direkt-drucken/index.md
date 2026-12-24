@@ -6,6 +6,7 @@ date: '2026-02-22'
 lastmod: '2026-05-26'
 description: 'OrcaSlicer statt Cura für den Elegoo Neptune 4: direkt per WLAN vom PC drucken – ohne SD-Karte und in wenigen Minuten eingerichtet. Inklusive Fortschritt.'
 summary: 'OrcaSlicer statt Cura für den Elegoo Neptune 4: direkt per WLAN vom PC drucken – ohne SD-Karte und in wenigen Minuten eingerichtet. Inklusive Fortschritt.'
+alt: 'OrcaSlicer am PC steuert den Neptune 4 direkt per WLAN'
 categories:
 - 3D-Druck
 tags:

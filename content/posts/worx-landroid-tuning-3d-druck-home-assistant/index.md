@@ -29,7 +29,7 @@ Die Lösung sind 3D-gedruckte Traktor-Räder mit aggressivem Profil. Ich nutze d
 
 ### Was du brauchst
 - 3D-Drucker (ich nutze meinen [Elegoo Neptune 4](/posts/neptune-4-usb-kamera/))
-- [PETG Filament *](https://amzn.to/4u8wQQx): PLA ist zu spröde für den Außeneinsatz!
+- [PETG Filament *](https://www.amazon.de/dp/B0F443Q9KS?tag=unserzuhauseh-21): PLA ist zu spröde für den Außeneinsatz!
 - Die STL-Dateien vom Printables-Link oben
 
 ### Druckeinstellungen

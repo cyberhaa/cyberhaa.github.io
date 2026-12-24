@@ -6,6 +6,7 @@ date: '2025-10-05'
 lastmod: '2026-05-26'
 description: 'Unraid auf einem Mini-PC vs. Synology DiskStation: Warum Selbstbau für Smart-Home-Nutzer flexibler ist und sich langfristig trotzdem rechnet.'
 summary: 'Unraid auf einem Mini-PC vs. Synology DiskStation: Warum Selbstbau für Smart-Home-Nutzer flexibler ist und sich langfristig trotzdem rechnet.'
+alt: 'Selbstbau-Server mit Unraid gegen Synology NAS'
 categories:
 - Server und Netzwerk
 tags:

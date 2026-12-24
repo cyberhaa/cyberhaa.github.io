@@ -6,6 +6,7 @@ date: '2025-09-14'
 lastmod: '2026-05-26'
 description: 'Überwachungskameras ohne Cloud betreiben: AgentDVR auf Unraid mit Home Assistant, lokaler Aufzeichnung und Push-Benachrichtigung bei Bewegung.'
 summary: 'Überwachungskameras ohne Cloud betreiben: AgentDVR auf Unraid mit Home Assistant, lokaler Aufzeichnung und Push-Benachrichtigung bei Bewegung.'
+alt: 'Überwachungskamera im Gartenbereich mit lokaler Aufzeichnung über AgentDVR'
 categories:
 - Smart Home
 tags:

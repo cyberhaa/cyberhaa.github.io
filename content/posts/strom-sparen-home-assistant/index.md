@@ -6,6 +6,7 @@ date: '2026-04-05'
 lastmod: '2026-12-20'
 description: Mit Home Assistant Stromfresser finden, Standby-Verbrauch senken und den Solar-Eigenverbrauch maximieren – konkrete Automatisierungen für dein Zuhause.
 summary: Mit Home Assistant Stromfresser finden, Standby-Verbrauch senken und den Solar-Eigenverbrauch maximieren – konkrete Automatisierungen für dein Zuhause.
+alt: 'Home Assistant Energieübersicht mit Verbrauchsdaten smarter Steckdosen'
 categories:
 - Smart Home
 tags:

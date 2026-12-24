@@ -6,6 +6,7 @@ date: '2026-02-15'
 lastmod: '2026-05-26'
 description: '5 praktische Home-Assistant-Automatisierungen zum Sofort-Nachmachen: Licht bei Bewegung, Heizung bei offenem Fenster, Waschmaschine fertig und mehr.'
 summary: '5 praktische Home-Assistant-Automatisierungen zum Sofort-Nachmachen: Licht bei Bewegung, Heizung bei offenem Fenster, Waschmaschine fertig und mehr.'
+alt: 'Home Assistant Automatisierungen im Dashboard'
 categories:
 - Smart Home
 tags:

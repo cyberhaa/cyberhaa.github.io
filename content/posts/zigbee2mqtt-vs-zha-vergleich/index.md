@@ -6,6 +6,7 @@ date: '2025-11-16'
 lastmod: '2026-05-26'
 description: Zigbee2MQTT oder ZHA? Ehrlicher Vergleich der beiden Zigbee-Integrationen für Home Assistant – Geräte-Support, Stabilität, Einrichtung und mein Fazit.
 summary: Zigbee2MQTT oder ZHA? Ehrlicher Vergleich der beiden Zigbee-Integrationen für Home Assistant – Geräte-Support, Stabilität, Einrichtung und mein Fazit.
+alt: 'Zigbee2MQTT- und ZHA-Konfiguration in Home Assistant'
 categories:
 - Smart Home
 tags:

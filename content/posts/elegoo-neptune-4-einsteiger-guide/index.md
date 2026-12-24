@@ -6,6 +6,7 @@ date: '2025-11-02'
 lastmod: '2026-12-19'
 description: 'Elegoo Neptune 4 einrichten: Vom Auspacken über Auto-Leveling, Z-Offset und Slicer bis zum ersten erfolgreichen 3D-Druck – Schritt für Schritt erklärt.'
 summary: 'Elegoo Neptune 4 einrichten: Vom Auspacken über Auto-Leveling, Z-Offset und Slicer bis zum ersten erfolgreichen 3D-Druck – Schritt für Schritt erklärt.'
+alt: 'Elegoo Neptune 4 3D-Drucker beim ersten Druck'
 categories:
 - 3D-Druck
 tags:

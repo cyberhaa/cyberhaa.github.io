@@ -6,6 +6,7 @@ date: '2026-05-18'
 lastmod: '2026-05-26'
 description: Welche Upgrades bringen beim 3D-Drucker wirklich etwas? PEI-Platte, gehärtete Düse, Klipper-Tuning und Fehlkäufe – meine Erfahrung mit dem Neptune 4.
 summary: Welche Upgrades bringen beim 3D-Drucker wirklich etwas? PEI-Platte, gehärtete Düse, Klipper-Tuning und Fehlkäufe – meine Erfahrung mit dem Neptune 4.
+alt: '3D-gedruckte Upgrade-Teile am Elegoo Neptune 4'
 categories:
 - 3D-Druck
 tags:

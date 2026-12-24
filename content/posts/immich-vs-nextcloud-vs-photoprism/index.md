@@ -6,6 +6,7 @@ date: '2025-12-14'
 lastmod: '2026-05-26'
 description: Immich, Nextcloud Photos oder PhotoPrism? Ehrlicher Vergleich der selbst gehosteten Google-Photos-Alternativen für dein NAS – mit Stärken und Schwächen.
 summary: Immich, Nextcloud Photos oder PhotoPrism? Ehrlicher Vergleich der selbst gehosteten Google-Photos-Alternativen für dein NAS – mit Stärken und Schwächen.
+alt: 'Selbst gehostete Foto-Apps: Immich, Nextcloud Photos und PhotoPrism im Vergleich'
 categories:
 - Server und Netzwerk
 tags:

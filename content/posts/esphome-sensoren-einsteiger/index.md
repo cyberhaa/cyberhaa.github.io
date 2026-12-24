@@ -6,6 +6,7 @@ date: '2026-04-19'
 lastmod: '2026-05-26'
 description: 'Temperatur, Licht und Bodenfeuchtigkeit mit ESPHome selbst messen: 3 Sensoren für Home Assistant, unter 10 Euro pro Stück und ohne Löten nachbauen.'
 summary: 'Temperatur, Licht und Bodenfeuchtigkeit mit ESPHome selbst messen: 3 Sensoren für Home Assistant, unter 10 Euro pro Stück und ohne Löten nachbauen.'
+alt: 'Selbstgebaute ESPHome-Sensoren mit ESP32-Platine'
 categories:
 - Smart Home
 tags:

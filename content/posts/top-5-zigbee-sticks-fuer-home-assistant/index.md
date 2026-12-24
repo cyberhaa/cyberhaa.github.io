@@ -6,6 +6,7 @@ date: '2025-02-19'
 lastmod: '2026-12-19'
 description: ConBee II, Sonoff ZBDongle-P oder SkyConnect? Mein ehrlicher Vergleich der besten Zigbee-Sticks für Home Assistant und Zigbee2MQTT – mit Kauftipps.
 summary: ConBee II, Sonoff ZBDongle-P oder SkyConnect? Mein ehrlicher Vergleich der besten Zigbee-Sticks für Home Assistant und Zigbee2MQTT – mit Kauftipps.
+alt: 'Zigbee-USB-Sticks: Sonoff ZBDongle und Co. für Home Assistant'
 categories:
 - Smart Home
 tags:

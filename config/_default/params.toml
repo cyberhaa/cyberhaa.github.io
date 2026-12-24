@@ -104,7 +104,7 @@ fingerprintAlgorithm = "sha512"
 [verification]
   # google = ""
   # bing = ""
-  # pinterest = ""
+  pinterest = "a2abd5cf4ccb39120bc38f4a686e4452"
 
 # Analytics (optional, datenschutzfreundlich):
 # [umamiAnalytics]
